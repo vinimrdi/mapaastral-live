@@ -1,4 +1,4 @@
-// Agenda os Reels do mapaastral.live no Instagram e no TikTok pelo Buffer. Ninguém precisa abrir nada.
+// Agenda os Reels do mapaastral.live no TikTok pelo Buffer. O Instagram sai pelo Muse, fora daqui. Ninguém precisa abrir nada.
 // Uso: node agenda.mjs PASTA_DA_FILA [--seco]
 //   --seco confere cada envio com a ferramenta oficial do Buffer, sem mandar nada e sem precisar de chave.
 // Regras: nunca agenda duas vezes o mesmo dia no mesmo canal, só mexe em canal do mapaastral e respeita o teto do plano.
@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const pasta = path.resolve(process.argv[2] || 'fila'), SECO = process.argv.includes('--seco');
+const REDES = ['tiktok']; // não ponha 'instagram' aqui enquanto o Muse publicar lá: cada Reel sairia duas vezes
 const TETO = 10; // por canal, no plano grátis. Se a conta informar outro limite, vale o dela
 const FOLGA = 20 * 60e3; // o que vence em menos de 20 minutos não entra
 const fila = JSON.parse(fs.readFileSync(path.join(pasta, 'fila.json'), 'utf8'));
@@ -33,8 +34,8 @@ const resumo = t => { console.log(t); if (process.env.GITHUB_STEP_SUMMARY) fs.ap
 for (const v of fila) if (!fs.existsSync(path.join(pasta, v.video))) throw new Error(`Falta o vídeo ${v.video}`);
 
 if (SECO) {
-  for (const v of fila) for (const rede of ['instagram', 'tiktok']) buffer(['posts', 'create', '--dry-run', '--input', '-'], JSON.stringify(envio(v, '000000000000000000000000', rede)));
-  resumo(`Conferência a seco: ${fila.length * 2} envios aceitos pela ferramenta do Buffer. Nada foi publicado.`);
+  for (const v of fila) for (const rede of REDES) buffer(['posts', 'create', '--dry-run', '--input', '-'], JSON.stringify(envio(v, '000000000000000000000000', rede)));
+  resumo(`Conferência a seco: ${fila.length * REDES.length} envios aceitos pela ferramenta do Buffer. Nada foi publicado.`);
   process.exit(0);
 }
 if (!process.env.BUFFER_API_KEY) {
@@ -48,14 +49,14 @@ for (const o of orgs) {
   const r = buffer(['channels', 'list', '--organization-id', o.id, '--fields', 'id,name,displayName,service,isDisconnected,isQueuePaused']);
   for (const c of Array.isArray(r) ? r : r.items) {
     // Outras marcas podem morar na mesma conta. Só entra canal com mapaastral no nome.
-    if (!/mapa[\W_]*astral/i.test(`${c.name} ${c.displayName}`) || !['instagram', 'tiktok'].includes(c.service)) continue;
+    if (!/mapa[\W_]*astral/i.test(`${c.name} ${c.displayName}`) || !REDES.includes(c.service)) continue;
     if (canais[c.service]) throw new Error(`Há dois canais de ${c.service} com mapaastral no nome. Não vou escolher sozinho.`);
     canais[c.service] = { ...c, org: o.id, teto: o.limits?.scheduledPosts ?? TETO };
   }
 }
 
 const falhas = [];
-for (const rede of ['instagram', 'tiktok']) {
+for (const rede of REDES) {
   const c = canais[rede];
   if (!c) { falhas.push(`${rede}: nenhum canal do mapaastral ligado no Buffer.`); continue; }
   if (c.isDisconnected) { falhas.push(`${rede}: a ligação caiu. Reconecte o canal no Buffer.`); continue; }
