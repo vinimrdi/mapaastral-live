@@ -1,10 +1,10 @@
 # Reels para agendar no Instagram pelo Muse
 
-**PAUSADO em 26/12, 16h. Não agende nenhuma data abaixo: os vídeos estão sendo refeitos nas cores por signo. Se algo já estiver agendado no Muse, cancele.**
+**PAUSADO em 26/12, 16h. Não agende nenhuma data abaixo: os vídeos novos, nas cores por signo, esperam conferência. Se algo já estiver agendado no Muse, cancele.**
 
-**Esta versão substitui todas as anteriores.** Os nomes dos arquivos são iguais aos antigos. Se algum Reel antigo já foi agendado ou baixado, apague e use o deste pacote. Baixe só por estes links, que são os arquivos originais. O som mudou em todos.
+**Esta versão substitui todas as anteriores.** Os nomes dos arquivos são iguais aos antigos. Se algum Reel antigo já foi agendado ou baixado, apague e use o deste pacote. Baixe só por estes links, que são os arquivos originais. O visual mudou em todos: cada signo tem a sua cor.
 
-Conta: @mapaastral.live. Sempre às 19:00 de Brasília (GMT-3). O primeiro sai hoje, 26/12, assim que estiver pronto. Depois, agende as 12 datas abaixo, de 27/12/2026 a 09/01/2027.
+Conta: @mapaastral.live. Sempre às 19:00 de Brasília (GMT-3). Quando a pausa sair, agende as 12 datas abaixo, de 27/12/2026 a 09/01/2027.
 
 **Ainda não agende 03/01, 08/01 nem de 10/01 a 20/01.** As legendas estão em revisão. Quando saírem, entram nesta página.
 
@@ -20,29 +20,6 @@ Regras
 
 O link da bio precisa ser https://mapaastral.live/ig/.
 
-## HOJE, sáb, 26/12/2026: Lua em Leão
-
-- [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-lua-leao.mp4)
-- [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-lua-leao-capa.jpg)
-- Som: Virada de fogo
-
-```
-Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, um elogio sincero muda a sua semana. E você finge que não.
-
-Quando foi o último que você recebeu?
-
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
-
-#mapaastral #luaemleao #astrologia
-```
-
-No TikTok, pela tela do Buffer, use o mesmo vídeo com esta legenda:
-
-```
-Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, um elogio sincero muda a sua semana. E você finge que não. Quando foi o último que você recebeu? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
-```
-
-Este Reel não se repete em 27/12.
 
 ## dom, 27/12/2026, 19:00: Ascendente em Gêmeos
 
