@@ -1,0 +1,29 @@
+name: Reels
+# Agenda os próximos Reels no Instagram e no TikTok, pelo Buffer. Os vídeos, a fila e o robô ficam no ramo "reels".
+# Precisa do segredo BUFFER_API_KEY. Sem ele, só confere a fila e avisa.
+on:
+  schedule:
+    - cron: '20 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: reels
+jobs:
+  agenda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: reels
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --global --ignore-scripts @bufferapp/cli@3.1.0
+      - name: Confere todos os envios sem mandar nada
+        run: node agenda.mjs fila --seco
+      - name: Agenda o que falta
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node agenda.mjs fila
