@@ -85,6 +85,7 @@ for (const rede of REDES) {
   let vagas = c.teto - posts.filter(p => p.status === 'scheduled').length, novos = 0;
   for (const v of fila) {
     if (vagas <= 0) break;
+    if (v.segura) continue; // legenda ainda em revisão: apague "segura" em fila.json para liberar
     if (quando(v) - Date.now() < FOLGA || ja.has(minuto(quando(v)))) continue;
     try {
       buffer(['posts', 'create', '--input', '-'], JSON.stringify(envio(v, c.id, rede)));
@@ -96,6 +97,8 @@ for (const rede of REDES) {
     }
   }
   const restam = fila.filter(v => quando(v) > Date.now()).length;
+  const presos = fila.filter(v => v.segura && quando(v) > Date.now());
+  if (presos.length) resumo(`Em revisão, fora da agenda: ${presos.map(v => v.data).join(', ')}.`);
   resumo(`**${rede}**: ${novos} novos agendados. Restam ${restam} vídeos na fila, o último em ${fila.at(-1).data}.`);
   if (restam <= 5) falhas.push(`${rede}: restam só ${restam} vídeos. Hora de gravar a próxima leva.`);
 }
