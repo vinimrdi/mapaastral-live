@@ -10,5 +10,5 @@ export const PERFIS = ['https://www.instagram.com/mapaastral.live/'];
 // CNPJ e cidade entram nas paginas quando preenchidos.
 export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Planner Inteligência Digital Ltda', cnpj: null, cidade: null, email: 'contato@mapaastral.live' };
 // Dia em que o texto de cada pagina mudou de verdade. Nao mexa se so o visual mudou.
-export const MUDOU = { inicio: '2026-12-26', 'mapa-astral': '2026-12-26', 'calendario-astrologico-pessoal': '2026-12-26', metodo: '2026-12-26', privacidade: '2026-12-26', planos: '2026-12-26', termos: '2026-12-26' };
+export const MUDOU = { inicio: '2026-12-26', 'mapa-astral': '2026-12-26', 'calendario-astrologico-pessoal': '2026-12-26', metodo: '2026-12-26', privacidade: '2026-12-26', planos: '2026-12-26', termos: '2026-12-26', cancelamento: '2026-12-26' };
 export const ANO = 2027;

@@ -36,8 +36,9 @@ function pagina(p, L, dentro) {
   const alt = `Logo do ${MARCA} e a frase: ${p.og.replace(/\u00a0/g, ' ')}`;
   const schema = ld([ORG, SITE, { '@type': p.tipo || 'WebPage', '@id': url(p.slug) + '#pagina', url: url(p.slug), name: p.titulo, headline: p.h1, description: p.descricao, inLanguage: 'pt-BR', dateModified: mudou, isPartOf: { '@id': SITE['@id'] }, publisher: { '@id': ORG['@id'] }, primaryImageOfPage: { '@type': 'ImageObject', url: `${HOST}/og/${p.img || p.slug}.jpg`, width: 1200, height: 630 }, breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${HOST}/` }, { '@type': 'ListItem', position: 2, name: p.nome, item: url(p.slug) }] } }]);
   // Topo: so o que ajuda a decidir. Rodape: tudo, com contato e quem responde.
-  const lista = X => X.map(q => `<a href="${u(q.slug)}"${q.slug === p.slug ? ' aria-current="page"' : ''}>${q.nome}</a>`).join('');
-  const menu = lista(L.filter(q => ['mapa-astral', 'calendario-astrologico-pessoal', 'mapa-astral-diario', 'metodo', 'planos'].includes(q.slug))), todas = lista(L.filter(q => !q.fora)), acao = p.acao ?? `<a class="bt" href="${faz}">${p.cta}</a>`;
+  const liga = X => X.map(([s, n]) => `<a href="${s === 'obrigado' ? '/obrigado/' : u(s)}"${s === p.slug ? ' aria-current="page"' : ''}>${n}</a>`).join('');
+  const LER = [['mapa-astral', 'Mapa astral'], ['calendario-astrologico-pessoal', 'Calendário'], ['mapa-astral-diario', 'Diário'], ['metodo', 'Método']], ASS = [['planos', 'Planos'], ['obrigado', 'Meu acesso']], SAI = [['cancelamento', 'Cancelamento']], REG = [['termos', 'Termos de uso'], ['privacidade', 'Privacidade']];
+  const grupo = (t, X, extra = '') => `<div><b>${t}</b>${liga(X)}${extra}</div>`, acao = p.acao ?? `<a class="bt" href="${faz}">${p.cta}</a>`;
   return `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -50,15 +51,15 @@ ${schema}
 </head>
 <body>
 <a class="pula" href="#conteudo">Pular para o texto</a>
-<header><div class="w"><a class="casa" href="${casa}" aria-label="${MARCA}, início">${assinatura(20)}</a><nav aria-label="Páginas">${menu}</nav>${p.slug === 'planos' ? '' : `<a class="lk" href="${u('planos')}">Planos</a>`}<a class="bt${p.acao === undefined ? '' : ' s'}" href="${faz}">Fazer meu mapa</a></div></header>
+<header><div class="w"><a class="casa" href="${casa}" aria-label="${MARCA}, início">${assinatura(20)}</a><nav class="largo" aria-label="Páginas">${liga(LER)}<i></i>${liga(ASS)}</nav><a class="bt s largo" href="${faz}">Fazer meu mapa</a><a class="lk" href="${u('planos')}"${p.slug === 'planos' ? ' aria-current="page"' : ''}>Planos</a><details class="mn"><summary>Menu</summary><nav aria-label="Menu"><a class="faz" href="${faz}">Fazer meu mapa grátis</a>${grupo('Conhecer', LER)}${grupo('Sua assinatura', [...ASS, ...SAI])}</nav></details></div></header>
 <main id="conteudo"><div class="w">
 <nav class="trilha" aria-label="Onde você está"><a href="${casa}">Início</a> / ${p.nome}</nav>
 <div class="abre${p.figura ? '' : ' so'}"><div><h1>${p.h1}</h1><p class="r">${p.resposta}</p>${acao}${p.mini ? `<p class="mini">${p.mini}</p>` : ''}</div>
 ${p.figura}</div>${p.corpo.trim()}
 </div>
 ${p.fim ? `<div class="fim"><div class="w"><h2>${p.fim[0]}</h2><p>${p.fim[1]}</p><a class="bt${p.slug === 'planos' ? ' s' : ''}" href="${faz}">${p.cta}</a></div></div>` : ''}</main>
-<footer><div class="w"><nav aria-label="Rodapé"><a href="${casa}">Início</a>${todas}<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a></nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Astrologia é linguagem simbólica, para entretenimento e autoconhecimento. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
-${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA}${p.script || p.corpo.includes('class="cob"') ? `<script>${p.script || DATAS}</script>` : ''}
+<footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', LER, `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Astrologia é linguagem simbólica, para entretenimento e autoconhecimento. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
+${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA}<script>(function(){var m=document.querySelector(".mn"),s=m.firstElementChild;document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;s.focus()}});document.addEventListener("click",function(e){if(!m.contains(e.target))m.open=false})})()</script>${p.script || p.corpo.includes('class="cob"') ? `<script>${p.script || DATAS}</script>` : ''}
 </body>
 </html>
 `.replace(/\n{2,}/g, '\n');
@@ -139,7 +140,7 @@ const ponte = (para, img, titulo, texto, conv) => `<!DOCTYPE html>
 `;
 const T0 = ['Descubra o seu céu.', 'Mapa astral grátis em três perguntas. Sem criar conta.'];
 for (const [d, para, img, t, x, c] of [['ceu', '/?de=card', 'inicio', ...T0], ['ig', '/?de=ig', 'inicio', ...T0], ['tt', '/?de=tt', 'inicio', ...T0], ['zap', '/?de=wa', 'inicio', ...T0], ['c', '/?de=wa', 'convite', 'Falta o seu céu aqui.', 'Três perguntas. O mapa fica com você.', true]]) { fs.mkdirSync(`${S}/${d}`); fs.writeFileSync(`${S}/${d}/index.html`, ponte(para, img, t, x, c)); }
-fs.writeFileSync(`${S}/404.html`, ponte('/', 'inicio', 'Página não encontrada', 'Volte para o início e faça o seu mapa.').replace(/<script>[\s\S]*?<\/noscript>/, '').replace('<p><a', '<h1>Esta página não existe.</h1><p><a'));
+fs.writeFileSync(`${S}/404.html`, ponte('/', 'inicio', 'Página não encontrada', 'Volte para o início e faça o seu mapa.').replace(/<script>[\s\S]*?<\/noscript>/, '').replace('<p><a', '<h1>Esta página não existe.</h1><p><a').replace('</p></body>', '</p><p><a href="/planos/">Planos e preços</a></p><p><a href="/obrigado/">Meu acesso</a></p><p><a href="/cancelamento/">Cancelamento</a></p></body>'));
 
 // Cabecalho da pagina inicial: vai no HTML que o servidor entrega em /, nao so no JavaScript.
 fs.writeFileSync('dist/cabecalho-inicio.html', `${cabeca({ ...INICIO, slug: '', img: 'inicio', alt: `Logo do ${MARCA} e a frase: Descubra o seu céu.` })}\n${icones('/')}\n${ld([ORG, SITE, APP])}\n`);

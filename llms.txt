@@ -20,6 +20,7 @@
 - [Método](https://mapaastral.live/metodo/): Como o mapaastral.live calcula o mapa astral e o calendário, o que é astronomia, o que é interpretação, o que fica de fora e o que acontece com seus dados.
 - [Planos](https://mapaastral.live/planos/): Leia cada dia do seu calendário astrológico. 7 dias grátis, depois R$ 29 por mês ou R$ 179 por ano. Ou R$ 39 uma vez, pelo seu mapa em PDF e uma leitura a dois.
 - [Termos de uso](https://mapaastral.live/termos/): O que é grátis, o que é pago, como funcionam os 7 dias grátis, a renovação, o cancelamento e a devolução no mapaastral.live.
+- [Cancelamento](https://mapaastral.live/cancelamento/): Como cancelar no teste grátis, no plano por mês ou por ano, até quando você usa e como pedir o dinheiro de volta em 7 dias. Sem multa e sem explicar o motivo.
 - [Privacidade](https://mapaastral.live/privacidade/): O mapa é calculado no seu aparelho. Não recebemos a data, a hora nem a cidade em que você nasceu. Veja o que guardamos na compra, por quê e como apagar.
 
 ## Canal oficial
