@@ -13,7 +13,7 @@ export function distribui(cal, chave = '') {
   return cal;
 }
 const FEM = ['Lua', 'Vênus'], seu = n => (FEM.includes(n) ? 'sua ' : 'seu ') + n, doSeu = n => 'd' + (FEM.includes(n) ? 'a sua ' : 'o seu ') + n;
-const LIGA = { 60: 'conversa bem com', 90: 'faz um ângulo tenso com', 120: 'faz um ângulo fácil com', 180: 'fica de frente para' };
+const LIGA = { 60: 'conversa bem com', 90: 'faz um ângulo desafiador com', 120: 'faz um ângulo fácil com', 180: 'fica de frente para' };
 // "Por que este dia": astronomia na primeira frase, técnica entre parênteses.
 export function porque(c, area) {
   const quando = c.toque ? 'hoje' : 'nesta fase';

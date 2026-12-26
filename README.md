@@ -1,6 +1,6 @@
 # mapaastral.live
 
-Painel pessoal do céu: mapa astral, retrato, leitura de hoje, calendário e convite para comparar signos.
+Site de astrologia em português: mapa astral, retrato, leitura de hoje, calendário e convite para comparar signos.
 
 - Site estático, no GitHub Pages. Domínio: mapaastral.live.
 - O mapa é calculado no aparelho de quem abre. O site não recebe data, hora nem cidade de nascimento.

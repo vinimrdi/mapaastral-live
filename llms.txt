@@ -1,11 +1,13 @@
 # mapaastral.live
 
-> Painel pessoal do céu em português do Brasil: mapa astral, leitura do dia e calendário feito do mapa de cada pessoa. Funciona no navegador, sem instalar.
+> Mapa astral, leitura do dia e calendário pessoal em português do Brasil, feitos do mapa de cada pessoa. Funciona no navegador, sem instalar.
 
-- O mapa, o retrato, o card, a leitura de hoje e os próximos 30 dias do calendário são grátis e não pedem conta. A assinatura ainda não abriu.
-- Preços definidos, com a venda ainda fechada: R$ 29 por mês; R$ 179 por 12 meses, com o mapa em PDF; R$ 39 por uma leitura avulsa, a de duas pessoas ou o mapa em PDF.
+- O mapa, o retrato, a leitura de hoje e as datas dos dias marcados são grátis e não pedem conta.
+- Planos com 7 dias grátis: depois, R$ 29 por mês, com a leitura de cada dia e a comparação completa, ou R$ 179 por ano, que também inclui o mapa em PDF. Renovam sozinhos até a pessoa cancelar.
+- Compra única de R$ 39, sem teste e sem renovação: mapa em PDF e leitura completa com uma pessoa.
+- Suporte: contato@mapaastral.live. Quem vende: Planner Inteligência Digital Ltda.
 - Aceita quem não sabe a hora em que nasceu. Nesse caso, Ascendente e casas ficam em aberto. O site não estima a hora.
-- Cobre cidades do Brasil. O fuso e o horário de verão da época entram na conta.
+- Cobre cidades do Brasil. O fuso e o horário de verão da época entram no cálculo.
 - Astrologia é linguagem simbólica. O site não prevê acontecimentos e não promete amor, dinheiro, saúde nem destino.
 - Lia, usada nos exemplos, é uma pessoa inventada.
 
@@ -16,7 +18,9 @@
 - [Mapa astral diário](https://mapaastral.live/mapa-astral-diario/): Seu céu, dia por dia, com o motivo de cada um. Veja o signo e a fase da Lua, a posição dos planetas e como eles tocam o seu mapa astral. Atualizado todo dia, no horário de Brasília.
 - [Calendário pessoal](https://mapaastral.live/calendario-astrologico-pessoal/): Os dias marcados do seu 2027, com o motivo. Um calendário feito do seu mapa astral: dias a favor e dias com cuidado em seis áreas, com o motivo de cada um. E as Luas, os eclipses e os retrógrados de 2027.
 - [Método](https://mapaastral.live/metodo/): Como o mapaastral.live calcula o mapa astral e o calendário, o que é astronomia, o que é interpretação, o que fica de fora e o que acontece com seus dados.
-- [Privacidade](https://mapaastral.live/privacidade/): O mapa é calculado no seu aparelho. Não recebemos sua data, sua hora nem sua cidade. Veja o que fica guardado, onde e como apagar.
+- [Planos](https://mapaastral.live/planos/): Leia cada dia do seu calendário astrológico. 7 dias grátis, depois R$ 29 por mês ou R$ 179 por ano. Ou R$ 39 uma vez, pelo seu mapa em PDF e uma leitura a dois.
+- [Termos de uso](https://mapaastral.live/termos/): O que é grátis, o que é pago, como funcionam os 7 dias grátis, a renovação, o cancelamento e a devolução no mapaastral.live.
+- [Privacidade](https://mapaastral.live/privacidade/): O mapa é calculado no seu aparelho. Não recebemos a data, a hora nem a cidade em que você nasceu. Veja o que guardamos na compra, por quê e como apagar.
 
 ## Canal oficial
 
