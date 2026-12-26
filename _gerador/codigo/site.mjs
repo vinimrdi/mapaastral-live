@@ -10,7 +10,7 @@ const data = /^\d{4}-\d\d-\d\d$/.test(process.argv[2] || '') ? process.argv[2] :
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), url = s => `${HOST}/${s ? s + '/' : ''}`;
 
 /* ---------- dados estruturados ---------- */
-const ORG = { '@type': 'Organization', '@id': `${HOST}/#marca`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, logo: { '@type': 'ImageObject', url: `${HOST}/icone-512.png`, width: 512, height: 512 }, sameAs: PERFIS, ...(EMPRESA && { legalName: EMPRESA.razao, taxID: EMPRESA.cnpj, email: EMPRESA.email }) };
+const ORG = { '@type': 'Organization', '@id': `${HOST}/#marca`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, logo: { '@type': 'ImageObject', url: `${HOST}/icone-512.png`, width: 512, height: 512 }, sameAs: PERFIS, ...(EMPRESA.razao && { legalName: EMPRESA.razao }), ...(EMPRESA.cnpj && { taxID: EMPRESA.cnpj }), ...(EMPRESA.email && { email: EMPRESA.email }) };
 const SITE = { '@type': 'WebSite', '@id': `${HOST}/#site`, url: `${HOST}/`, name: MARCA, inLanguage: 'pt-BR', publisher: { '@id': ORG['@id'] } };
 const APP = { '@type': 'WebApplication', '@id': `${HOST}/#painel`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web', inLanguage: 'pt-BR', offers: { '@type': 'Offer', name: 'Mapa astral, card e leitura de hoje', price: '0', priceCurrency: 'BRL' }, publisher: { '@id': ORG['@id'] } };
 const ld = g => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>`;
@@ -138,4 +138,4 @@ fs.writeFileSync(`${S}/404.html`, ponte('/', 'inicio', 'Página não encontrada'
 // Cabecalho da pagina inicial: vai no HTML que o servidor entrega em /, nao so no JavaScript.
 fs.writeFileSync('dist/cabecalho-inicio.html', `${cabeca({ ...INICIO, slug: '', img: 'inicio', alt: `Logo do ${MARCA} e a frase: Descubra seu céu.` })}\n${icones('/')}\n${ld([ORG, SITE, APP])}\n`);
 fs.writeFileSync('src/busca.json', JSON.stringify([{ slug: '', nome: 'Início', titulo: INICIO.titulo, descricao: INICIO.descricao, img: 'inicio' }, ...LS.map(p => ({ slug: p.slug, nome: p.nome, titulo: p.titulo, descricao: p.descricao, img: p.slug }))]));
-console.log(`${LS.length} páginas para ${data}. ${fs.readdirSync(S).length} itens em ${S}`); if (!EMPRESA) console.log('AVISO: falta EMPRESA em site/dados.mjs (razão social, CNPJ, e-mail). Preencha antes de publicar.');
+console.log(`${LS.length} páginas para ${data}. ${fs.readdirSync(S).length} itens em ${S}`); const falta = Object.keys(EMPRESA).filter(k => !EMPRESA[k]); if (falta.length) console.log(`AVISO: falta informar em site/dados.mjs, antes de abrir a venda: ${falta.join(', ')}.`);
