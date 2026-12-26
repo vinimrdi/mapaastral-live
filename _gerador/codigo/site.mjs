@@ -37,7 +37,7 @@ function pagina(p, L, dentro) {
   const schema = ld([ORG, SITE, { '@type': p.tipo || 'WebPage', '@id': url(p.slug) + '#pagina', url: url(p.slug), name: p.titulo, headline: p.h1, description: p.descricao, inLanguage: 'pt-BR', dateModified: mudou, isPartOf: { '@id': SITE['@id'] }, publisher: { '@id': ORG['@id'] }, primaryImageOfPage: { '@type': 'ImageObject', url: `${HOST}/og/${p.img || p.slug}.jpg`, width: 1200, height: 630 }, breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${HOST}/` }, { '@type': 'ListItem', position: 2, name: p.nome, item: url(p.slug) }] } }]);
   // Topo: so o que ajuda a decidir. Rodape: tudo, com contato e quem responde.
   const liga = X => X.map(([s, n]) => `<a href="${s === 'obrigado' ? '/obrigado/' : u(s)}"${s === p.slug ? ' aria-current="page"' : ''}>${n}</a>`).join('');
-  const LER = [['mapa-astral', 'Mapa astral'], ['calendario-astrologico-pessoal', 'Calendário'], ['mapa-astral-diario', 'Diário'], ['metodo', 'Método']], ASS = [['planos', 'Planos'], ['obrigado', 'Meu acesso']], SAI = [['cancelamento', 'Cancelamento']], REG = [['termos', 'Termos de uso'], ['privacidade', 'Privacidade']];
+  const LER = [['mapa-astral', 'Mapa astral'], ['calendario-astrologico-pessoal', 'Calendário'], ['mapa-astral-diario', 'Diário'], ['proxima-lua', 'Próxima Lua'], ['metodo', 'Método']], ASS = [['planos', 'Planos'], ['obrigado', 'Meu acesso']], SAI = [['cancelamento', 'Cancelamento']], REG = [['termos', 'Termos de uso'], ['privacidade', 'Privacidade']];
   const grupo = (t, X, extra = '') => `<div><b>${t}</b>${liga(X)}${extra}</div>`, acao = p.acao ?? `<a class="bt" href="${faz}">${p.cta}</a>`;
   return `<!DOCTYPE html>
 <html lang="pt-BR">

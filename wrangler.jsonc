@@ -1,0 +1,8 @@
+{
+  // Hospedagem na Cloudflare (Workers, arquivos estáticos). Pronta, ainda não ligada: o site segue no GitHub Pages.
+  // Ao ligar o repositório em Workers Builds, cada envio ao main publica. Sem comando de build.
+  "name": "mapaastral-site",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page" },
+  "workers_dev": true
+}

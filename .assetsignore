@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+.nojekyll
+.assetsignore
+.wrangler
+_gerador
+node_modules
+CNAME
+CREDITOS.md
+README.md
+wrangler.jsonc
