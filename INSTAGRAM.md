@@ -27,7 +27,7 @@ O link da bio precisa ser https://mapaastral.live/ig/.
 ```
 Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, um elogio sincero muda a sua semana. E você finge que não.
 
-Marca quem precisa ouvir um hoje.
+Quando foi o último que você recebeu?
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -37,7 +37,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 No TikTok, pela tela do Buffer, use o mesmo vídeo com esta legenda:
 
 ```
-Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, um elogio sincero muda a sua semana. E você finge que não. Marca quem precisa ouvir um hoje. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, um elogio sincero muda a sua semana. E você finge que não. Quando foi o último que você recebeu? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
 ```
 
 Este Reel não se repete em 27/12.
