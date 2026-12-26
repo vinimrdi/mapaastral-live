@@ -23,7 +23,7 @@ const cabeca = ({ titulo, descricao, slug, img, alt }) => `<title>${esc(titulo)}
 <meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(descricao)}"><meta property="og:url" content="${url(slug)}">
 <meta property="og:image" content="${HOST}/og/${img}.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(alt)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#072319">`;
+<meta name="theme-color" content="#051B18">`;
 const icones = r => `<link rel="icon" href="${r}favicon.ico" sizes="32x32"><link rel="icon" href="${r}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${r}icone-180.png">`;
 
 // Contagem das paginas: a mesma do painel (src/main.js), uma vez por dia em cada aparelho. So origem e a palavra "pagina".
@@ -127,9 +127,9 @@ ${LS.map(p => `- [${p.nome}](${url(p.slug)}): ${p.descricao}`).join('\n')}
 
 // Enderecos curtos: o que vai no card, no convite e nos perfis. Levam para o inicio com o canal, sem guardar quem postou.
 const ponte = (para, img, titulo, texto, conv) => `<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${titulo}</title><meta name="description" content="${texto}"><meta name="robots" content="noindex"><meta name="theme-color" content="#072319">
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${titulo}</title><meta name="description" content="${texto}"><meta name="robots" content="noindex"><meta name="theme-color" content="#051B18">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${MARCA}"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="${titulo}"><meta property="og:description" content="${texto}"><meta property="og:image" content="${HOST}/og/${img}.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">${icones('/')}
-<script>location.replace("${para}"${conv ? '+(location.hash.length>1?"#c="+location.hash.slice(1):"")' : ''})</script><noscript><meta http-equiv="refresh" content="0;url=${para}"></noscript><style>body{background:#072319;color:#F1EADB;font:18px/1.5 system-ui,sans-serif;padding:32px}a{color:#FF9A78}</style></head><body><p><a href="${para}">Abrir o ${MARCA}</a></p></body></html>
+<script>location.replace("${para}"${conv ? '+(location.hash.length>1?"#c="+location.hash.slice(1):"")' : ''})</script><noscript><meta http-equiv="refresh" content="0;url=${para}"></noscript><style>body{background:#051B18;color:#F1EADB;font:18px/1.5 system-ui,sans-serif;padding:32px}a{color:#FF9A78}</style></head><body><p><a href="${para}">Abrir o ${MARCA}</a></p></body></html>
 `;
 const T0 = ['Descubra seu céu.', 'Mapa astral grátis em três perguntas. Sem criar conta.'];
 for (const [d, para, img, t, x, c] of [['ceu', '/?de=card', 'inicio', ...T0], ['ig', '/?de=ig', 'inicio', ...T0], ['tt', '/?de=tt', 'inicio', ...T0], ['zap', '/?de=wa', 'inicio', ...T0], ['c', '/?de=wa', 'convite', 'Falta o seu céu aqui.', 'Três perguntas. O mapa fica com você.', true]]) { fs.mkdirSync(`${S}/${d}`); fs.writeFileSync(`${S}/${d}/index.html`, ponte(para, img, t, x, c)); }

@@ -2,7 +2,7 @@
 @font-face{font-family:"Titulo";font-weight:300 700;font-display:swap;src:url(fontes/titulo-livre.woff2) format("woff2")}
 @font-face{font-family:"Texto";font-weight:300 700;font-display:swap;src:url(fontes/texto.woff2) format("woff2")}
 @font-face{font-family:"Dado";font-weight:100 800;font-display:swap;src:url(fontes/dado.woff2) format("woff2")}
-:root{--t1:.75rem;--t2t:.875rem;--t3:.9375rem;--t4:1rem;--t5:1.125rem;--t6:1.3125rem;--t7:1.5rem;--t8:1.875rem;--t9:2.375rem;--n0:#072319;--n1:#0C2D21;--fio:rgba(241,234,219,.16);--osso:#F1EADB;--apoio:#CFDBD1;--uru:#FF6B3D;--uru2:#FF9A78;--ink:#1C0A03;--favor:#00a888;--foco:#B4C0B7;--cuida:#F2C75C;color-scheme:dark}
+:root{--t1:.75rem;--t2t:.875rem;--t3:.9375rem;--t4:1rem;--t5:1.125rem;--t6:1.3125rem;--t7:1.5rem;--t8:1.875rem;--t9:2.375rem;--n0:#051B18;--n1:#0A2926;--fio:rgba(241,234,219,.16);--osso:#F1EADB;--apoio:#CFDBD1;--uru:#FF6B3D;--uru2:#FF9A78;--ink:#1C0A03;--favor:#00a888;--foco:#B4C0B7;--cuida:#F2C75C;color-scheme:dark}
 *{box-sizing:border-box;margin:0;min-width:0}
 html{background:var(--n0);-webkit-text-size-adjust:100%}
 body{font:400 var(--t5)/1.6 "Texto",system-ui,sans-serif;color:var(--osso);overflow-x:clip}

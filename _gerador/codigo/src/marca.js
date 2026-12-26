@@ -1,6 +1,6 @@
 // A marca, um lugar so. Tela, card, icone e previa do link saem daqui. Caixa de 100. Gerado por marca-2/codigo/marca_js.py.
 // Lua crescente como se ve do Brasil. O contorno de fora e a orbita, aberta em 72 graus. O ponto e a pessoa e esta na orbita.
-export const OSSO='#F1EADB',URU='#FF6B3D',URU_CLARO='#D14312',OUTRO='#8FB4F0',FUNDO='#072319',APOIO='#CFDBD1';
+export const OSSO='#F1EADB',URU='#FF6B3D',URU_CLARO='#D14312',OUTRO='#8FB4F0',FUNDO='#051B18',APOIO='#CFDBD1';
 export const LUA='M56.2574 10.4925A40 40 0 1 0 89.5075 43.7426A31.459 31.459 0 1 1 56.2574 10.4925Z',PONTO=[78.2843,21.7157,9.4427];
 // Abaixo de 48 px: lua mais cheia, pontas arredondadas, ponto maior.
 export const LUA_P='M44.4176 10.3915A40 40 0 1 0 89.6085 55.5824A1.6 1.6 0 0 0 86.6386 54.559A30.1583 30.1583 0 1 1 45.441 13.3614A1.6 1.6 0 0 0 44.4176 10.3915Z',PONTO_P=[76.8701,23.1299,12];
