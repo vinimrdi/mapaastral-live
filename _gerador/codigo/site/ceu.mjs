@@ -1,0 +1,74 @@
+// Contas do ceu para as paginas publicas. Nada aqui usa dado de visitante. Lia e uma pessoa inventada, a mesma do prototipo.
+import * as A from 'astronomy-engine';
+import { readFileSync } from 'fs';
+import { longitude, nascimento, calendario, luaDoDia, casaDe, SIGNOS, AREAS } from '../src/metodo/calendario.js';
+import { lerDia, lerLivre, distribui, NOME_AREA } from '../src/metodo/leituras.js';
+import { LUA_SIGNO } from '../src/metodo/textos.js';
+
+export const TZ = 'America/Sao_Paulo';
+export const PLANETAS = ['Sol', 'Lua', 'Mercúrio', 'Vênus', 'Marte', 'Júpiter', 'Saturno', 'Urano', 'Netuno', 'Plutão'];
+const DIA = 864e5, fmt = o => new Intl.DateTimeFormat('pt-BR', { timeZone: TZ, ...o });
+export const mod = x => ((x % 360) + 360) % 360, dif = (a, b) => { const x = mod(a - b); return x > 180 ? x - 360 : x; };
+export const signo = l => SIGNOS[Math.floor(mod(l) / 30)], grau = l => Math.floor(mod(l) % 30);
+export const iso = d => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
+export const hora = d => fmt({ hour: '2-digit', minute: '2-digit' }).format(d);
+export const diaMes = d => fmt({ day: 'numeric', month: 'long' }).format(d).replace(/^1 /, '1º ');
+export const extenso = d => fmt({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(d);
+export const semanaCurta = d => fmt({ weekday: 'short' }).format(d).replace('.', '');
+export const meioDia = data => new Date(data + 'T12:00:00-03:00'); // o Brasil nao adianta o relogio desde 2019
+export const somaDias = (data, n) => new Date(Date.parse(data + 'T00:00Z') + n * DIA).toISOString().slice(0, 10);
+
+export const posicoes = d => PLANETAS.map(n => ({ n, l: longitude(n, d), retro: !['Sol', 'Lua'].includes(n) && dif(longitude(n, new Date(+d + DIA / 2)), longitude(n, new Date(+d - DIA / 2))) < 0 }));
+
+const FASES = ['Lua nova', 'quarto crescente', 'Lua cheia', 'quarto minguante'];
+const nomeFase = f => f < 8 || f > 352 ? 'nova' : f < 82 ? 'crescente' : f < 98 ? 'no quarto crescente' : f < 172 ? 'crescente gibosa' : f < 188 ? 'cheia' : f < 262 ? 'minguante' : f < 278 ? 'no quarto minguante' : 'no fim do ciclo';
+export function lua(data) {
+  const de = new Date(data + 'T00:00:00-03:00'), ate = new Date(+de + DIA), s0 = Math.floor(longitude('Lua', de) / 30), s1 = Math.floor(longitude('Lua', ate) / 30);
+  let troca = null;
+  if (s0 !== s1) { let a = +de, b = +ate; for (let k = 0; k < 20; k++) { const c = (a + b) / 2; Math.floor(longitude('Lua', new Date(c)) / 30) === s0 ? a = c : b = c; } troca = new Date(b); }
+  const m = meioDia(data), q = A.SearchMoonQuarter(de), prox = q.time.date < ate ? A.NextMoonQuarter(q) : q;
+  return { de: SIGNOS[s0], para: SIGNOS[s1], troca, meio: signo(longitude('Lua', m)), fase: nomeFase(A.MoonPhase(m)), luz: Math.round(A.Illumination(A.Body.Moon, m).phase_fraction * 100),
+    hoje: q.time.date < ate ? { nome: FASES[q.quarter], d: q.time.date } : null, prox: { nome: FASES[prox.quarter], d: prox.time.date, signo: signo(longitude('Lua', prox.time.date)) },
+    leitura: LUA_SIGNO[Math.floor(longitude('Lua', m) / 30)][(Date.parse(data) / DIA) % 3] };
+}
+const ASP = [[0, 'conjunção', 'estão juntos'], [60, 'sextil', 'fazem um ângulo fácil'], [90, 'quadratura', 'fazem um ângulo tenso'], [120, 'trígono', 'fazem um ângulo fácil'], [180, 'oposição', 'estão frente a frente']];
+export function encontros(data) {
+  const P = posicoes(meioDia(data)).filter(p => p.n !== 'Lua'), r = [];
+  P.forEach((a, i) => P.slice(i + 1).forEach(b => { for (const [g, nome, diz] of ASP) { const o = Math.abs(Math.abs(dif(a.l, b.l)) - g); if (o < 1) r.push({ a: a.n, b: b.n, nome, diz, g, o }); } }));
+  return r.sort((x, y) => x.o - y.o);
+}
+
+// ---------- o ano, igual para todo mundo ----------
+export function lunacoes(ano) {
+  const r = [], fim = Date.UTC(ano + 1, 0, 1, 3);
+  for (let q = A.SearchMoonQuarter(new Date(Date.UTC(ano, 0, 1, 3))); q.time.date < fim; q = A.NextMoonQuarter(q)) if (q.quarter % 2 === 0) r.push({ d: q.time.date, nome: FASES[q.quarter], signo: signo(longitude('Lua', q.time.date)), eclipse: null });
+  const marca = (d, texto) => { const x = r.find(l => Math.abs(l.d - d) < 2 * DIA); if (x) x.eclipse = texto; };
+  const T = { total: 'total', annular: 'anular', partial: 'parcial', penumbral: 'penumbral', hybrid: 'híbrido' };
+  for (let e = A.SearchGlobalSolarEclipse(new Date(Date.UTC(ano, 0, 1))); e.peak.date < fim; e = A.NextGlobalSolarEclipse(e.peak)) marca(e.peak.date, `Eclipse solar ${T[e.kind]}, ${noBrasil(e.peak.date)}`);
+  for (let e = A.SearchLunarEclipse(new Date(Date.UTC(ano, 0, 1))); e.peak.date < fim; e = A.NextLunarEclipse(e.peak)) marca(e.peak.date, `Eclipse lunar ${T[e.kind]}`);
+  return r;
+}
+// Testa o eclipse solar em um de cada dez municipios. So conta se o Sol estiver acima do horizonte no maximo local.
+function noBrasil(pico) {
+  const L = readFileSync(new URL('../dados/cidades.txt', import.meta.url), 'utf8').split('\n').slice(1).filter((_, i) => i % 10 === 0).map(l => l.split('|')), ve = L.filter(([, , la, lo]) => { const e = A.SearchLocalSolarEclipse(new Date(+pico - DIA), new A.Observer(+la, +lo, 0)); return Math.abs(e.peak.time.date - pico) < DIA / 2 && e.peak.altitude > 0 && e.obscuration > .01; });
+  return !ve.length ? 'sem aparecer no Brasil' : ve.length === L.length ? 'parcial em todo o Brasil' : 'parcial em parte do Brasil';
+}
+export function retrogrados(ano, nomes = ['Mercúrio', 'Vênus', 'Marte']) {
+  const v = (n, t) => dif(longitude(n, new Date(t + 36e5)), longitude(n, new Date(t - 36e5))), r = [];
+  for (const n of nomes) { let ini = null; for (let t = Date.UTC(ano - 1, 8, 1); t < Date.UTC(ano + 1, 4, 1); t += DIA) { const a = v(n, t), b = v(n, t + DIA); if (a * b > 0) continue; let x = t, y = t + DIA; for (let k = 0; k < 20; k++) { const c = (x + y) / 2; v(n, c) * a > 0 ? x = c : y = c; } if (a > 0) ini = new Date(x); else if (ini) { const fim = new Date(x); if (+iso(fim).slice(0, 4) === ano || +iso(ini).slice(0, 4) === ano) r.push({ n, ini, fim, signo: signo(longitude(n, ini)), ate: signo(longitude(n, fim)) }); ini = null; } } }
+  return r.sort((a, b) => a.ini - b.ini);
+}
+
+// ---------- exemplo ----------
+const SP = { nome: 'São Paulo', uf: 'SP', lat: -23.5329, lon: -46.6395, fuso: TZ };
+export const LIA = nascimento({ data: '1994-03-14', hora: '07:20', cidade: SP });
+export const liaMapa = PLANETAS.map(n => ({ n, l: LIA.astros[n], casa: casaDe(LIA, LIA.astros[n]) }));
+export function liaMes(ano, mes) { // mes de 1 a 12
+  const c = distribui(calendario(LIA, `${ano}-01-01`, 365), 'exemplo'), p = `${ano}-${String(mes).padStart(2, '0')}`;
+  return c.dias.filter(d => d.data.startsWith(p)).map(d => ({ data: d.data, marcas: AREAS.filter(a => d.areas[a]).map(a => ({ id: a, ...lerDia(d, a), t: d.areas[a].tom, total: d.areas[a].total })).sort((x, y) => y.total - x.total) }));
+}
+export function liaDia(data) {
+  const ano = +data.slice(0, 4), d = liaMes(ano, +data.slice(5, 7)).find(x => x.data === data), lu = luaDoDia(LIA, data);
+  return d.marcas.length ? { ...d.marcas[0], area: d.marcas[0].area, livre: false } : { ...lerLivre(data, lu), livre: true };
+}
+export { AREAS, NOME_AREA, SIGNOS };

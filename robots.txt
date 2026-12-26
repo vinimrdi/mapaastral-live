@@ -1,3 +1,28 @@
+# mapaastral.live
+# Busca e assistentes podem ler as paginas publicas. Nenhuma delas tem dado de pessoa.
+# /c/ (convite) e o painel nao entram aqui: eles mandam noindex, e o robo precisa abrir para ler esse aviso.
+
 User-agent: *
 Allow: /
+Disallow: /api/
+
+# Busca dentro de assistentes: ChatGPT, Claude e Perplexity
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+
+# Treino de modelos. Liberado por escolha: a marca e nova e quer ser conhecida pelo nome certo.
+# Para fechar, troque "Allow: /" por "Disallow: /" so neste bloco. A busca acima continua aberta.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+
 Sitemap: https://mapaastral.live/sitemap.xml
