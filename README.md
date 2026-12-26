@@ -2,6 +2,8 @@
 
 Fila, vídeos e robô de publicação. Este ramo não vai para o site.
 
+Conta oficial no TikTok: [@mapaastral.live](https://www.tiktok.com/@mapaastral.live). O robô só agenda em canal com esse nome.
+
 - `fila/fila.json`: um item por dia, com data, hora de Brasília, legenda de cada rede e o quadro da capa (`capa_ms`).
 - `fila/*.mp4`: os vídeos, 1080 x 1920.
 - `agenda.mjs`: agenda o TikTok no Buffer. O Instagram sai pelo Muse, fora daqui. Roda a cada 3 horas pela tarefa "Reels". Nunca agenda o mesmo dia duas vezes.
