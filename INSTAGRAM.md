@@ -28,11 +28,11 @@ O link da bio precisa ser https://mapaastral.live/ig/.
 - Som: Virada de ar
 
 ```
-Você conversa com todo mundo. Poucos sabem o que você está sentindo.
+Com Ascendente em Gêmeos, o assunto rende. Você puxa conversa na fila, no elevador, na festa, e em cinco minutos já parece amizade antiga.
 
-Quem é a pessoa que sabe?
+Qual amizade sua começou numa conversa de fila?
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #ascendenteemgemeos #astrologia
 ```
@@ -44,11 +44,11 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de terra
 
 ```
-Lua em Virgem, lá no céu e talvez no seu mapa. Você se cobra em silêncio. Quem convive acha que está tudo certo.
+Lua em Virgem, lá no céu e talvez no seu mapa. Seu carinho resolve o dia: o remédio na hora, o café do jeito certo, a lista pronta.
 
-Para quem você contou isso pela última vez?
+Quem cuida de você assim?
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #luaemvirgem #astrologia
 ```
@@ -60,11 +60,11 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de fogo
 
 ```
-O Ascendente é a primeira impressão. Em Áries, a pessoa olha e pensa: essa aí resolve. O que ela não vê é a sua Lua.
+O Ascendente é a primeira impressão. Em Áries, a pessoa olha e pensa: essa aí resolve. E a sua coragem puxa os outros.
 
 Qual é o seu? Precisa da hora em que você nasceu. Costuma estar na certidão.
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #ascendenteemaries #astrologia
 ```
@@ -76,11 +76,11 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de ar
 
 ```
-Lua em Libra: dizer não ainda te custa. Você aceita o convite e passa o dia pensando em como sair.
+Lua em Libra: com você, a casa fica leve. Você escolhe a música, arruma a sala e junta todo mundo.
 
-Qual foi o último convite que você aceitou assim?
+Qual música é a cara da sua casa?
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #luaemlibra #astrologia
 ```
@@ -92,13 +92,13 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de água
 
 ```
-Você nem falou nada e já acham que tem história aí. Ascendente em Escorpião é isso.
+Você entra e a sala percebe. Ascendente em Escorpião tem presença: fala baixo e chega longe.
 
-E você, o que acham de você no primeiro minuto?
+E de você, o que dizem no primeiro minuto?
 
 O som é nosso e está livre. Pode usar no seu vídeo.
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #ascendenteemescorpiao #astrologia
 ```
@@ -110,11 +110,11 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de água
 
 ```
-Lua em Escorpião abre o ano. Quem nasceu com ela percebe tudo e conta metade.
+Lua em Escorpião abre o ano. Quem nasceu com ela ama por inteiro: está na festa e também às três da manhã.
 
-Qual metade você não conta?
+Quem segue com você em 2027?
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #luaemescorpiao #astrologia
 ```
@@ -126,13 +126,13 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de fogo
 
 ```
-Entrou, falou alto, riu. Acham que você não tem vergonha de nada. Você sabe que não é bem assim.
+Ascendente em Leão: seu entusiasmo contagia. Em dez minutos, todo mundo topa a sua ideia.
 
-O que você estava pensando nessa hora?
+Qual ideia sua virou programa da turma?
 
 O som é nosso e está livre. Pode usar no seu vídeo.
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #ascendenteemleao #astrologia
 ```
@@ -144,11 +144,11 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de fogo
 
 ```
-Lua em Sagitário: a conversa ficou pesada, você fez uma piada. Funcionou. O assunto ficou lá.
+Lua em Sagitário: perto de você, o dia melhora. Você acha graça, solta a risada e alegra a turma inteira.
 
-Sou eu, em parte ou não sou eu?
+Quem ri com você toda vez?
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #luaemsagitario #astrologia
 ```
@@ -160,13 +160,13 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de ar
 
 ```
-Acham que você não liga para a opinião dos outros. Você liga para a de três pessoas.
+Ascendente em Aquário: um jeito só seu, na roupa, na ideia, na playlist. E tem gente que se inspira nele.
 
-Quem são as três?
+O que em você já virou inspiração para alguém?
 
 O som é nosso e está livre. Pode usar no seu vídeo.
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #ascendenteemaquario #astrologia
 ```
@@ -178,11 +178,11 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de terra
 
 ```
-Lua em Capricórnio: primeiro você resolve. Sentir fica para depois, quando a casa dorme.
+Lua em Capricórnio: seu amor aparece em atitude. Conta paga, mala pronta, carona às cinco da manhã.
 
-O que ficou para depois hoje?
+Qual atitude disse “eu te amo” para você?
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #luaemcapricornio #astrologia
 ```
@@ -194,13 +194,13 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de terra
 
 ```
-Acham que você tem tudo sob controle. Tem a lista. O controle é outra coisa.
+Com você, tudo anda. Ascendente em Virgem chega com a lista, a caneta e o plano.
 
 Qual é o seu Ascendente? A hora costuma estar na certidão.
 
 O som é nosso e está livre. Pode usar no seu vídeo.
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #ascendenteemvirgem #astrologia
 ```
@@ -212,11 +212,11 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 - Som: Virada de ar
 
 ```
-Lua em Aquário: quando sente demais, você some. Volta depois, como se nada tivesse acontecido.
+Lua em Aquário: você dá espaço e continua perto. Passa um mês, e a conversa volta do mesmo ponto.
 
-Quanto tempo durou o último sumiço?
+Com quem a sua conversa sempre volta do mesmo ponto?
 
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 #mapaastral #luaemaquario #astrologia
 ```
