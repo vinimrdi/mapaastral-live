@@ -1,5 +1,5 @@
 name: Reels
-# Agenda os próximos Reels no Instagram e no TikTok, pelo Buffer. Os vídeos, a fila e o robô ficam no ramo "reels".
+# Agenda os próximos Reels no TikTok, pelo Buffer. O Instagram sai pelo Muse. Os vídeos, a fila e o robô ficam no ramo "reels".
 # Precisa do segredo BUFFER_API_KEY. Sem ele, só confere a fila e avisa.
 on:
   schedule:
