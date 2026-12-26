@@ -5,6 +5,7 @@ import { assinatura } from './src/marca.js';
 import { HOST, MARCA, DESCRICAO, PERFIS, EMPRESA, MUDOU } from './site/dados.mjs';
 import { paginas, INICIO } from './site/paginas.mjs';
 import { iso } from './site/ceu.mjs';
+import { P, rs } from './src/precos.js';
 
 const data = /^\d{4}-\d\d-\d\d$/.test(process.argv[2] || '') ? process.argv[2] : iso(new Date());
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), url = s => `${HOST}/${s ? s + '/' : ''}`;
@@ -110,6 +111,7 @@ fs.writeFileSync(`${S}/llms.txt`, `# ${MARCA}
 > ${DESCRICAO} Funciona no navegador, sem instalar.
 
 - O mapa, o retrato, o card, a leitura de hoje e os próximos 30 dias do calendário são grátis e não pedem conta. A assinatura ainda não abriu.
+- Preços definidos, com a venda ainda fechada: ${rs(P.mes)} por mês; ${rs(P.ano)} por 12 meses, com o mapa em PDF; ${rs(P.avsin)} por uma leitura avulsa, a de duas pessoas ou o mapa em PDF.
 - Aceita quem não sabe a hora em que nasceu. Nesse caso, Ascendente e casas ficam em aberto. O site não estima a hora.
 - Cobre cidades do Brasil. O fuso e o horário de verão da época entram na conta.
 - Astrologia é linguagem simbólica. O site não prevê acontecimentos e não promete amor, dinheiro, saúde nem destino.

@@ -3,6 +3,7 @@
 > Painel pessoal do céu em português do Brasil: mapa astral, leitura do dia e calendário feito do mapa de cada pessoa. Funciona no navegador, sem instalar.
 
 - O mapa, o retrato, o card, a leitura de hoje e os próximos 30 dias do calendário são grátis e não pedem conta. A assinatura ainda não abriu.
+- Preços definidos, com a venda ainda fechada: R$ 29 por mês; R$ 179 por 12 meses, com o mapa em PDF; R$ 39 por uma leitura avulsa, a de duas pessoas ou o mapa em PDF.
 - Aceita quem não sabe a hora em que nasceu. Nesse caso, Ascendente e casas ficam em aberto. O site não estima a hora.
 - Cobre cidades do Brasil. O fuso e o horário de verão da época entram na conta.
 - Astrologia é linguagem simbólica. O site não prevê acontecimentos e não promete amor, dinheiro, saúde nem destino.
@@ -12,8 +13,8 @@
 
 - [Início](https://mapaastral.live/): fazer o mapa astral grátis
 - [Mapa astral](https://mapaastral.live/mapa-astral/): Veja o que é um mapa astral, um exemplo explicado, o que muda quando você não sabe a hora em que nasceu e como fazer o seu grátis, sem criar conta.
-- [Mapa astral diário](https://mapaastral.live/mapa-astral-diario/): O céu de hoje, com signo e fase da Lua e a posição dos planetas, e como ele conversa com o seu mapa astral. Atualizado todo dia, no horário de Brasília.
-- [Calendário pessoal](https://mapaastral.live/calendario-astrologico-pessoal/): Um calendário feito do seu mapa astral: dias a favor e dias com cuidado em seis áreas, com o motivo de cada um. E as Luas, os eclipses e os retrógrados de 2027.
+- [Mapa astral diário](https://mapaastral.live/mapa-astral-diario/): Seu céu, dia por dia, com o motivo de cada um. Veja o signo e a fase da Lua, a posição dos planetas e como eles tocam o seu mapa astral. Atualizado todo dia, no horário de Brasília.
+- [Calendário pessoal](https://mapaastral.live/calendario-astrologico-pessoal/): Os dias marcados do seu 2027, com o motivo. Um calendário feito do seu mapa astral: dias a favor e dias com cuidado em seis áreas, com o motivo de cada um. E as Luas, os eclipses e os retrógrados de 2027.
 - [Método](https://mapaastral.live/metodo/): Como o mapaastral.live calcula o mapa astral e o calendário, o que é astronomia, o que é interpretação, o que fica de fora e o que acontece com seus dados.
 - [Privacidade](https://mapaastral.live/privacidade/): O mapa é calculado no seu aparelho. Não recebemos sua data, sua hora nem sua cidade. Veja o que fica guardado, onde e como apagar.
 

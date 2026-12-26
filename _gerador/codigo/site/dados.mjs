@@ -1,6 +1,8 @@
 // Fatos da marca usados nas paginas publicas, no schema e no llms.txt. Fonte unica: mude aqui, nunca na pagina.
 export const HOST = 'https://mapaastral.live';
 export const MARCA = 'mapaastral.live';
+// Frase publica do produto. A mesma em toda pagina que a usa.
+export const FRASE = 'Seu céu, dia por dia, com o motivo de cada um.';
 export const DESCRICAO = 'Painel pessoal do céu em português do Brasil: mapa astral, leitura do dia e calendário feito do mapa de cada pessoa.';
 // Perfis oficiais. So entra endereco que existe e e da marca.
 export const PERFIS = ['https://www.instagram.com/mapaastral.live/'];
