@@ -26,6 +26,9 @@ const cabeca = ({ titulo, descricao, slug, img, alt }) => `<title>${esc(titulo)}
 <meta name="theme-color" content="#072319">`;
 const icones = r => `<link rel="icon" href="${r}favicon.ico" sizes="32x32"><link rel="icon" href="${r}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${r}icone-180.png">`;
 
+// Contagem das paginas: a mesma do painel (src/main.js), uma vez por dia em cada aparelho. So origem e a palavra "pagina".
+const CONTA = `<script>(function(){var n=navigator,k="mapaastral-contagem",c,h="",d,o;if(location.hostname!=="mapaastral.live"||n.webdriver||n.globalPrivacyControl||n.doNotTrack==="1")return;d=new Date().toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"});try{c=JSON.parse(localStorage.getItem(k))}catch(e){}if(!c||!Array.isArray(c.p)){try{h=new URL(document.referrer).hostname}catch(e){}o=!h||h===location.hostname?"direto":/(^|\\.)instagram\\.com$/.test(h)?"ig":/(^|\\.)tiktok\\.com$/.test(h)?"tt":/(^|\\.)(google\\.[a-z.]+|bing\\.com|duckduckgo\\.com|chatgpt\\.com|perplexity\\.ai)$/.test(h)?"seo":/(^|\\.)(whatsapp\\.com|wa\\.me)$/.test(h)?"wa":"outro";c={d:d,p:[],o:o}}if(c.d!==d){c.d=d;c.p=[]}if(c.p.indexOf("pagina")>=0)return;c.p.push("pagina");try{localStorage.setItem(k,JSON.stringify(c))}catch(e){}n.sendBeacon("https://contagem.mapaastral-live.workers.dev/v",c.o+" pagina")})()</script>`;
+
 /* ---------- pagina ---------- */
 function pagina(p, L, dentro) {
   const r = dentro ? '' : '/', u = dentro ? s => s + '.html' : s => `/${s}/`, casa = dentro ? '#inicio' : '/', faz = dentro ? '#fazer' : '/?de=seo#fazer', mudou = p.mudou || MUDOU[p.slug];
@@ -52,7 +55,7 @@ ${p.figura}</div>${p.corpo.trim()}
 </div>
 <div class="fim"><div class="w"><h2>${p.fim[0]}</h2><p>${p.fim[1]}</p><a class="bt" href="${faz}">${p.cta}</a></div></div></main>
 <footer><div class="w"><nav aria-label="Rodapé"><a href="${casa}">Início</a>${menu}</nav><p>Astrologia é linguagem simbólica, para entretenimento e autoconhecimento. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
-${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : ''}
+${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA}
 </body>
 </html>
 `.replace(/\n{2,}/g, '\n');
