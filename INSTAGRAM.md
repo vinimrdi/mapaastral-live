@@ -2,9 +2,9 @@
 
 **Esta versão substitui todas as anteriores.** Os nomes dos arquivos são iguais aos antigos. Se algum Reel antigo já foi agendado ou baixado, apague e use o deste pacote. Baixe só por estes links, que são os arquivos originais. O som mudou em todos.
 
-Conta: @mapaastral.live. Sempre às 19:00 de Brasília (GMT-3). Agende agora as 13 datas abaixo, de 27/12/2026 a 09/01/2027.
+Conta: @mapaastral.live. Sempre às 19:00 de Brasília (GMT-3). O primeiro sai hoje, 26/12, assim que estiver pronto. Depois, agende as 12 datas abaixo, de 27/12/2026 a 09/01/2027.
 
-**Ainda não agende 03/01 nem de 10/01 a 20/01.** As legendas dessas 12 datas estão em revisão. Quando saírem, entram nesta página.
+**Ainda não agende 03/01, 08/01 nem de 10/01 a 20/01.** As legendas estão em revisão. Quando saírem, entram nesta página.
 
 Regras
 - Manter a data de cada vídeo. Os Reels de Lua saem no dia em que ela está naquele signo no céu. Se um dia passar, pule. Não empurre a fila.
@@ -18,7 +18,7 @@ Regras
 
 O link da bio precisa ser https://mapaastral.live/ig/.
 
-## dom, 27/12/2026, 19:00: Lua em Leão
+## HOJE, sáb, 26/12/2026: Lua em Leão
 
 - [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-lua-leao.mp4)
 - [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-lua-leao-capa.jpg)
@@ -32,6 +32,30 @@ Marca quem precisa ouvir um hoje.
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
 #mapaastral #luaemleao #astrologia
+```
+
+No TikTok, pela tela do Buffer, use o mesmo vídeo com esta legenda:
+
+```
+Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, um elogio sincero muda a sua semana. E você finge que não. Marca quem precisa ouvir um hoje. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+```
+
+Este Reel não se repete em 27/12.
+
+## dom, 27/12/2026, 19:00: Ascendente em Gêmeos
+
+- [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-ascendente-gemeos.mp4)
+- [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-ascendente-gemeos-capa.jpg)
+- Som: Virada de ar
+
+```
+Você conversa com todo mundo. Poucos sabem o que você está sentindo.
+
+Quem sabe? Marca aqui.
+
+Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
+
+#mapaastral #ascendenteemgemeos #astrologia
 ```
 
 ## seg, 28/12/2026, 19:00: Lua em Virgem
@@ -200,22 +224,6 @@ O som é nosso e está livre. Usa no seu vídeo e marca a gente.
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
 #mapaastral #ascendenteemvirgem #astrologia
-```
-
-## sex, 08/01/2027, 19:00: Ascendente em Gêmeos
-
-- [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-08-ascendente-gemeos.mp4)
-- [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-08-ascendente-gemeos-capa.jpg)
-- Som: Virada de ar
-
-```
-Você conversa com todo mundo. Poucos sabem o que você está sentindo.
-
-Quem sabe? Marca aqui.
-
-Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
-
-#mapaastral #ascendenteemgemeos #astrologia
 ```
 
 ## sáb, 09/01/2027, 19:00: Lua em Aquário
