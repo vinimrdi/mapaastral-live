@@ -24,7 +24,7 @@ function roda(P, asc, titulo) {
   if (asc != null) s += `<path d="M10 320H68" stroke="#FF6B3D" stroke-width="4"/>`;
   return `<svg viewBox="0 0 640 640" role="img" aria-label="${esc(titulo)}">${s}</svg>`;
 }
-const tabela = (cab, linhas, legenda, pilha = true) => `<table${pilha ? ' class="pilha"' : ''}>${legenda ? `<caption>${legenda}</caption>` : ''}<thead><tr>${cab.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${linhas.map(l => `<tr>${l.map((x, i) => i ? `<td data-l="${cab[i]}">${x}</td>` : `<th scope="row">${x}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
+const tabela = (cab, linhas, legenda, pilha = true) => `<table${pilha ? ' class="pilha"' : ''}>${legenda ? `<caption>${legenda}</caption>` : ''}<thead><tr>${cab.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${linhas.map(l => `<tr>${l.map((x, i) => i ? `<td data-l="${cab[i].replace('?', '')}">${x}</td>` : `<th scope="row">${x}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
 const sg = t => `<i class="sg ${t}" aria-hidden="true"></i>`;
 const NAO = 'Astrologia é linguagem simbólica. O cálculo do céu é astronomia. A leitura é interpretação e não prevê o que vai acontecer.';
 
