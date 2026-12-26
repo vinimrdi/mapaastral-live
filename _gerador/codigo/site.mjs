@@ -48,7 +48,7 @@ ${schema}
 </head>
 <body>
 <a class="pula" href="#conteudo">Pular para o texto</a>
-<header><div class="w"><a class="casa" href="${casa}" aria-label="${MARCA}, início">${assinatura(28)}</a><nav aria-label="Páginas">${menu}</nav><a class="bt" href="${faz}">Ver meu céu</a></div></header>
+<header><div class="w"><a class="casa" href="${casa}" aria-label="${MARCA}, início">${assinatura(20)}</a><nav aria-label="Páginas">${menu}</nav><a class="bt" href="${faz}">Ver meu céu</a></div></header>
 <main id="conteudo"><div class="w">
 <nav class="trilha" aria-label="Onde você está"><a href="${casa}">Início</a> / ${p.nome}</nav>
 <div class="abre"><div><h1>${p.h1}</h1><p class="r">${p.resposta}</p><a class="bt" href="${faz}">${p.cta}</a><p class="mini">${p.mini}</p></div>
