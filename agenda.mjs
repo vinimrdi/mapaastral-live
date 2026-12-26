@@ -38,6 +38,12 @@ if (SECO) {
   resumo(`Conferência a seco: ${fila.length * REDES.length} envios aceitos pela ferramenta do Buffer. Nada foi publicado.`);
   process.exit(0);
 }
+// Trava: enquanto o arquivo PARADO existir na pasta da fila, nada é agendado, com ou sem chave.
+const trava = path.join(pasta, 'PARADO');
+if (fs.existsSync(trava)) {
+  resumo(`**Fila parada.** ${fs.readFileSync(trava, 'utf8').trim()} Nada foi publicado.`);
+  process.exit(0);
+}
 if (!process.env.BUFFER_API_KEY) {
   resumo('**Falta a chave do Buffer.** Crie o segredo BUFFER_API_KEY neste repositório. Nada foi publicado.');
   process.exit(0);

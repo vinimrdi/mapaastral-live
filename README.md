@@ -6,6 +6,7 @@ Fila, vídeos e robô de publicação. Este ramo não vai para o site.
 - `fila/*.mp4`: os vídeos, 1080 x 1920.
 - `agenda.mjs`: agenda o TikTok no Buffer. O Instagram sai pelo Muse, fora daqui. Roda a cada 3 horas pela tarefa "Reels". Nunca agenda o mesmo dia duas vezes.
 - Conferir sem mandar nada: `npm i -g @bufferapp/cli@3.1.0 && node agenda.mjs fila --seco`.
+- **Trava**: enquanto existir `fila/PARADO`, o robô não agenda nada.
 - Parar tudo: desligar a tarefa "Reels" em Actions e pausar a fila no Buffer.
 - Trocar um post que ainda não foi agendado: mudar `fila/fila.json`. Depois de agendado, a mudança é no Buffer.
 - A chave do Buffer mora só no segredo `BUFFER_API_KEY`. Nunca neste ramo.
