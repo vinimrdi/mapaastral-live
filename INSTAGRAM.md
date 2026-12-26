@@ -1,5 +1,7 @@
 # Reels para agendar no Instagram pelo Muse
 
+**PAUSADO em 26/12, 16h. Não agende nenhuma data abaixo: os vídeos estão sendo refeitos nas cores por signo. Se algo já estiver agendado no Muse, cancele.**
+
 **Esta versão substitui todas as anteriores.** Os nomes dos arquivos são iguais aos antigos. Se algum Reel antigo já foi agendado ou baixado, apague e use o deste pacote. Baixe só por estes links, que são os arquivos originais. O som mudou em todos.
 
 Conta: @mapaastral.live. Sempre às 19:00 de Brasília (GMT-3). O primeiro sai hoje, 26/12, assim que estiver pronto. Depois, agende as 12 datas abaixo, de 27/12/2026 a 09/01/2027.
