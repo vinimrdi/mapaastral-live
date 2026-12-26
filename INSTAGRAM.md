@@ -51,7 +51,7 @@ Este Reel não se repete em 27/12.
 ```
 Você conversa com todo mundo. Poucos sabem o que você está sentindo.
 
-Quem sabe? Marca aqui.
+Quem é a pessoa que sabe?
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -67,7 +67,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 ```
 Lua em Virgem, lá no céu e talvez no seu mapa. Você se cobra em silêncio. Quem convive acha que está tudo certo.
 
-Sou eu ou não sou eu? Responde aqui.
+Para quem você contou isso pela última vez?
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -99,7 +99,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 ```
 Lua em Libra: dizer não ainda te custa. Você aceita o convite e passa o dia pensando em como sair.
 
-Manda para quem já fez isso com você.
+Qual foi o último convite que você aceitou assim?
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -117,7 +117,7 @@ Você nem falou nada e já acham que tem história aí. Ascendente em Escorpião
 
 E você, o que acham de você no primeiro minuto?
 
-O som é nosso e está livre. Usa no seu vídeo e marca a gente.
+O som é nosso e está livre. Pode usar no seu vídeo.
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -149,9 +149,9 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 ```
 Entrou, falou alto, riu. Acham que você não tem vergonha de nada. Você sabe que não é bem assim.
 
-Marca a pessoa que chega assim.
+O que você estava pensando nessa hora?
 
-O som é nosso e está livre. Usa no seu vídeo e marca a gente.
+O som é nosso e está livre. Pode usar no seu vídeo.
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -185,7 +185,7 @@ Acham que você não liga para a opinião dos outros. Você liga para a de três
 
 Quem são as três?
 
-O som é nosso e está livre. Usa no seu vídeo e marca a gente.
+O som é nosso e está livre. Pode usar no seu vídeo.
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -201,7 +201,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 ```
 Lua em Capricórnio: primeiro você resolve. Sentir fica para depois, quando a casa dorme.
 
-Manda para quem resolve tudo.
+O que ficou para depois hoje?
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -219,7 +219,7 @@ Acham que você tem tudo sob controle. Tem a lista. O controle é outra coisa.
 
 Qual é o seu Ascendente? A hora costuma estar na certidão.
 
-O som é nosso e está livre. Usa no seu vídeo e marca a gente.
+O som é nosso e está livre. Pode usar no seu vídeo.
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
@@ -235,7 +235,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta
 ```
 Lua em Aquário: quando sente demais, você some. Volta depois, como se nada tivesse acontecido.
 
-Manda para quem está te devendo um oi.
+Quanto tempo durou o último sumiço?
 
 Faça o seu mapa grátis pelo link da bio. São três perguntas, sem criar conta.
 
