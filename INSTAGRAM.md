@@ -1,6 +1,6 @@
 # Agenda do Instagram e do TikTok
 
-> **Situação lida nas duas listas em 27/12, 12h58:** Instagram com 25 itens, TikTok com 48, sem repetidos. Lua em Leão já saiu. Na arte nova, nas duas redes: as 12 previsões e os 10 Reels até 5 de janeiro. Não enviar esses de novo. O que ainda está na arte antiga se troca pelo [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 13h42:** Instagram com 30 itens, TikTok com 48, sem repetidos. Na arte nova, nas duas redes: as 12 previsões e os 15 Reels até 10 de janeiro. Não enviar esses de novo, salvo a correção de legenda de Ascendente em Leão e Lua em Capricórnio. O que falta está no [TROCA-B.md](TROCA-B.md).
 
 **O agendamento é feito nos agendadores nativos: Instagram ou Meta Business Suite, e TikTok Studio. Sem Buffer. Antes de agendar uma peça, confira a lista de programados, para não sair duas vezes.**
 
@@ -344,6 +344,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 06/01, Lua em Capricórnio
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-06-lua-capricornio.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-06-lua-capricornio-capa.jpg) · Som: Virada de terra
 
 ```
@@ -379,6 +381,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 ## 07/01, Ascendente em Sagitário
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-07-ascendente-sagitario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-07-ascendente-sagitario-capa.jpg) · Som: Virada de fogo
 
@@ -416,6 +420,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 08/01, Ascendente em Capricórnio
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-08-ascendente-capricornio.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-08-ascendente-capricornio-capa.jpg) · Som: Virada de terra
 
 ```
@@ -452,6 +458,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 09/01, Lua em Aquário
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-09-lua-aquario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-09-lua-aquario-capa.jpg) · Som: Virada de ar
 
 ```
@@ -469,6 +477,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 ## 10/01, Faz com este som
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-10-o-som-da-virada.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-10-o-som-da-virada-capa.jpg) · Som: Virada de agua
 
