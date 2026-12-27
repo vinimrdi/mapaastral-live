@@ -4,7 +4,7 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 **Situação lida nas duas listas em 27/12/2026, 14h59:** Instagram com 36 itens, TikTok com 48, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e 5 posts de signo no TikTok: Peixes, Touro, Virgem, Câncer e Leão. Não enviar esses de novo.
 
-**Refazer só a legenda:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1, nas duas redes, porque o texto trata a pessoa no masculino. Lua em Gêmeos, 18/1, e Lua em Câncer, 20/1, só no TikTok, porque a data da Lua está errada. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md).
+**Refazer só a legenda:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1, nas duas redes, porque o texto trata a pessoa no masculino. Lua em Gêmeos, 18/1, e Lua em Câncer, 20/1, só no TikTok, porque a data da Lua está errada. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md). Touro, post de signo, 4/1, 12:15, só no TikTok: a lista diz que a quadratura é exata às 13h28 do dia 4, mas ela é exata no dia 3, perto de 11h55. O texto certo está em [LEGENDAS-SIGNOS.md](LEGENDAS-SIGNOS.md).
 
 **Instagram parado hoje:** em 27/12 ele recusou os Reels de 17/1 e 18/1 e o carrossel de 31/12. A data não é a causa. Voltar em 28/12, depois das 15:00, uma peça por vez, começando por Peixes. Se recusar, parar.
 

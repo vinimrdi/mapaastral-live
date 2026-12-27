@@ -247,7 +247,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 11. 04/01, 12:15: Touro, 4 de janeiro
 
-**TikTok: feito, não enviar de novo. Instagram: falta trocar, a antiga continua na lista.**
+**TikTok: arte certa, refazer só a legenda. Instagram: falta trocar, a antiga continua na lista.**
 
 **Vênus, sua regente, aprofunda os vínculos de Touro.**
 

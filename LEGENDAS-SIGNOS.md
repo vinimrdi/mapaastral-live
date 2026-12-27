@@ -37,7 +37,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 09. Touro, post de signo
 
-- TikTok: feito, não enviar de novo
+- TikTok: a arte está certa, refazer só a legenda, seg 04/01, 12:15, até 11:15
 - Instagram: seg 04/01, 12:15, trocar até 11:15
 
 **Instagram**
