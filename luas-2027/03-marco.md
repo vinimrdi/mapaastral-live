@@ -24,6 +24,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🗓️🌙 O calendário lunar de março de 2027, dia a dia.
 
@@ -62,6 +64,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌑♓ A Lua nova em Peixes abre espaço para a imaginação.
 
@@ -97,6 +101,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
 
 ```
 🌓♊ O quarto crescente em Gêmeos dá clareza às conversas.
@@ -134,6 +140,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
+
 ```
 🌕♎ A Lua cheia em Libra traz novidade às parcerias.
 
@@ -170,6 +178,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
 
 ```
 ♊ Quem tem o Ascendente em Gêmeos vive as Luas de março nestas casas:
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌗♑ O quarto minguante em Capricórnio reorganiza prioridades.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de março, em uma página.

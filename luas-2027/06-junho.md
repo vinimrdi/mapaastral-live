@@ -26,6 +26,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
+
 ```
 🌑♊ A Lua nova em Gêmeos favorece o estudo e a escrita.
 
@@ -59,6 +61,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🗓️🌙 O calendário lunar de junho de 2027, dia a dia.
@@ -98,6 +102,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌓♍ O quarto crescente em Virgem organiza as ideias.
 
@@ -134,6 +140,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
 
 ```
 ♍ Quem tem o Ascendente em Virgem vive as Luas de junho nestas casas:
@@ -174,6 +182,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
+
 ```
 🌕♐ A Lua cheia em Sagitário dá estrutura a planos amplos.
 
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
+
 ```
 🌗♈ O quarto minguante em Áries depura as intenções.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de junho, em uma página.

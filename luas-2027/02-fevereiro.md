@@ -24,6 +24,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🗓️🌙 O calendário lunar de fevereiro de 2027, dia a dia.
 
@@ -62,6 +64,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
+
 ```
 🌑♒ Uma Lua nova com eclipse renova os seus projetos coletivos.
 
@@ -98,6 +102,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
 
 ```
 ♉ Quem tem o Ascendente em Touro vive as Luas de fevereiro nestas casas:
@@ -138,6 +144,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌓♉ O quarto crescente em Touro consolida o que tem valor.
 
@@ -173,6 +181,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
 
 ```
 🌕♍ A Lua cheia em Virgem revela o que a rotina precisa ajustar.
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
+
 ```
 🌗♐ O quarto minguante em Sagitário revê a rota.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de fevereiro, em uma página.

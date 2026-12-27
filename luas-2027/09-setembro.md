@@ -24,6 +24,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🗓️🌙 O calendário lunar de setembro de 2027, dia a dia.
 
@@ -62,6 +64,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
+
 ```
 🌓♐ O quarto crescente em Sagitário une visão e detalhe.
 
@@ -98,6 +102,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
 
 ```
 ♐ Quem tem o Ascendente em Sagitário vive as Luas de setembro nestas casas:
@@ -138,6 +144,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌕♓ A Lua cheia em Peixes dá voz à intuição.
 
@@ -173,6 +181,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌗♋ O quarto minguante em Câncer favorece o cuidado com a casa.
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
+
 ```
 🌑♎ A Lua nova em Libra aprofunda acordos.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de setembro, em uma página.

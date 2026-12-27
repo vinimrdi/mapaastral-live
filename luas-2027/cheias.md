@@ -28,6 +28,8 @@ Imagem da Lua: NASA.
 
 TikTok
 
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
+
 ```
 🌕🐺 A Lua do Lobo é a primeira Lua cheia de 2027 e a mais próxima da Terra no ano.
 
@@ -69,6 +71,8 @@ Imagem da Lua: NASA.
 ```
 
 TikTok
+
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
 
 ```
 🌕❄️ A Lua da Neve traz um eclipse penumbral visível no Brasil.
@@ -112,6 +116,8 @@ Imagem da Lua: NASA.
 
 TikTok
 
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
+
 ```
 🌕🪱 A Lua da Minhoca anuncia o degelo no Hemisfério Norte.
 
@@ -153,6 +159,8 @@ Imagem da Lua: NASA.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌕🌸 A Lua Rosa deve o nome a uma flor.
@@ -196,6 +204,8 @@ Imagem da Lua: NASA.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌕💐 A Lua das Flores de 2027 é também uma Lua Azul.
 
@@ -237,6 +247,8 @@ Imagem da Lua: NASA.
 ```
 
 TikTok
+
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
 
 ```
 🌕🍓 A Lua do Morango marca o tempo da colheita silvestre.
@@ -280,6 +292,8 @@ Imagem da Lua: NASA.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌕🦌 A Lua do Veado é a Lua cheia mais distante da Terra em 2027.
 
@@ -321,6 +335,8 @@ Imagem da Lua: NASA.
 ```
 
 TikTok
+
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
 
 ```
 🌕🐟 A Lua do Esturjão traz um eclipse penumbral na madrugada do Brasil.
@@ -364,6 +380,8 @@ Imagem da Lua: NASA.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌕🌾 A Lua da Colheita é a Lua cheia mais próxima do equinócio de setembro.
 
@@ -405,6 +423,8 @@ Imagem da Lua: NASA.
 ```
 
 TikTok
+
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
 
 ```
 🌕🏹 A Lua do Caçador vem logo depois da colheita.
@@ -448,6 +468,8 @@ Imagem da Lua: NASA.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌕🦫 A Lua do Castor fala de abrigo e provisão.
 
@@ -489,6 +511,8 @@ Imagem da Lua: NASA.
 ```
 
 TikTok
+
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
 
 ```
 🌕🧊 A Lua Fria encerra as Luas cheias de 2027.

@@ -24,6 +24,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🗓️🌙 O calendário lunar de outubro de 2027, dia a dia.
 
@@ -62,6 +64,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌓♑ O quarto crescente em Capricórnio favorece o avanço profissional.
 
@@ -97,6 +101,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
 
 ```
 🌕♈ A Lua cheia em Áries consolida uma decisão pessoal.
@@ -134,6 +140,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
 
 ```
 ♑ Quem tem o Ascendente em Capricórnio vive as Luas de outubro nestas casas:
@@ -174,6 +182,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌗♋ O quarto minguante em Câncer resolve assuntos de família.
 
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌑♏ A Lua nova em Escorpião transforma a confiança.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de outubro, em uma página.

@@ -24,6 +24,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🗓️🌙 O calendário lunar de dezembro de 2027, dia a dia.
 
@@ -62,6 +64,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌓♓ O quarto crescente em Peixes dá constância ao afeto.
 
@@ -97,6 +101,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
 
 ```
 🌕♊ A Lua cheia em Gêmeos dá precisão à palavra.
@@ -134,6 +140,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌗♍ O quarto minguante em Virgem favorece o balanço do ano.
 
@@ -170,6 +178,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 ♓ Quem tem o Ascendente em Peixes vive as Luas de dezembro nestas casas:
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌑♑ A última Lua nova de 2027 prepara 2028.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de dezembro, em uma página.

@@ -26,6 +26,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌑♋ A Lua nova em Câncer fortalece a casa e a memória.
 
@@ -59,6 +61,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🗓️🌙 O calendário lunar de julho de 2027, dia a dia.
@@ -98,6 +102,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
+
 ```
 🌓♎ O quarto crescente em Libra equilibra parceria e família.
 
@@ -133,6 +139,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
 
 ```
 🌕♑ A Lua cheia em Capricórnio define responsabilidades.
@@ -170,6 +178,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
 
 ```
 ♎ Quem tem o Ascendente em Libra vive as Luas de julho nestas casas:
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌗♉ O quarto minguante em Touro revê gastos e compromissos.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de julho, em uma página.

@@ -24,6 +24,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🗓️🌙 O calendário lunar de novembro de 2027, dia a dia.
 
@@ -62,6 +64,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
+
 ```
 🌓♒ O quarto crescente em Aquário mobiliza amizades.
 
@@ -98,6 +102,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: ar, instrumental sem voz. Busca sugerida: `wind flute meditation`
 
 ```
 ♒ Quem tem o Ascendente em Aquário vive as Luas de novembro nestas casas:
@@ -138,6 +144,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌕♉ A Lua cheia em Touro favorece a estabilidade.
 
@@ -173,6 +181,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
 
 ```
 🌗♌ O quarto minguante em Leão devolve entusiasmo a uma obra.
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
+
 ```
 🌑♐ A Lua nova em Sagitário inspira viagens e estudos.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de novembro, em uma página.

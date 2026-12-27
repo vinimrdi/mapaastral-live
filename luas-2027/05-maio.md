@@ -24,6 +24,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🗓️🌙 O calendário lunar de maio de 2027, dia a dia.
 
@@ -62,6 +64,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: terra, instrumental sem voz. Busca sugerida: `forest nature meditation`
+
 ```
 🌑♉ A Lua nova em Touro amplia o conforto e pede medida.
 
@@ -97,6 +101,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
 
 ```
 🌓♌ O quarto crescente em Leão dá disciplina à criação.
@@ -134,6 +140,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌕♏ Pela segunda vez seguida, a Lua cheia ocorre em Escorpião.
 
@@ -170,6 +178,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: fogo, instrumental sem voz. Busca sugerida: `warm acoustic meditation`
 
 ```
 ♌ Quem tem o Ascendente em Leão vive as Luas de maio nestas casas:
@@ -210,6 +220,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 TikTok
 
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
+
 ```
 🌗♓ O quarto minguante em Peixes equilibra descanso e trabalho.
 
@@ -243,6 +255,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 TikTok
+
+Som no TikTok: água, instrumental sem voz. Busca sugerida: `ocean piano meditation`
 
 ```
 🌙🗓️ As Luas de maio, em uma página.
