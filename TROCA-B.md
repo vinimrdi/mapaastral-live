@@ -12,6 +12,8 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 **Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok não há mais trocas: só 5 legendas a refazer.
 
+**Post novo, nas duas redes:** Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. Ainda não está em nenhuma lista. Não substitui nada. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). No Instagram, entra logo depois de Peixes.
+
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
 **Pacotes:** [os 12 posts de signo](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/posts-de-signo.zip), [os Reels que faltam e os de legenda a corrigir](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/reels-que-faltam.zip).
