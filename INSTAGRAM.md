@@ -1,6 +1,6 @@
 # Agenda do Instagram e do TikTok
 
-> **Situação lida nas duas listas em 27/12, 14h12:** Instagram com 35 itens, TikTok com 48, sem repetidos. Na arte nova, nas duas redes: as 12 previsões e os 20 Reels até 15 de janeiro. Não enviar esses de novo, salvo a correção de legenda de Ascendente em Leão e Lua em Capricórnio. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 14h46:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
 >
 > **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
@@ -692,6 +692,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 16/01, Lua em Touro
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro-capa.jpg) · Som: Virada de terra
 
 ```
@@ -709,6 +711,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 ## 17/01, Ascendente em Áries
+
+**TikTok: feito. Instagram: ainda não está na lista, tentar em seg 28/12, depois das 19:00.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries-capa.jpg) · Som: Virada de fogo
 
@@ -728,6 +732,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 18/01, Lua em Gêmeos
 
+**TikTok: feito. Instagram: ainda não está na lista, tentar em ter 29/12, depois das 19:00.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos-capa.jpg) · Som: Virada de ar
 
 ```
@@ -745,6 +751,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 ## 20/01, Lua em Câncer
+
+**TikTok: feito. Instagram: ainda não está na lista, tentar em qui 31/12, depois das 19:00.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer-capa.jpg) · Som: Virada de agua
 
