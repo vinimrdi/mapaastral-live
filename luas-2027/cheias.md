@@ -1,6 +1,6 @@
 # Legendas dos 12 posts das Luas cheias de 2027
 
-**NÃO AGENDAR antes da aprovação do Vinicius.** Agenda e situação: [LUAS-2027.md](../LUAS-2027.md).
+Aprovados pelo Vinicius em 27/12/2026. São adicionais aos posts de fase: nada é excluído por causa deles. Antes de enviar, olhar a lista de programados. Agenda e situação: [LUAS-2027.md](../LUAS-2027.md).
 
 ## sex 22/01, 12:15: Lua do Lobo
 
@@ -44,7 +44,7 @@ Imagem da Lua: NASA.
 #luacheia #luadolobo #mapaastral
 ```
 
-## sáb 20/02, 12:15: Lua da Neve
+## sáb 20/02, 17:00: Lua da Neve
 
 [Imagem 03-lua-da-neve.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/03-lua-da-neve.jpg)
 
@@ -128,7 +128,7 @@ Imagem da Lua: NASA.
 #luacheia #luadaminhoca #mapaastral
 ```
 
-## ter 20/04, 12:15: Lua Rosa
+## ter 20/04, 17:00: Lua Rosa
 
 [Imagem 05-lua-rosa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/05-lua-rosa.jpg)
 
@@ -212,7 +212,7 @@ Imagem da Lua: NASA.
 #luacheia #luadasflores #mapaastral
 ```
 
-## sex 18/06, 12:15: Lua do Morango
+## sex 18/06, 17:00: Lua do Morango
 
 [Imagem 07-lua-do-morango.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/07-lua-do-morango.jpg)
 
@@ -296,7 +296,7 @@ Imagem da Lua: NASA.
 #luacheia #luadoveado #mapaastral
 ```
 
-## seg 16/08, 12:15: Lua do Esturjão
+## seg 16/08, 17:00: Lua do Esturjão
 
 [Imagem 09-lua-do-esturjao.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/09-lua-do-esturjao.jpg)
 
@@ -338,7 +338,7 @@ Imagem da Lua: NASA.
 #luacheia #luadoesturjao #mapaastral
 ```
 
-## qua 15/09, 12:15: Lua da Colheita
+## qua 15/09, 17:00: Lua da Colheita
 
 [Imagem 10-lua-da-colheita.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/10-lua-da-colheita.jpg)
 
@@ -422,7 +422,7 @@ Imagem da Lua: NASA.
 #luacheia #luadocacador #mapaastral
 ```
 
-## sáb 13/11, 12:15: Lua do Castor
+## sáb 13/11, 17:00: Lua do Castor
 
 [Imagem 12-lua-do-castor.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/12-lua-do-castor.jpg)
 
