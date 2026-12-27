@@ -55,7 +55,7 @@ ${schema}
 <main id="conteudo"><div class="w">
 <nav class="trilha" aria-label="Onde você está"><a href="${casa}">Início</a> / ${p.nome}</nav>
 <div class="abre${p.figura ? '' : ' so'}"><div><h1>${p.h1}</h1><p class="r">${p.resposta}</p>${acao}${p.mini ? `<p class="mini">${p.mini}</p>` : ''}</div>
-${p.figura}</div>${p.corpo.trim()}
+${p.figura.startsWith('<table') ? `<div class="cartao">${p.figura}</div>` : p.figura}</div>${p.corpo.trim()}
 </div>
 ${p.fim ? `<div class="fim"><div class="w"><h2>${p.fim[0]}</h2><p>${p.fim[1]}</p><a class="bt${p.slug === 'planos' ? ' s' : ''}" href="${faz}">${p.cta}</a></div></div>` : ''}</main>
 <footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', [...LER, ...MAIS], `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>

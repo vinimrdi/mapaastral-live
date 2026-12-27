@@ -76,3 +76,15 @@ button.bt{border:0;font:inherit;font-weight:600;cursor:pointer}#fa .bt{font-weig
 @media(min-width:600px){.doze,.meses{grid-template-columns:1fr 1fr;gap:40px}}@media(min-width:900px){.doze,.meses{grid-template-columns:repeat(3,1fr)}}
 @media print{header,footer,.trilha,.fim,.abre .bt,.abre .mini,.meses~*,section~section,#imp{display:none!important}html,body{background:#fff;color:#000}.abre{padding:0}.meses{grid-template-columns:repeat(3,1fr);gap:12px}.meses table,.meses h3{font-size:11px;line-height:1.2}.meses th,.meses td{padding:3px 4px 3px 0;color:#000;border-color:#bbb}.meses>div{break-inside:avoid}section{padding:0;border:0}h1{font-size:28px}h2,.abre .r{font-size:14px}}
 @media(max-width:599px){table.asc td{letter-spacing:-.03em}}
+/* versao 5.1: noite e papel, a mesma regra do app. Creme e leitura e dado. Escuro e abertura, ceu e chamada final. Laranja e so o botao principal. */
+main section:not(.fim),.abre figure:has(.mes){--n0:#FAF3E7;--n1:#F1E8D8;--osso:#10231C;--apoio:#42564D;--uru2:#10231C;--fio:rgba(16,35,28,.16);--favor:#146B54;--foco:#5A6A62;--cuida:#B3261E;color:var(--osso);color-scheme:light}
+main section:not(.fim){background:var(--n0);box-shadow:0 0 0 100vmax var(--n0);clip-path:inset(0 -100vmax);border-top:0}main section:not(.fim)+section:not(.fim):before{content:"";display:block;border-top:1px solid var(--fio);margin-top:-48px;padding-top:48px}#ofertas{padding-top:48px!important}
+main section:not(.fim) .erro{color:#B3261E}main section:not(.fim) #fa input[aria-invalid]{border-color:#B3261E}main section:not(.fim) #fa input[type=email]{background:#FFF9EF}
+.abre figure:has(.mes){background:#FFF9EF;border-radius:18px;padding:20px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55)}
+.of,.of.um{border:1px solid rgba(16,35,28,.12);border-radius:18px;background:#FFF9EF;padding:24px;box-shadow:0 1px 2px rgba(16,35,28,.05),0 10px 28px -14px rgba(16,35,28,.22)}.ofs{gap:24px}
+@media(min-width:900px){main section:not(.fim)+section:not(.fim):before{margin-top:-72px;padding-top:72px}.ofs{gap:24px}.of:not(.um){padding-top:calc(24px + 1.9em)}}
+.of .rec{color:var(--apoio)}
+@media print{main section:not(.fim){background:none;box-shadow:none;clip-path:none}}
+/* tabela na abertura: cartao creme */
+.cartao{--osso:#10231C;--apoio:#42564D;--fio:rgba(16,35,28,.16);color:var(--osso);background:#FFF9EF;border-radius:18px;padding:20px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55)}.cartao table{margin-top:0}
+main section:not(.fim)+section:not(.fim){margin-top:-1px}
