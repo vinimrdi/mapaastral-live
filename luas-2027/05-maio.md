@@ -1,6 +1,6 @@
 # Legendas dos posts derivados de maio de 2027
 
-Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#maio). Horários de Brasília. Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
+Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#maio). Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
 
 ## seg 03/05, 12:15: Calendário de maio
 
@@ -9,13 +9,11 @@ Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#maio). Ho
 Instagram
 
 ```
-O calendário lunar de maio de 2027, dia a dia.
+🗓️🌙 O calendário lunar de maio de 2027, dia a dia.
 
 Neste mês, a Lua cresce do dia 6 ao dia 20 e míngua do dia 20 até o fim do mês.
 
 No quarto minguante, a Lua nasce por volta da meia-noite e continua visível pela manhã.
-
-O desenho mostra a Lua ao meio-dia de Brasília.
 
 Salve para consultar durante o mês.
 
@@ -27,7 +25,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O calendário lunar de maio de 2027, dia a dia.
+🗓️🌙 O calendário lunar de maio de 2027, dia a dia.
 
 Neste mês, a Lua cresce do dia 6 ao dia 20 e míngua do dia 20 até o fim do mês.
 
@@ -47,13 +45,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-A Lua nova em Touro amplia o conforto e pede medida.
+🌑♉ A Lua nova em Touro amplia o conforto e pede medida.
 
-Em 6 de maio, às 7h58, a Lua nova ocorre a 15° de Touro, signo de Terra regido por Vênus.
+Em 6 de maio, às 7h58, a Lua nova ocorre a 15° de Touro ♉, signo de Terra regido por Vênus.
 
 A Lua forma quadratura com Júpiter, em Leão. O desejo de abundância encontra o cuidado com o orçamento, e o ciclo favorece escolhas de qualidade.
 
-A Lua permanece em Touro até as 8h06 do dia 7. Horário de Brasília.
+A Lua permanece em Touro até as 8h06 do dia 7.
 
 O que é conforto de verdade para você?
 
@@ -65,11 +63,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-A Lua nova em Touro amplia o conforto e pede medida.
+🌑♉ A Lua nova em Touro amplia o conforto e pede medida.
 
-Em 6 de maio, às 7h58, a Lua nova ocorre a 15° de Touro, signo de Terra regido por Vênus. A Lua forma quadratura com Júpiter, em Leão. O desejo de abundância encontra o cuidado com o orçamento, e o ciclo favorece escolhas de qualidade.
-
-Horário de Brasília.
+Em 6 de maio, às 7h58, a Lua nova ocorre a 15° de Touro ♉, signo de Terra regido por Vênus. A Lua forma quadratura com Júpiter, em Leão. O desejo de abundância encontra o cuidado com o orçamento, e o ciclo favorece escolhas de qualidade.
 
 O que é conforto de verdade para você?
 
@@ -85,13 +81,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto crescente em Leão dá disciplina à criação.
+🌓♌ O quarto crescente em Leão dá disciplina à criação.
 
-Em 13 de maio, à 1h43, a Lua chega ao quarto crescente a 22° de Leão, signo de Fogo regido pelo Sol.
+Em 13 de maio, à 1h43, a Lua chega ao quarto crescente a 22° de Leão ♌, signo de Fogo regido pelo Sol.
 
 A Lua forma trígono com Saturno, em Áries. O talento encontra método, e uma obra avança quando tem horário na agenda.
 
-A Lua permanece em Leão até as 15h05 do dia 13. Horário de Brasília.
+A Lua permanece em Leão até as 15h05 do dia 13.
 
 Que projeto criativo merece uma hora por semana?
 
@@ -103,11 +99,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto crescente em Leão dá disciplina à criação.
+🌓♌ O quarto crescente em Leão dá disciplina à criação.
 
-Em 13 de maio, à 1h43, a Lua chega ao quarto crescente a 22° de Leão, signo de Fogo regido pelo Sol. A Lua forma trígono com Saturno, em Áries. O talento encontra método, e uma obra avança quando tem horário na agenda.
-
-Horário de Brasília.
+Em 13 de maio, à 1h43, a Lua chega ao quarto crescente a 22° de Leão ♌, signo de Fogo regido pelo Sol. A Lua forma trígono com Saturno, em Áries. O talento encontra método, e uma obra avança quando tem horário na agenda.
 
 Que projeto criativo merece uma hora por semana?
 
@@ -123,13 +117,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-Pela segunda vez seguida, a Lua cheia ocorre em Escorpião.
+🌕♏ Pela segunda vez seguida, a Lua cheia ocorre em Escorpião.
 
-Em 20 de maio, às 7h59, a Lua cheia ocorre a 29° de Escorpião, signo de Água regido por Marte e, na tradição moderna, por Plutão.
+Em 20 de maio, às 7h59, a Lua cheia ocorre a 29° de Escorpião ♏, signo de Água regido por Marte e, na tradição moderna, por Plutão.
 
 A anterior foi em 20 de abril, a 0° do signo. Esta ocorre no último grau e conclui o assunto que surgiu naquela data: um acordo, um segredo ou uma partilha.
 
-A Lua permanece em Escorpião até as 9h27 do dia 20. Horário de Brasília.
+A Lua permanece em Escorpião até as 9h27 do dia 20.
 
 O que mudou para você desde 20 de abril?
 
@@ -141,11 +135,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-Pela segunda vez seguida, a Lua cheia ocorre em Escorpião.
+🌕♏ Pela segunda vez seguida, a Lua cheia ocorre em Escorpião.
 
-Em 20 de maio, às 7h59, a Lua cheia ocorre a 29° de Escorpião, signo de Água regido por Marte e, na tradição moderna, por Plutão. A anterior foi em 20 de abril, a 0° do signo. Esta ocorre no último grau e conclui o assunto que surgiu naquela data: um acordo, um segredo ou uma partilha.
-
-Horário de Brasília.
+Em 20 de maio, às 7h59, a Lua cheia ocorre a 29° de Escorpião ♏, signo de Água regido por Marte e, na tradição moderna, por Plutão. A anterior foi em 20 de abril, a 0° do signo. Esta ocorre no último grau e conclui o assunto que surgiu naquela data: um acordo, um segredo ou uma partilha.
 
 O que mudou para você desde 20 de abril?
 
@@ -161,12 +153,12 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-Quem tem o Ascendente em Leão vive as Luas de maio nestas casas:
+♌ Quem tem o Ascendente em Leão vive as Luas de maio nestas casas:
 
-6 de maio, Lua nova em Touro: casa 10, carreira.
-13 de maio, quarto crescente em Leão: casa 1, identidade.
-20 de maio, Lua cheia em Escorpião: casa 4, casa e família.
-28 de maio, quarto minguante em Peixes: casa 8, intimidade e partilha.
+🌑 6 de maio, Lua nova em Touro ♉: casa 10, carreira.
+🌓 13 de maio, quarto crescente em Leão ♌: casa 1, identidade.
+🌕 20 de maio, Lua cheia em Escorpião ♏: casa 4, casa e família.
+🌗 28 de maio, quarto minguante em Peixes ♓: casa 8, intimidade e partilha.
 
 A contagem usa casas de signo inteiro: Leão é a casa 1, e os outros signos seguem a ordem do zodíaco. Para saber o seu Ascendente, é preciso a hora de nascimento.
 
@@ -180,12 +172,12 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-Quem tem o Ascendente em Leão vive as Luas de maio nestas casas:
+♌ Quem tem o Ascendente em Leão vive as Luas de maio nestas casas:
 
-6 de maio, Lua nova em Touro: casa 10, carreira.
-13 de maio, quarto crescente em Leão: casa 1, identidade.
-20 de maio, Lua cheia em Escorpião: casa 4, casa e família.
-28 de maio, quarto minguante em Peixes: casa 8, intimidade e partilha.
+🌑 6 de maio, Lua nova em Touro ♉: casa 10, carreira.
+🌓 13 de maio, quarto crescente em Leão ♌: casa 1, identidade.
+🌕 20 de maio, Lua cheia em Escorpião ♏: casa 4, casa e família.
+🌗 28 de maio, quarto minguante em Peixes ♓: casa 8, intimidade e partilha.
 
 O Ascendente depende da hora de nascimento. Qual é o seu?
 
@@ -201,13 +193,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto minguante em Peixes equilibra descanso e trabalho.
+🌗♓ O quarto minguante em Peixes equilibra descanso e trabalho.
 
-Em 28 de maio, às 10h57, a Lua chega ao quarto minguante a 7° de Peixes, signo de Água regido por Júpiter e, na tradição moderna, por Netuno.
+Em 28 de maio, às 10h57, a Lua chega ao quarto minguante a 7° de Peixes ♓, signo de Água regido por Júpiter e, na tradição moderna, por Netuno.
 
 A Lua opõe-se a Marte, em Virgem, e forma quadratura com Urano, em Gêmeos. A agenda cheia dá lugar a pausas, e o corpo indica o ritmo.
 
-A Lua permanece em Peixes até as 7h39 do dia 30. Horário de Brasília.
+A Lua permanece em Peixes até as 7h39 do dia 30.
 
 Como você descansa quando a semana acelera?
 
@@ -219,11 +211,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto minguante em Peixes equilibra descanso e trabalho.
+🌗♓ O quarto minguante em Peixes equilibra descanso e trabalho.
 
-Em 28 de maio, às 10h57, a Lua chega ao quarto minguante a 7° de Peixes, signo de Água regido por Júpiter e, na tradição moderna, por Netuno. A Lua opõe-se a Marte, em Virgem, e forma quadratura com Urano, em Gêmeos. A agenda cheia dá lugar a pausas, e o corpo indica o ritmo.
-
-Horário de Brasília.
+Em 28 de maio, às 10h57, a Lua chega ao quarto minguante a 7° de Peixes ♓, signo de Água regido por Júpiter e, na tradição moderna, por Netuno. A Lua opõe-se a Marte, em Virgem, e forma quadratura com Urano, em Gêmeos. A agenda cheia dá lugar a pausas, e o corpo indica o ritmo.
 
 Como você descansa quando a semana acelera?
 
@@ -239,11 +229,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-As Luas de maio, em uma página.
+🌙🗓️ As Luas de maio, em uma página.
 
 Maio tratou de conforto, disciplina criativa, partilha e descanso. Foram quatro fases: uma em signo de Fogo, uma em signo de Terra e duas em signos de Água.
 
-A próxima fase é a Lua nova em Gêmeos, em 4 de junho, às 16h40. Horário de Brasília.
+🌑♊ A próxima fase é a Lua nova em Gêmeos, em 4 de junho, às 16h40.
 
 Qual dessas Luas marcou o seu mês?
 
@@ -255,11 +245,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-As Luas de maio, em uma página.
+🌙🗓️ As Luas de maio, em uma página.
 
 Maio tratou de conforto, disciplina criativa, partilha e descanso. Foram quatro fases: uma em signo de Fogo, uma em signo de Terra e duas em signos de Água.
 
-A próxima fase é a Lua nova em Gêmeos, em 4 de junho, às 16h40. Horário de Brasília.
+🌑♊ A próxima fase é a Lua nova em Gêmeos, em 4 de junho, às 16h40.
 
 Qual delas marcou o seu mês?
 

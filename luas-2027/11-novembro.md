@@ -1,6 +1,6 @@
 # Legendas dos posts derivados de novembro de 2027
 
-Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#novembro). Horários de Brasília. Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
+Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#novembro). Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
 
 ## qua 03/11, 12:15: Calendário de novembro
 
@@ -9,13 +9,11 @@ Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#novembro)
 Instagram
 
 ```
-O calendário lunar de novembro de 2027, dia a dia.
+🗓️🌙 O calendário lunar de novembro de 2027, dia a dia.
 
 Neste mês, a Lua cresce até o dia 14, míngua do dia 14 ao dia 28 e volta a crescer em seguida.
 
 A fase descreve o ângulo entre o Sol e a Lua: 0° na nova, 90° no quarto crescente, 180° na cheia e 270° no quarto minguante.
-
-O desenho mostra a Lua ao meio-dia de Brasília.
 
 Salve para consultar durante o mês.
 
@@ -27,7 +25,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O calendário lunar de novembro de 2027, dia a dia.
+🗓️🌙 O calendário lunar de novembro de 2027, dia a dia.
 
 Neste mês, a Lua cresce até o dia 14, míngua do dia 14 ao dia 28 e volta a crescer em seguida.
 
@@ -47,13 +45,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto crescente em Aquário mobiliza amizades.
+🌓♒ O quarto crescente em Aquário mobiliza amizades.
 
-Em 6 de novembro, às 5h00, a Lua chega ao quarto crescente a 13° de Aquário, signo de Ar regido por Saturno e, na tradição moderna, por Urano.
+Em 6 de novembro, às 5h00, a Lua chega ao quarto crescente a 13° de Aquário ♒, signo de Ar regido por Saturno e, na tradição moderna, por Urano.
 
 A Lua forma sextil com Marte, em Sagitário. Um projeto em grupo ganha ritmo, e um convite leva a outros círculos.
 
-A Lua permanece em Aquário até as 14h09 do dia 7. Horário de Brasília.
+A Lua permanece em Aquário até as 14h09 do dia 7.
 
 Que ideia fica melhor com mais gente?
 
@@ -65,11 +63,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto crescente em Aquário mobiliza amizades.
+🌓♒ O quarto crescente em Aquário mobiliza amizades.
 
-Em 6 de novembro, às 5h00, a Lua chega ao quarto crescente a 13° de Aquário, signo de Ar regido por Saturno e, na tradição moderna, por Urano. A Lua forma sextil com Marte, em Sagitário. Um projeto em grupo ganha ritmo, e um convite leva a outros círculos.
-
-Horário de Brasília.
+Em 6 de novembro, às 5h00, a Lua chega ao quarto crescente a 13° de Aquário ♒, signo de Ar regido por Saturno e, na tradição moderna, por Urano. A Lua forma sextil com Marte, em Sagitário. Um projeto em grupo ganha ritmo, e um convite leva a outros círculos.
 
 Que ideia fica melhor com mais gente?
 
@@ -85,12 +81,12 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-Quem tem o Ascendente em Aquário vive as Luas de novembro nestas casas:
+♒ Quem tem o Ascendente em Aquário vive as Luas de novembro nestas casas:
 
-6 de novembro, quarto crescente em Aquário: casa 1, identidade.
-14 de novembro, Lua cheia em Touro: casa 4, casa e família.
-20 de novembro, quarto minguante em Leão: casa 7, relações.
-28 de novembro, Lua nova em Sagitário: casa 11, amizades e projetos.
+🌓 6 de novembro, quarto crescente em Aquário ♒: casa 1, identidade.
+🌕 14 de novembro, Lua cheia em Touro ♉: casa 4, casa e família.
+🌗 20 de novembro, quarto minguante em Leão ♌: casa 7, relações.
+🌑 28 de novembro, Lua nova em Sagitário ♐: casa 11, amizades e projetos.
 
 A contagem usa casas de signo inteiro: Aquário é a casa 1, e os outros signos seguem a ordem do zodíaco. Para saber o seu Ascendente, é preciso a hora de nascimento.
 
@@ -104,12 +100,12 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-Quem tem o Ascendente em Aquário vive as Luas de novembro nestas casas:
+♒ Quem tem o Ascendente em Aquário vive as Luas de novembro nestas casas:
 
-6 de novembro, quarto crescente em Aquário: casa 1, identidade.
-14 de novembro, Lua cheia em Touro: casa 4, casa e família.
-20 de novembro, quarto minguante em Leão: casa 7, relações.
-28 de novembro, Lua nova em Sagitário: casa 11, amizades e projetos.
+🌓 6 de novembro, quarto crescente em Aquário ♒: casa 1, identidade.
+🌕 14 de novembro, Lua cheia em Touro ♉: casa 4, casa e família.
+🌗 20 de novembro, quarto minguante em Leão ♌: casa 7, relações.
+🌑 28 de novembro, Lua nova em Sagitário ♐: casa 11, amizades e projetos.
 
 O Ascendente depende da hora de nascimento. Qual é o seu?
 
@@ -125,13 +121,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-A Lua cheia em Touro favorece a estabilidade.
+🌕♉ A Lua cheia em Touro favorece a estabilidade.
 
-Em 14 de novembro, à 0h25, a Lua cheia ocorre a 21° de Touro, signo de Terra regido por Vênus.
+Em 14 de novembro, à 0h25, a Lua cheia ocorre a 21° de Touro ♉, signo de Terra regido por Vênus.
 
 A Lua forma trígono com Júpiter, em Virgem. O cuidado diário rende resultado visível, e o prazer entra na rotina.
 
-A Lua permanece em Touro até as 15h14 do dia 14. Horário de Brasília.
+A Lua permanece em Touro até as 15h14 do dia 14.
 
 Qual prazer simples melhora a sua semana?
 
@@ -143,11 +139,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-A Lua cheia em Touro favorece a estabilidade.
+🌕♉ A Lua cheia em Touro favorece a estabilidade.
 
-Em 14 de novembro, à 0h25, a Lua cheia ocorre a 21° de Touro, signo de Terra regido por Vênus. A Lua forma trígono com Júpiter, em Virgem. O cuidado diário rende resultado visível, e o prazer entra na rotina.
-
-Horário de Brasília.
+Em 14 de novembro, à 0h25, a Lua cheia ocorre a 21° de Touro ♉, signo de Terra regido por Vênus. A Lua forma trígono com Júpiter, em Virgem. O cuidado diário rende resultado visível, e o prazer entra na rotina.
 
 Qual prazer simples melhora a sua semana?
 
@@ -163,13 +157,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto minguante em Leão devolve entusiasmo a uma obra.
+🌗♌ O quarto minguante em Leão devolve entusiasmo a uma obra.
 
-Em 20 de novembro, às 21h48, a Lua chega ao quarto minguante a 28° de Leão, signo de Fogo regido pelo Sol.
+Em 20 de novembro, às 21h48, a Lua chega ao quarto minguante a 28° de Leão ♌, signo de Fogo regido pelo Sol.
 
 A Lua forma trígono com Marte, em Sagitário. Um projeto criativo recebe a revisão que faltava e volta à cena.
 
-A Lua permanece em Leão até a 0h25 do dia 21. Horário de Brasília.
+A Lua permanece em Leão até a 0h25 do dia 21.
 
 Que projeto merece voltar à mesa?
 
@@ -181,11 +175,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto minguante em Leão devolve entusiasmo a uma obra.
+🌗♌ O quarto minguante em Leão devolve entusiasmo a uma obra.
 
-Em 20 de novembro, às 21h48, a Lua chega ao quarto minguante a 28° de Leão, signo de Fogo regido pelo Sol. A Lua forma trígono com Marte, em Sagitário. Um projeto criativo recebe a revisão que faltava e volta à cena.
-
-Horário de Brasília.
+Em 20 de novembro, às 21h48, a Lua chega ao quarto minguante a 28° de Leão ♌, signo de Fogo regido pelo Sol. A Lua forma trígono com Marte, em Sagitário. Um projeto criativo recebe a revisão que faltava e volta à cena.
 
 Que projeto merece voltar à mesa?
 
@@ -201,13 +193,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-A Lua nova em Sagitário inspira viagens e estudos.
+🌑♐ A Lua nova em Sagitário inspira viagens e estudos.
 
-Em 28 de novembro, à 0h24, a Lua nova ocorre a 5° de Sagitário, signo de Fogo regido por Júpiter.
+Em 28 de novembro, à 0h24, a Lua nova ocorre a 5° de Sagitário ♐, signo de Fogo regido por Júpiter.
 
 A Lua forma trígono com Netuno, em Áries, sextil com Plutão, em Aquário, e opõe-se a Urano, em Gêmeos. O horizonte se abre, e uma mudança de roteiro favorece a descoberta.
 
-A Lua permanece em Sagitário até as 22h18 do dia 29. Horário de Brasília.
+A Lua permanece em Sagitário até as 22h18 do dia 29.
 
 Qual é o próximo destino da sua lista?
 
@@ -219,11 +211,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-A Lua nova em Sagitário inspira viagens e estudos.
+🌑♐ A Lua nova em Sagitário inspira viagens e estudos.
 
-Em 28 de novembro, à 0h24, a Lua nova ocorre a 5° de Sagitário, signo de Fogo regido por Júpiter. A Lua forma trígono com Netuno, em Áries, sextil com Plutão, em Aquário, e opõe-se a Urano, em Gêmeos. O horizonte se abre, e uma mudança de roteiro favorece a descoberta.
-
-Horário de Brasília.
+Em 28 de novembro, à 0h24, a Lua nova ocorre a 5° de Sagitário ♐, signo de Fogo regido por Júpiter. A Lua forma trígono com Netuno, em Áries, sextil com Plutão, em Aquário, e opõe-se a Urano, em Gêmeos. O horizonte se abre, e uma mudança de roteiro favorece a descoberta.
 
 Qual é o próximo destino da sua lista?
 
@@ -239,11 +229,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-As Luas de novembro, em uma página.
+🌙🗓️ As Luas de novembro, em uma página.
 
 Novembro mobilizou amizades, trouxe estabilidade e inspirou viagens. Foram quatro fases: duas em signos de Fogo, uma em signo de Terra e uma em signo de Ar.
 
-A próxima fase é o quarto crescente em Peixes, em 6 de dezembro, às 2h22. Horário de Brasília.
+🌓♓ A próxima fase é o quarto crescente em Peixes, em 6 de dezembro, às 2h22.
 
 Qual dessas Luas marcou o seu mês?
 
@@ -255,11 +245,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-As Luas de novembro, em uma página.
+🌙🗓️ As Luas de novembro, em uma página.
 
 Novembro mobilizou amizades, trouxe estabilidade e inspirou viagens. Foram quatro fases: duas em signos de Fogo, uma em signo de Terra e uma em signo de Ar.
 
-A próxima fase é o quarto crescente em Peixes, em 6 de dezembro, às 2h22. Horário de Brasília.
+🌓♓ A próxima fase é o quarto crescente em Peixes, em 6 de dezembro, às 2h22.
 
 Qual delas marcou o seu mês?
 

@@ -1,6 +1,6 @@
 # Legendas dos posts derivados de março de 2027
 
-Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#março). Horários de Brasília. Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
+Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#março). Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
 
 ## qui 04/03, 12:15: Calendário de março
 
@@ -9,13 +9,11 @@ Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#março). 
 Instagram
 
 ```
-O calendário lunar de março de 2027, dia a dia.
+🗓️🌙 O calendário lunar de março de 2027, dia a dia.
 
 Neste mês, a Lua cresce do dia 8 ao dia 22 e míngua do dia 22 até o fim do mês.
 
 No quarto crescente, a Lua já está alta ao pôr do Sol e se põe por volta da meia-noite.
-
-O desenho mostra a Lua ao meio-dia de Brasília.
 
 Salve para consultar durante o mês.
 
@@ -27,7 +25,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O calendário lunar de março de 2027, dia a dia.
+🗓️🌙 O calendário lunar de março de 2027, dia a dia.
 
 Neste mês, a Lua cresce do dia 8 ao dia 22 e míngua do dia 22 até o fim do mês.
 
@@ -47,13 +45,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-A Lua nova em Peixes abre espaço para a imaginação.
+🌑♓ A Lua nova em Peixes abre espaço para a imaginação.
 
-Em 8 de março, às 6h29, a Lua nova ocorre a 17° de Peixes, signo de Água regido por Júpiter e, na tradição moderna, por Netuno.
+Em 8 de março, às 6h29, a Lua nova ocorre a 17° de Peixes ♓, signo de Água regido por Júpiter e, na tradição moderna, por Netuno.
 
 O ciclo favorece música, escrita, descanso e escuta. As ideias surgem em silêncio e tomam forma ao longo das semanas seguintes.
 
-A Lua permanece em Peixes até as 6h02 do dia 9. Horário de Brasília.
+A Lua permanece em Peixes até as 6h02 do dia 9.
 
 O que você cria quando ninguém está olhando?
 
@@ -65,11 +63,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-A Lua nova em Peixes abre espaço para a imaginação.
+🌑♓ A Lua nova em Peixes abre espaço para a imaginação.
 
-Em 8 de março, às 6h29, a Lua nova ocorre a 17° de Peixes, signo de Água regido por Júpiter e, na tradição moderna, por Netuno. O ciclo favorece música, escrita, descanso e escuta. As ideias surgem em silêncio e tomam forma ao longo das semanas seguintes.
-
-Horário de Brasília.
+Em 8 de março, às 6h29, a Lua nova ocorre a 17° de Peixes ♓, signo de Água regido por Júpiter e, na tradição moderna, por Netuno. O ciclo favorece música, escrita, descanso e escuta. As ideias surgem em silêncio e tomam forma ao longo das semanas seguintes.
 
 O que você cria quando ninguém está olhando?
 
@@ -85,13 +81,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto crescente em Gêmeos dá clareza às conversas.
+🌓♊ O quarto crescente em Gêmeos dá clareza às conversas.
 
-Em 15 de março, às 13h25, a Lua chega ao quarto crescente a 24° de Gêmeos, signo de Ar regido por Mercúrio.
+Em 15 de março, às 13h25, a Lua chega ao quarto crescente a 24° de Gêmeos ♊, signo de Ar regido por Mercúrio.
 
 A Lua forma trígono com Mercúrio, em Aquário, e sextil com Marte, em Leão. A palavra encontra argumento e iniciativa: a fase favorece reuniões, provas e propostas.
 
-A Lua permanece em Gêmeos até as 22h10 do dia 15. Horário de Brasília.
+A Lua permanece em Gêmeos até as 22h10 do dia 15.
 
 Qual conversa você quer resolver nesta semana?
 
@@ -103,11 +99,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto crescente em Gêmeos dá clareza às conversas.
+🌓♊ O quarto crescente em Gêmeos dá clareza às conversas.
 
-Em 15 de março, às 13h25, a Lua chega ao quarto crescente a 24° de Gêmeos, signo de Ar regido por Mercúrio. A Lua forma trígono com Mercúrio, em Aquário, e sextil com Marte, em Leão. A palavra encontra argumento e iniciativa: a fase favorece reuniões, provas e propostas.
-
-Horário de Brasília.
+Em 15 de março, às 13h25, a Lua chega ao quarto crescente a 24° de Gêmeos ♊, signo de Ar regido por Mercúrio. A Lua forma trígono com Mercúrio, em Aquário, e sextil com Marte, em Leão. A palavra encontra argumento e iniciativa: a fase favorece reuniões, provas e propostas.
 
 Qual conversa você quer resolver nesta semana?
 
@@ -123,13 +117,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-A Lua cheia em Libra traz novidade às parcerias.
+🌕♎ A Lua cheia em Libra traz novidade às parcerias.
 
-Em 22 de março, às 7h43, a Lua cheia ocorre a 1° de Libra, signo de Ar regido por Vênus.
+Em 22 de março, às 7h43, a Lua cheia ocorre a 1° de Libra ♎, signo de Ar regido por Vênus.
 
 A Lua forma trígono com Urano, em Gêmeos, e opõe-se a Netuno, em Áries. Um acordo se renova quando cada parte diz com clareza o que espera.
 
-A Lua permanece em Libra até as 9h18 do dia 24. Horário de Brasília.
+A Lua permanece em Libra até as 9h18 do dia 24.
 
 O que torna uma parceria equilibrada para você?
 
@@ -141,11 +135,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-A Lua cheia em Libra traz novidade às parcerias.
+🌕♎ A Lua cheia em Libra traz novidade às parcerias.
 
-Em 22 de março, às 7h43, a Lua cheia ocorre a 1° de Libra, signo de Ar regido por Vênus. A Lua forma trígono com Urano, em Gêmeos, e opõe-se a Netuno, em Áries. Um acordo se renova quando cada parte diz com clareza o que espera.
-
-Horário de Brasília.
+Em 22 de março, às 7h43, a Lua cheia ocorre a 1° de Libra ♎, signo de Ar regido por Vênus. A Lua forma trígono com Urano, em Gêmeos, e opõe-se a Netuno, em Áries. Um acordo se renova quando cada parte diz com clareza o que espera.
 
 O que torna uma parceria equilibrada para você?
 
@@ -161,12 +153,12 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-Quem tem o Ascendente em Gêmeos vive as Luas de março nestas casas:
+♊ Quem tem o Ascendente em Gêmeos vive as Luas de março nestas casas:
 
-8 de março, Lua nova em Peixes: casa 10, carreira.
-15 de março, quarto crescente em Gêmeos: casa 1, identidade.
-22 de março, Lua cheia em Libra: casa 5, criação e romance.
-29 de março, quarto minguante em Capricórnio: casa 8, intimidade e partilha.
+🌑 8 de março, Lua nova em Peixes ♓: casa 10, carreira.
+🌓 15 de março, quarto crescente em Gêmeos ♊: casa 1, identidade.
+🌕 22 de março, Lua cheia em Libra ♎: casa 5, criação e romance.
+🌗 29 de março, quarto minguante em Capricórnio ♑: casa 8, intimidade e partilha.
 
 A contagem usa casas de signo inteiro: Gêmeos é a casa 1, e os outros signos seguem a ordem do zodíaco. Para saber o seu Ascendente, é preciso a hora de nascimento.
 
@@ -180,12 +172,12 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-Quem tem o Ascendente em Gêmeos vive as Luas de março nestas casas:
+♊ Quem tem o Ascendente em Gêmeos vive as Luas de março nestas casas:
 
-8 de março, Lua nova em Peixes: casa 10, carreira.
-15 de março, quarto crescente em Gêmeos: casa 1, identidade.
-22 de março, Lua cheia em Libra: casa 5, criação e romance.
-29 de março, quarto minguante em Capricórnio: casa 8, intimidade e partilha.
+🌑 8 de março, Lua nova em Peixes ♓: casa 10, carreira.
+🌓 15 de março, quarto crescente em Gêmeos ♊: casa 1, identidade.
+🌕 22 de março, Lua cheia em Libra ♎: casa 5, criação e romance.
+🌗 29 de março, quarto minguante em Capricórnio ♑: casa 8, intimidade e partilha.
 
 O Ascendente depende da hora de nascimento. Qual é o seu?
 
@@ -201,13 +193,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto minguante em Capricórnio reorganiza prioridades.
+🌗♑ O quarto minguante em Capricórnio reorganiza prioridades.
 
-Em 29 de março, às 21h53, a Lua chega ao quarto minguante a 9° de Capricórnio, signo de Terra regido por Saturno.
+Em 29 de março, às 21h53, a Lua chega ao quarto minguante a 9° de Capricórnio ♑, signo de Terra regido por Saturno.
 
 A Lua forma quadratura com o Sol, em Áries. O impulso de começar encontra a exigência do prazo, e a agenda fica com o que é essencial.
 
-A Lua permanece em Capricórnio até as 16h19 do dia 31. Horário de Brasília.
+A Lua permanece em Capricórnio até as 16h19 do dia 31.
 
 O que sai da sua lista neste mês?
 
@@ -219,11 +211,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto minguante em Capricórnio reorganiza prioridades.
+🌗♑ O quarto minguante em Capricórnio reorganiza prioridades.
 
-Em 29 de março, às 21h53, a Lua chega ao quarto minguante a 9° de Capricórnio, signo de Terra regido por Saturno. A Lua forma quadratura com o Sol, em Áries. O impulso de começar encontra a exigência do prazo, e a agenda fica com o que é essencial.
-
-Horário de Brasília.
+Em 29 de março, às 21h53, a Lua chega ao quarto minguante a 9° de Capricórnio ♑, signo de Terra regido por Saturno. A Lua forma quadratura com o Sol, em Áries. O impulso de começar encontra a exigência do prazo, e a agenda fica com o que é essencial.
 
 O que sai da sua lista neste mês?
 
@@ -239,11 +229,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-As Luas de março, em uma página.
+🌙🗓️ As Luas de março, em uma página.
 
 Março reuniu imaginação, argumento, acordo e prioridade. Foram quatro fases: uma em signo de Terra, duas em signos de Ar e uma em signo de Água.
 
-A próxima fase é a Lua nova em Áries, em 6 de abril, às 20h51. Horário de Brasília.
+🌑♈ A próxima fase é a Lua nova em Áries, em 6 de abril, às 20h51.
 
 Qual dessas Luas marcou o seu mês?
 
@@ -255,11 +245,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-As Luas de março, em uma página.
+🌙🗓️ As Luas de março, em uma página.
 
 Março reuniu imaginação, argumento, acordo e prioridade. Foram quatro fases: uma em signo de Terra, duas em signos de Ar e uma em signo de Água.
 
-A próxima fase é a Lua nova em Áries, em 6 de abril, às 20h51. Horário de Brasília.
+🌑♈ A próxima fase é a Lua nova em Áries, em 6 de abril, às 20h51.
 
 Qual delas marcou o seu mês?
 

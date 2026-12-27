@@ -1,6 +1,6 @@
 # Legendas dos posts derivados de junho de 2027
 
-Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#junho). Horários de Brasília. Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
+Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#junho). Antes de enviar, olhar a lista de programados: se já estiver lá, não enviar de novo.
 
 ## sex 04/06, 12:15: Lua nova em Gêmeos
 
@@ -9,13 +9,13 @@ Agenda, situação e carrossel do mês: [LUAS-2027.md](../LUAS-2027.md#junho). H
 Instagram
 
 ```
-A Lua nova em Gêmeos favorece o estudo e a escrita.
+🌑♊ A Lua nova em Gêmeos favorece o estudo e a escrita.
 
-Em 4 de junho, às 16h40, a Lua nova ocorre a 13° de Gêmeos, signo de Ar regido por Mercúrio.
+Em 4 de junho, às 16h40, a Lua nova ocorre a 13° de Gêmeos ♊, signo de Ar regido por Mercúrio.
 
 O ciclo multiplica contatos, leituras e mensagens. Um curso, um texto ou uma apresentação encontra o momento de começar.
 
-A Lua permanece em Gêmeos até as 18h38 do dia 5. Horário de Brasília.
+A Lua permanece em Gêmeos até as 18h38 do dia 5.
 
 O que você quer aprender neste semestre?
 
@@ -27,11 +27,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-A Lua nova em Gêmeos favorece o estudo e a escrita.
+🌑♊ A Lua nova em Gêmeos favorece o estudo e a escrita.
 
-Em 4 de junho, às 16h40, a Lua nova ocorre a 13° de Gêmeos, signo de Ar regido por Mercúrio. O ciclo multiplica contatos, leituras e mensagens. Um curso, um texto ou uma apresentação encontra o momento de começar.
-
-Horário de Brasília.
+Em 4 de junho, às 16h40, a Lua nova ocorre a 13° de Gêmeos ♊, signo de Ar regido por Mercúrio. O ciclo multiplica contatos, leituras e mensagens. Um curso, um texto ou uma apresentação encontra o momento de começar.
 
 O que você quer aprender neste semestre?
 
@@ -47,13 +45,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O calendário lunar de junho de 2027, dia a dia.
+🗓️🌙 O calendário lunar de junho de 2027, dia a dia.
 
 Neste mês, a Lua cresce do dia 4 ao dia 18 e míngua do dia 18 até o fim do mês.
 
 Entre duas Luas novas passam, em média, 29 dias e meio. Esse intervalo se chama lunação.
-
-O desenho mostra a Lua ao meio-dia de Brasília.
 
 Salve para consultar durante o mês.
 
@@ -65,7 +61,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O calendário lunar de junho de 2027, dia a dia.
+🗓️🌙 O calendário lunar de junho de 2027, dia a dia.
 
 Neste mês, a Lua cresce do dia 4 ao dia 18 e míngua do dia 18 até o fim do mês.
 
@@ -85,13 +81,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto crescente em Virgem organiza as ideias.
+🌓♍ O quarto crescente em Virgem organiza as ideias.
 
-Em 11 de junho, às 7h56, a Lua chega ao quarto crescente a 20° de Virgem, signo de Terra regido por Mercúrio.
+Em 11 de junho, às 7h56, a Lua chega ao quarto crescente a 20° de Virgem ♍, signo de Terra regido por Mercúrio.
 
 A Lua forma quadratura com o Sol, em Gêmeos. O excesso de informação passa por um filtro, e o detalhe certo define a qualidade do trabalho.
 
-A Lua permanece em Virgem até a 0h57 do dia 12. Horário de Brasília.
+A Lua permanece em Virgem até a 0h57 do dia 12.
 
 Qual detalhe faz diferença no que você entrega?
 
@@ -103,11 +99,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto crescente em Virgem organiza as ideias.
+🌓♍ O quarto crescente em Virgem organiza as ideias.
 
-Em 11 de junho, às 7h56, a Lua chega ao quarto crescente a 20° de Virgem, signo de Terra regido por Mercúrio. A Lua forma quadratura com o Sol, em Gêmeos. O excesso de informação passa por um filtro, e o detalhe certo define a qualidade do trabalho.
-
-Horário de Brasília.
+Em 11 de junho, às 7h56, a Lua chega ao quarto crescente a 20° de Virgem ♍, signo de Terra regido por Mercúrio. A Lua forma quadratura com o Sol, em Gêmeos. O excesso de informação passa por um filtro, e o detalhe certo define a qualidade do trabalho.
 
 Qual detalhe faz diferença no que você entrega?
 
@@ -123,12 +117,12 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-Quem tem o Ascendente em Virgem vive as Luas de junho nestas casas:
+♍ Quem tem o Ascendente em Virgem vive as Luas de junho nestas casas:
 
-4 de junho, Lua nova em Gêmeos: casa 10, carreira.
-11 de junho, quarto crescente em Virgem: casa 1, identidade.
-18 de junho, Lua cheia em Sagitário: casa 4, casa e família.
-27 de junho, quarto minguante em Áries: casa 8, intimidade e partilha.
+🌑 4 de junho, Lua nova em Gêmeos ♊: casa 10, carreira.
+🌓 11 de junho, quarto crescente em Virgem ♍: casa 1, identidade.
+🌕 18 de junho, Lua cheia em Sagitário ♐: casa 4, casa e família.
+🌗 27 de junho, quarto minguante em Áries ♈: casa 8, intimidade e partilha.
 
 A contagem usa casas de signo inteiro: Virgem é a casa 1, e os outros signos seguem a ordem do zodíaco. Para saber o seu Ascendente, é preciso a hora de nascimento.
 
@@ -142,12 +136,12 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-Quem tem o Ascendente em Virgem vive as Luas de junho nestas casas:
+♍ Quem tem o Ascendente em Virgem vive as Luas de junho nestas casas:
 
-4 de junho, Lua nova em Gêmeos: casa 10, carreira.
-11 de junho, quarto crescente em Virgem: casa 1, identidade.
-18 de junho, Lua cheia em Sagitário: casa 4, casa e família.
-27 de junho, quarto minguante em Áries: casa 8, intimidade e partilha.
+🌑 4 de junho, Lua nova em Gêmeos ♊: casa 10, carreira.
+🌓 11 de junho, quarto crescente em Virgem ♍: casa 1, identidade.
+🌕 18 de junho, Lua cheia em Sagitário ♐: casa 4, casa e família.
+🌗 27 de junho, quarto minguante em Áries ♈: casa 8, intimidade e partilha.
 
 O Ascendente depende da hora de nascimento. Qual é o seu?
 
@@ -163,13 +157,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-A Lua cheia em Sagitário dá estrutura a planos amplos.
+🌕♐ A Lua cheia em Sagitário dá estrutura a planos amplos.
 
-Em 18 de junho, às 21h44, a Lua cheia ocorre a 27° de Sagitário, signo de Fogo regido por Júpiter.
+Em 18 de junho, às 21h44, a Lua cheia ocorre a 27° de Sagitário ♐, signo de Fogo regido por Júpiter.
 
 A Lua forma trígono com Saturno, em Áries. Uma viagem, um estudo ou uma mudança de rota passa a ter data, custo e etapa.
 
-A Lua permanece em Sagitário até as 2h35 do dia 19. Horário de Brasília.
+A Lua permanece em Sagitário até as 2h35 do dia 19.
 
 Para onde o seu plano aponta?
 
@@ -181,11 +175,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-A Lua cheia em Sagitário dá estrutura a planos amplos.
+🌕♐ A Lua cheia em Sagitário dá estrutura a planos amplos.
 
-Em 18 de junho, às 21h44, a Lua cheia ocorre a 27° de Sagitário, signo de Fogo regido por Júpiter. A Lua forma trígono com Saturno, em Áries. Uma viagem, um estudo ou uma mudança de rota passa a ter data, custo e etapa.
-
-Horário de Brasília.
+Em 18 de junho, às 21h44, a Lua cheia ocorre a 27° de Sagitário ♐, signo de Fogo regido por Júpiter. A Lua forma trígono com Saturno, em Áries. Uma viagem, um estudo ou uma mudança de rota passa a ter data, custo e etapa.
 
 Para onde o seu plano aponta?
 
@@ -201,13 +193,13 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-O quarto minguante em Áries depura as intenções.
+🌗♈ O quarto minguante em Áries depura as intenções.
 
-Em 27 de junho, à 1h54, a Lua chega ao quarto minguante a 5° de Áries, signo de Fogo regido por Marte.
+Em 27 de junho, à 1h54, a Lua chega ao quarto minguante a 5° de Áries ♈, signo de Fogo regido por Marte.
 
 A Lua encontra Netuno, em Áries, e forma sextil com Plutão, em Aquário. O impulso perde a pressa, e a motivação real aparece.
 
-A Lua permanece em Áries até as 23h46 do dia 28. Horário de Brasília.
+A Lua permanece em Áries até as 23h46 do dia 28.
 
 O que você ainda quer quando a pressa passa?
 
@@ -219,11 +211,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-O quarto minguante em Áries depura as intenções.
+🌗♈ O quarto minguante em Áries depura as intenções.
 
-Em 27 de junho, à 1h54, a Lua chega ao quarto minguante a 5° de Áries, signo de Fogo regido por Marte. A Lua encontra Netuno, em Áries, e forma sextil com Plutão, em Aquário. O impulso perde a pressa, e a motivação real aparece.
-
-Horário de Brasília.
+Em 27 de junho, à 1h54, a Lua chega ao quarto minguante a 5° de Áries ♈, signo de Fogo regido por Marte. A Lua encontra Netuno, em Áries, e forma sextil com Plutão, em Aquário. O impulso perde a pressa, e a motivação real aparece.
 
 O que você ainda quer quando a pressa passa?
 
@@ -239,11 +229,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 Instagram
 
 ```
-As Luas de junho, em uma página.
+🌙🗓️ As Luas de junho, em uma página.
 
 Junho aproximou estudo e método, ampliou o horizonte e depurou intenções. Foram quatro fases: duas em signos de Fogo, uma em signo de Terra e uma em signo de Ar.
 
-A próxima fase é a Lua nova em Câncer, em 4 de julho, à 0h02. Horário de Brasília.
+🌑♋ A próxima fase é a Lua nova em Câncer, em 4 de julho, à 0h02.
 
 Qual dessas Luas marcou o seu mês?
 
@@ -255,11 +245,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 TikTok
 
 ```
-As Luas de junho, em uma página.
+🌙🗓️ As Luas de junho, em uma página.
 
 Junho aproximou estudo e método, ampliou o horizonte e depurou intenções. Foram quatro fases: duas em signos de Fogo, uma em signo de Terra e uma em signo de Ar.
 
-A próxima fase é a Lua nova em Câncer, em 4 de julho, à 0h02. Horário de Brasília.
+🌑♋ A próxima fase é a Lua nova em Câncer, em 4 de julho, à 0h02.
 
 Qual delas marcou o seu mês?
 
