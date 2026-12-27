@@ -1,8 +1,8 @@
 # Agenda do Instagram e do TikTok
 
-**Quem publica é o robô, pelo Buffer, nas duas redes. Não agende nada no Muse: sairia duas vezes. Se algo já estiver agendado lá, cancele.**
+**O agendamento é feito nos agendadores nativos: Instagram ou Meta Business Suite, e TikTok Studio. Sem Buffer. Antes de agendar uma peça, confira a lista de programados, para não sair duas vezes.**
 
-As 37 peças foram aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. Se o robô falhar num dia, publique à mão pelos arquivos abaixo, com o áudio original do vídeo.
+As 37 peças foram aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. Use os arquivos abaixo, com o áudio original do vídeo. A legenda do TikTok está em fila/fila.json, campo "tiktok".
 
 O link da bio precisa ser https://mapaastral.live/ig/.
 

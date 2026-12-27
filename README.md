@@ -9,7 +9,7 @@ Conta oficial no TikTok: [@mapaastral.live](https://www.tiktok.com/@mapaastral.l
 - `fila/*.mp4` e `fila/*-capa.jpg`: vídeos e capas, 1080 x 1920.
 - `segura: true` em um item deixa aquela data fora da agenda até a legenda ser liberada.
 - [INSTAGRAM.md](INSTAGRAM.md): a agenda inteira, com links e legendas, caso seja preciso publicar à mão.
-- `agenda.mjs`: agenda o Instagram e o TikTok no Buffer. Nada pode ser agendado também no Muse. Roda de hora em hora pela tarefa "Reels". Nunca agenda o mesmo horário duas vezes na mesma rede e mostra no fim o que o Buffer tem agendado.
+- `agenda.mjs`: robô do Buffer, DESLIGADO. O Vinicius pediu agendamento nativo em 26/12/2026.
 - Conferir sem mandar nada: `npm i -g @bufferapp/cli@3.1.0 && node agenda.mjs fila --seco`.
 - **Trava**: enquanto existir `fila/PARADO`, o robô não agenda nada.
 - Parar tudo: desligar a tarefa "Reels" em Actions e pausar a fila no Buffer.
