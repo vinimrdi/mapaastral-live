@@ -262,18 +262,20 @@ const calendarioLunar = u => {
 
 /* ---------- ascendente ---------- */
 const ASC = {
-  Áries: ['Marte', 'Chega direto ao assunto. Prefere começar a esperar e contagia quem está em volta.'],
-  Touro: ['Vênus', 'Chega com calma. Passa firmeza, gosta de conforto e tem o próprio tempo.'],
-  Gêmeos: ['Mercúrio', 'Chega conversando. Tem curiosidade por tudo e muda de assunto com facilidade.'],
-  Câncer: ['Lua', 'Chega de mansinho. Percebe o clima do lugar e logo cuida de alguém.'],
-  Leão: ['Sol', 'Chega e todo mundo nota. Tem calor, bom humor e gosto por celebrar.'],
-  Virgem: ['Mercúrio', 'Chega reparando em tudo. Ajuda com o detalhe que os outros não viram.'],
-  Libra: ['Vênus', 'Chega sorrindo. Sabe ouvir os dois lados e deixa a conversa leve.'],
-  Escorpião: ['Marte e Plutão', 'Chega olhando nos olhos. Fala pouco no começo e desperta curiosidade.'],
-  Sagitário: ['Júpiter', 'Chega rindo alto. Conta histórias, faz planos e chama gente para ir junto.'],
-  Capricórnio: ['Saturno', 'Chega na hora. Passa confiança e solta a piada depois que se sente à vontade.'],
-  Aquário: ['Saturno e Urano', 'Chega do seu jeito. Tem ideias próprias e faz amizade com gente bem diferente.'],
-  Peixes: ['Júpiter e Netuno', 'Chega meio sonhando. Sente o ambiente e entende o que não foi dito.'] };
+  Áries: ['Marte', 'Apresenta-se com iniciativa e franqueza. Decide com rapidez e encoraja quem está ao redor.'],
+  Touro: ['Vênus', 'Transmite calma e firmeza. Valoriza conforto e beleza e respeita o próprio tempo.'],
+  Gêmeos: ['Mercúrio', 'Aproxima-se pela palavra. A curiosidade conduz a conversa e reúne pessoas diferentes.'],
+  Câncer: ['Lua', 'Oferece acolhimento. Reconhece o ambiente e convida à confidência.'],
+  Leão: ['Sol', 'Irradia confiança. O entusiasmo e a generosidade mobilizam quem está por perto.'],
+  Virgem: ['Mercúrio', 'Observa, organiza e só então age. A atenção aos detalhes transmite cuidado.'],
+  Libra: ['Vênus', 'Aproxima as pessoas. Escuta os dois lados e favorece o diálogo e o acordo.'],
+  Escorpião: ['Marte e Plutão', 'Revela intensidade e reserva. A presença é notada antes da primeira palavra.'],
+  Sagitário: ['Júpiter', 'Convida à descoberta. O otimismo e a franqueza abrem novos caminhos.'],
+  Capricórnio: ['Saturno', 'Inspira confiança pela responsabilidade. O humor se revela com a convivência.'],
+  Aquário: ['Saturno e Urano', 'Valoriza a originalidade. A independência abre espaço para ideias próprias.'],
+  Peixes: ['Júpiter e Netuno', 'Acolhe pela escuta. Percebe o ambiente e compreende o que não foi dito.'] };
+// Símbolo pequeno no círculo fino, com o arco do signo na roda: o mesmo desenho dos posts.
+const selo = i => { const m = Math.PI - (i * 30 + 15) * Math.PI / 180, p = (a, r = 27) => `${(28 + r * Math.cos(a)).toFixed(2)} ${(28 + r * Math.sin(a)).toFixed(2)}`, d = Math.PI / 12; return `<svg class="selo" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M${p(m + d + .1)}A27 27 0 1 1 ${p(m - d - .1)}" stroke="#BDB6A4"/><path d="M${p(m - d)}A27 27 0 0 1 ${p(m + d)}" stroke="currentColor" stroke-width="2"/><g transform="translate(18 18) scale(.8333)" stroke="currentColor" stroke-width="1.6"><path d="${SIG[i]}"/></g></svg>`; };
 const semAc = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const ascendente = u => ({
   slug: 'ascendente', nome: 'Ascendente', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio',
@@ -286,7 +288,7 @@ const ascendente = u => ({
   corpo: `
 <section><div class="tx"><h2>Como calcular o Ascendente</h2><p>O cálculo usa três coisas: a hora em que você nasceu, já com o fuso e o horário de verão da época, a rotação da Terra naquele dia e a posição da sua cidade no mapa. O nosso site faz essa conta no seu aparelho e mostra o signo e o grau.</p><p>O horário de verão é o erro mais comum. O Brasil adiantou o relógio em vários verões, e a regra mudava de um estado para outro. Uma hora a mais ou a menos troca o Ascendente em metade dos casos.</p></div></section>
 <section><h2>Tabela do Ascendente por hora de nascimento</h2><div class="tx"><p>Ache o seu signo na primeira coluna e a hora mais próxima da sua no topo. A tabela dá uma ideia. Para ter certeza, faça o cálculo.</p></div><div class="rola" tabindex="0" role="region" aria-label="Tabela do Ascendente por hora"><table class="asc"><caption>Horas sem horário de verão, em São Paulo</caption><thead><tr><th scope="col">Seu signo</th>${C.HORAS_ASC.map(h => `<th scope="col">${h}h</th>`).join('')}</tr></thead><tbody>${C.tabelaAsc.map(l => `<tr><th scope="row">${l.s}</th>${l.H.map(s => `<td><abbr title="${s}">${s.slice(0, 3)}</abbr></td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="q" style="margin-top:16px">Comparamos a tabela com 19.998 nascimentos sorteados de 1960 a 2009, em cidades de todo o Brasil. Ela acertou o signo em 54% deles. Em 98%, o Ascendente era o signo da tabela ou o vizinho.</p><p><a class="bt" href="/?de=seo#fazer" style="margin-top:16px">Calcular meu Ascendente grátis</a></p></section>
-<section><h2>O que significa o Ascendente em cada signo</h2><div class="tx"><p>Na astrologia, o Ascendente mostra a primeira impressão que você deixa e o seu jeito de começar as coisas. O planeta que rege o signo ganha peso no mapa inteiro.</p></div><div class="doze">${C.SIGNOS.map(s => `<div id="ascendente-em-${semAc(s)}"><h3>Ascendente em ${s}</h3><p>${ASC[s][1]}</p><p class="q">Quem rege: ${ASC[s][0]}</p></div>`).join('')}</div></section>
+<section><h2>O que significa o Ascendente em cada signo</h2><div class="tx"><p>Na astrologia, o Ascendente mostra a primeira impressão que você deixa e o seu jeito de começar as coisas. O planeta que rege o signo ganha peso no mapa inteiro.</p></div><div class="doze b2">${C.SIGNOS.map((s, i) => `<div class="el${i % 4}" id="ascendente-em-${semAc(s)}">${selo(i)}<h3><span>Ascendente em</span> ${s}</h3><p>${ASC[s][1]}</p><p class="q">${ASC[s][0].includes(' e ') ? 'Regentes' : 'Regente'}: ${ASC[s][0]}</p></div>`).join('')}</div></section>
 <section><h2>Sol, Lua e Ascendente: a diferença</h2>${tabela(['Ponto', 'O que mostra na astrologia', 'O que você precisa saber'], [['Sol', 'O que move você. É o signo que todo mundo já conhece.', 'O dia em que nasceu'], ['Lua', 'O que você sente e o que acalma você. É o signo lunar.', 'O dia e, às vezes, a hora'], ['Ascendente', 'Como você chega e como as pessoas veem você no começo.', 'O dia, a hora e a cidade']])}<p style="margin-top:24px">Os três aparecem juntos no <a href="${u('mapa-astral')}">mapa astral</a>.</p></section>
 <section><div class="tx"><h2>Perguntas comuns</h2><dl class="f"><div><dt>Dá para saber o Ascendente sem a hora de nascimento?</dt><dd>Não com certeza. Se você sabe o período do dia, a lista cai para poucos signos, e a tabela acima ajuda. Sem a hora, fazemos o resto do mapa e deixamos o Ascendente em aberto.</dd></div><div><dt>Onde encontro a hora em que nasci?</dt><dd>Na certidão de nascimento. Se a versão curta não traz a hora, peça a de inteiro teor no cartório onde você foi registrado.</dd></div><div><dt>Posso ter o Ascendente no mesmo signo do Sol?</dt><dd>Pode. Acontece com quem nasceu perto do nascer do Sol.</dd></div><div><dt>O que é o descendente?</dt><dd>É o signo oposto ao Ascendente, no horizonte oeste. Na astrologia, ele fala das parcerias.</dd></div><div><dt>O Ascendente muda com o tempo?</dt><dd>O do seu mapa não muda. Ele é o da hora em que você nasceu.</dd></div></dl><p style="margin-top:24px">Quer comparar o seu com o de alguém? Veja a <a href="${u('sinastria')}">sinastria</a>. Para saber de onde vêm as contas, leia o <a href="${u('metodo')}">método</a>.</p></div></section>`,
   fim: ['Qual é o seu Ascendente?', 'Responda dia, cidade e hora. O resultado aparece na mesma hora, com o Sol e a Lua.'],

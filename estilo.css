@@ -90,3 +90,9 @@ main section:not(.fim) .erro{color:#B3261E}main section:not(.fim) #fa input[aria
 main section:not(.fim)+section:not(.fim){margin-top:-1px}
 /* versao 5.2: letra leve. 400 e o padrao. 500 so em titulo de bloco, primeira coluna, botao principal e pagina atual. */
 b,strong{font-weight:500}thead th,header .lk,.mn summary,.mn nav .faz,.of .rec,#fa>label,footer nav b{font-weight:400}header .lk[aria-current]{font-weight:500}
+/* versao 5.3: os doze signos na identidade dos posts. Creme, degrade do elemento vindo do canto, simbolo pequeno acima do nome leve. */
+.b2>div{--el:#8E3520;--au:196,85,47;border:1px solid rgba(16,35,28,.12);border-radius:18px;padding:24px 24px 28px;text-align:center;background:radial-gradient(circle farthest-side at 100% 0,rgba(var(--au),.36),rgba(var(--au),.2) 34%,rgba(var(--au),.07) 68%,rgba(var(--au),0)) #FFF9EF;background-size:100% 100%}
+.b2>.el1{--el:#5A5816;--au:148,144,42}.b2>.el2{--el:#205E8E;--au:63,134,190}.b2>.el3{--el:#14564F;--au:43,138,128}
+.b2 .selo{color:var(--el);display:block;margin:0 auto 12px}.b2 h3{font:300 2.25rem/1.1 "Titulo",Georgia,serif;letter-spacing:-.012em}.b2 h3 span{display:block;font-size:var(--t5,1.125rem);font-weight:400;letter-spacing:0;color:var(--el);margin-bottom:4px}
+.b2{gap:16px!important}@media(min-width:900px){.b2{gap:24px!important}}
+.b2 p{text-wrap:balance}
