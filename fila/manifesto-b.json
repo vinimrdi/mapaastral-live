@@ -1,7 +1,7 @@
 {
  "atualizado": "2026-12-27",
  "regra": "A arte antiga só vai para o arquivo quando a nova aparecer na lista de programados.",
- "arquivadas": 34,
+ "arquivadas": 44,
  "pecas": [
   {
    "uso": "previsão 2027",
@@ -246,36 +246,36 @@
    "uso": "Reel",
    "peca": "Lua em Escorpião",
    "nova": "fila/reels-b2/2027-01-01-lua-escorpiao.mp4",
-   "antiga": "fila/2027-01-01-lua-escorpiao.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2027-01-01-lua-escorpiao.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
    "peca": "Ascendente em Libra",
    "nova": "fila/reels-b2/2027-01-02-ascendente-libra.mp4",
-   "antiga": "fila/2027-01-02-ascendente-libra.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2027-01-02-ascendente-libra.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
    "peca": "Ascendente em Escorpião",
    "nova": "fila/reels-b2/2027-01-03-ascendente-escorpiao.mp4",
-   "antiga": "fila/2027-01-03-ascendente-escorpiao.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2027-01-03-ascendente-escorpiao.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
    "peca": "Lua em Sagitário",
    "nova": "fila/reels-b2/2027-01-04-lua-sagitario.mp4",
-   "antiga": "fila/2027-01-04-lua-sagitario.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2027-01-04-lua-sagitario.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
    "peca": "Ascendente em Leão",
    "nova": "fila/reels-b2/2027-01-05-ascendente-leao.mp4",
-   "antiga": "fila/2027-01-05-ascendente-leao.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2027-01-05-ascendente-leao.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
@@ -376,5 +376,5 @@
    "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
   }
  ],
- "arquivo": "fila/arquivo/: previsoes-2027/ (12, escura), previsoes-2027-b/ (12, creme com barra) e vídeo e capa antigos de 5 Reels. Novas confirmadas nas duas listas em 27/12/2026, 12h13"
+ "arquivo": "fila/arquivo/: previsoes-2027/ (12, escura), previsoes-2027-b/ (12, creme com barra) e vídeo e capa antigos de 10 Reels. Novas confirmadas nas duas listas em 27/12/2026, 12h58"
 }

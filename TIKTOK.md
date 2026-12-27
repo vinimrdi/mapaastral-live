@@ -1,6 +1,6 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Situação lida nas duas listas em 27/12, 12h13:** Instagram com 26 itens, TikTok com 49, sem repetidos. Já na arte nova, nas duas redes: as 12 previsões e 5 Reels (Ascendente em Peixes, Lua em Virgem, Ascendente em Virgem, Lua em Libra e Ascendente em Touro). Não enviar esses de novo. O que ainda está na arte antiga se troca pelo [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 12h58:** Instagram com 25 itens, TikTok com 48, sem repetidos. Lua em Leão já saiu. Na arte nova, nas duas redes: as 12 previsões e os 10 Reels até 5 de janeiro. Não enviar esses de novo. O que ainda está na arte antiga se troca pelo [TROCA-B.md](TROCA-B.md).
 
 37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 já estão na lista do TikTok Studio: não enviar de novo como peça extra, só como troca.
 
@@ -181,6 +181,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 8. 01/01, 18:00: Lua em Escorpião
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-01-lua-escorpiao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-01-lua-escorpiao-capa.jpg)
 
 ```
@@ -199,6 +201,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 9. 02/01, 17:00: Ascendente em Libra
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-02-ascendente-libra.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-02-ascendente-libra-capa.jpg)
 
 ```
@@ -216,6 +220,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 ```
 
 ## 10. 03/01, 13:00: Ascendente em Escorpião
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-03-ascendente-escorpiao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-03-ascendente-escorpiao-capa.jpg)
 
@@ -255,6 +261,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 12. 04/01, 19:00: Lua em Sagitário
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-04-lua-sagitario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-04-lua-sagitario-capa.jpg)
 
 ```
@@ -290,6 +298,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 ```
 
 ## 14. 05/01, 22:00: Ascendente em Leão
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-05-ascendente-leao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-05-ascendente-leao-capa.jpg)
 
