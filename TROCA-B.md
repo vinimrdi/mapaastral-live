@@ -2,7 +2,7 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Horários de Brasília.
 
-**Situação lida nas duas listas em 27/12/2026, 15h06:** Instagram com 36 itens, TikTok com 48, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e 9 posts de signo no TikTok. Lá faltam Gêmeos, Aquário e Escorpião. Não enviar esses de novo.
+**Situação lida nas duas listas em 27/12/2026, 15h13:** Instagram com 36 itens, TikTok com 48, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
 
 **Refazer só a legenda:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1, nas duas redes, porque o texto trata a pessoa no masculino. Lua em Gêmeos, 18/1, e Lua em Câncer, 20/1, só no TikTok, porque a data da Lua está errada. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md). Touro, post de signo, 4/1, 12:15, só no TikTok: a lista diz que a quadratura é exata às 13h28 do dia 4, mas ela é exata no dia 3, perto de 11h55. O texto certo está em [LEGENDAS-SIGNOS.md](LEGENDAS-SIGNOS.md).
 
@@ -10,7 +10,7 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 **Link:** sempre mapaastral.live, sem nada depois, em toda legenda nova. O que já está na lista com /tt ou /ig abre o mapa do mesmo jeito e não precisa ser refeito.
 
-**Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok, a próxima é Gêmeos, 9/1, 12:15.
+**Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok não há mais trocas: só 5 legendas a refazer.
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
@@ -53,16 +53,6 @@ Entram direto na arte final. O prazo do primeiro é 6 de janeiro, 12:15.
 | 13/01 | 12:15 | Aquário | [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-5.jpg) |
 | 14/01 | 12:15 | Escorpião | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao.jpg) |
 | 15/01 | 12:15 | Áries | [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-5.jpg) |
-
-## TikTok: 3 trocas
-
-Imagem única e vertical, 1080x1920. Legendas no [TIKTOK.md](TIKTOK.md).
-
-| Dia | Hora | Signo | Arquivo |
-|---|---|---|---|
-| 09/01 | 12:15 | Gêmeos | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos-aberta.jpg) |
-| 13/01 | 12:15 | Aquário | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-aberta.jpg) |
-| 14/01 | 12:15 | Escorpião | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao-aberta.jpg) |
 
 ## Reels no Instagram: 3 que ainda não estão na lista
 

@@ -202,7 +202,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 19. Gêmeos, post de signo
 
-- TikTok: sáb 09/01, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: novo, ainda fora da lista, sáb 09/01, 12:15
 
 **Instagram**
@@ -301,7 +301,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 26. Aquário, post de signo
 
-- TikTok: qua 13/01, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: novo, ainda fora da lista, qua 13/01, 12:15
 
 **Instagram**
@@ -334,7 +334,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 28. Escorpião, post de signo
 
-- TikTok: qui 14/01, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: novo, ainda fora da lista, qui 14/01, 12:15
 
 **Instagram**

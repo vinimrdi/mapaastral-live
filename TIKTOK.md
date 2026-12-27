@@ -1,6 +1,6 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Situação lida nas duas listas em 27/12, 15h06:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e 9 posts de signo no TikTok. Lá faltam Gêmeos, Aquário e Escorpião. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 15h13:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
 >
 > **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
@@ -449,6 +449,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 21. 09/01, 12:15: Gêmeos, 9 de janeiro
 
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
+
 **Vênus em oposição a Urano renova os vínculos de Gêmeos.**
 
 [Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos-aberta.jpg)
@@ -589,6 +591,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 28. 13/01, 12:15: Aquário, 13 de janeiro
 
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
+
 **Mercúrio em Aquário dá expressão exata às suas ideias.**
 
 [Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-aberta.jpg)
@@ -626,6 +630,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 ```
 
 ## 30. 14/01, 12:15: Escorpião, 14 de janeiro
+
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
 
 **Mercúrio e Plutão aprofundam as conversas de família.**
 

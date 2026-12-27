@@ -1,6 +1,6 @@
 # Agenda do Instagram e do TikTok
 
-> **Situação lida nas duas listas em 27/12, 15h06:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e 9 posts de signo no TikTok. Lá faltam Gêmeos, Aquário e Escorpião. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 15h13:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
 >
 > **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
@@ -454,6 +454,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 09/01, Gêmeos, 9 de janeiro
 
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
+
 **Vênus em oposição a Urano renova os vínculos de Gêmeos.**
 
 Instagram: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos-aberta.jpg)
@@ -594,6 +596,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 13/01, Aquário, 13 de janeiro
 
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
+
 **Mercúrio em Aquário dá expressão exata às suas ideias.**
 
 Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-aberta.jpg)
@@ -631,6 +635,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 ## 14/01, Escorpião, 14 de janeiro
+
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
 
 **Mercúrio e Plutão aprofundam as conversas de família.**
 
