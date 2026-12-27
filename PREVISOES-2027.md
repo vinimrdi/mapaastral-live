@@ -2,19 +2,7 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Dias e horas aprovados às 6h31. Horários de Brasília.
 
-**Situação em 27/12/2026, 10h30, lida nas duas listas:** Instagram, 1 de 12 na lista (Áries, com a arte antiga, à espera da troca). TikTok, 0 de 12. Nada além disso está agendado.
-
-## Primeiro: Áries no Instagram, hoje, antes das 22:30
-
-Áries está na lista para hoje, 27/12, às 23:30, com a arte e a legenda antigas. **Falta alguém anexar a imagem nova.** Isso só pode ser feito pelo Vinicius ou pela Sonny.
-
-1. Criar o post novo com a imagem e a legenda **deste guia**, no mesmo dia e na mesma hora.
-2. Voltar à lista de programados e ver os dois.
-3. Só então excluir o antigo. Conferir pela imagem.
-4. Se o novo não aparecer, parar. O antigo continua valendo.
-5. Não começar a menos de 1 hora do horário do post.
-
-[Imagem nova de Áries](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b2/aries.jpg). A legenda está na seção Áries do [PREVISOES-2027.md](PREVISOES-2027.md#áries). Se a troca não acontecer até 22:30, deixar o antigo como está. Não criar outro.
+**Situação lida nas duas listas em 27/12/2026, 10h57:** Instagram, 6 de 12 na lista. TikTok, 6 de 12. As que faltam estão marcadas abaixo.
 
 ## Como publicar
 
@@ -29,12 +17,12 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 | Nº | Dia | Hora | Signo | Situação |
 |---|---|---|---|---|
-| 1 | dom 27/12 | 23:30 | Áries | na lista com a arte antiga: trocar |
-| 2 | seg 28/12 | 10:00 | Touro | falta anexar |
-| 3 | seg 28/12 | 14:30 | Escorpião | falta anexar |
-| 4 | seg 28/12 | 23:30 | Câncer | falta anexar |
-| 5 | ter 29/12 | 10:00 | Peixes | falta anexar |
-| 6 | ter 29/12 | 14:30 | Libra | falta anexar |
+| 1 | dom 27/12 | 23:30 | Áries | **na lista, arte nova** |
+| 2 | seg 28/12 | 10:00 | Touro | **na lista, arte nova** |
+| 3 | seg 28/12 | 14:30 | Escorpião | **na lista, arte nova** |
+| 4 | seg 28/12 | 23:30 | Câncer | **na lista, arte nova** |
+| 5 | ter 29/12 | 10:00 | Peixes | **na lista, arte nova** |
+| 6 | ter 29/12 | 14:30 | Libra | **na lista, arte nova** |
 | 7 | ter 29/12 | 23:30 | Gêmeos | falta anexar |
 | 8 | qua 30/12 | 10:00 | Sagitário | falta anexar |
 | 9 | qua 30/12 | 14:30 | Virgem | falta anexar |
@@ -46,18 +34,18 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 | Nº | Dia | Hora | Signo | Situação |
 |---|---|---|---|---|
-| 1 | seg 28/12 | 14:30 | Touro | falta anexar |
-| 2 | seg 28/12 | 16:00 | Escorpião | falta anexar |
-| 3 | seg 28/12 | 17:30 | Peixes | falta anexar |
-| 4 | seg 28/12 | 19:00 | Câncer | falta anexar |
-| 5 | ter 29/12 | 16:00 | Libra | falta anexar |
+| 1 | seg 28/12 | 14:30 | Touro | **na lista, arte nova** |
+| 2 | seg 28/12 | 16:00 | Escorpião | **na lista, arte nova** |
+| 3 | seg 28/12 | 17:30 | Peixes | **na lista, arte nova** |
+| 4 | seg 28/12 | 19:00 | Câncer | **na lista, arte nova** |
+| 5 | ter 29/12 | 16:00 | Libra | **na lista, arte nova** |
 | 6 | ter 29/12 | 17:30 | Sagitário | falta anexar |
 | 7 | ter 29/12 | 19:00 | Capricórnio | falta anexar |
 | 8 | ter 29/12 | 20:30 | Gêmeos | falta anexar |
 | 9 | qua 30/12 | 16:00 | Virgem | falta anexar |
 | 10 | qua 30/12 | 17:30 | Leão | falta anexar |
 | 11 | qua 30/12 | 19:00 | Aquário | falta anexar |
-| 12 | qua 30/12 | 20:30 | Áries | falta anexar |
+| 12 | qua 30/12 | 20:30 | Áries | **na lista, arte nova** |
 
 ## Títulos das artes
 

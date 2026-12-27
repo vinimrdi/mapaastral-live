@@ -1,12 +1,12 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Arte final aprovada em 27/12, 10h15.** Os 12 posts de signo têm imagem e legenda novas, já ligadas abaixo. Os Reels não mudam. Os 12 posts de signo na lista ainda estão na versão antiga: ver TROCA-B.md.
+> **Situação lida nas duas listas em 27/12, 10h57:** Instagram com 20 itens, TikTok com 43, sem repetidos. Os Reels a partir de Ascendente em Peixes têm vídeo, capa e legenda novos, já ligados abaixo. Os que estão nas listas ainda são os antigos: para trocar, seguir o [TROCA-B.md](TROCA-B.md).
 
-37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 estão na lista do TikTok Studio, conferido em 27/12, 10h30. Não enviar de novo. Os 12 posts de signo ainda estão na arte antiga: para trocar, seguir o TROCA-B.md.
+37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 já estão na lista do TikTok Studio: não enviar de novo como peça extra, só como troca.
 
 - Subir em https://www.tiktok.com/tiktokstudio/upload. Vídeos na aba Videos, imagens na aba Photos.
 - Em "When to post", escolher Schedule. O TikTok aceita até 30 dias à frente.
-- Manter o áudio original. Usar a capa indicada.
+- Manter o áudio original. A capa é o primeiro quadro do vídeo: não precisa escolher outra.
 - Lua em Leão vale só até 27/12, 19h12. Depois disso, pular.
 - Os outros Reels de Lua e os posts de signo têm data fixa: se o dia passar, pular.
 - Pacote com tudo: https://github.com/vinimrdi/mapaastral-live/archive/refs/heads/reels.zip
@@ -61,34 +61,76 @@ Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, a sua risada c
 
 ## 2. 27/12, 19:00: Ascendente em Peixes
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-ascendente-peixes.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-ascendente-peixes-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-27-ascendente-peixes.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-27-ascendente-peixes-capa.jpg)
 
 ```
-Ascendente em Peixes escuta com o corpo inteiro. A pessoa fala e se sente importante. Quem escuta você desse jeito? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Peixes acolhe pela escuta.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Peixes, regido por Júpiter e, na tradição moderna, por Netuno, a escuta e a sensibilidade são percebidas de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Quem se sente à vontade para contar tudo a você?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 3. 28/12, 13:00: Lua em Virgem
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-28-lua-virgem.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-28-lua-virgem-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-28-lua-virgem.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-28-lua-virgem-capa.jpg)
 
 ```
-Lua em Virgem, lá no céu e talvez no seu mapa. Seu carinho resolve o dia: o remédio na hora, o café do jeito certo, a lista pronta. Quem cuida de você assim? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Virgem cuida pelos detalhes.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Virgem, signo de Terra regido por Mercúrio, ela observa, organiza e antecipa o que falta a quem você ama.
+
+Em 28 de dezembro, a Lua percorre Virgem, onde permanece até as 23h26 do dia 29.
+
+Quem conhece esse cuidado de perto?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 4. 29/12, 22:00: Ascendente em Virgem
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-29-ascendente-virgem.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-29-ascendente-virgem-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-29-ascendente-virgem.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-29-ascendente-virgem-capa.jpg)
 
 ```
-Com você, tudo anda. Ascendente em Virgem chega com a lista, a caneta e o plano. Qual é o seu Ascendente? A hora costuma estar na certidão. O som é nosso e está livre. Pode usar no seu vídeo. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Virgem transmite precisão e cuidado.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Virgem, regido por Mercúrio, a atenção aos detalhes e o método são percebidos de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+O que você organiza melhor do que ninguém?
+
+O som deste vídeo é original e livre para uso.
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 5. 30/12, 22:00: Lua em Libra
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-30-lua-libra.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-30-lua-libra-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-30-lua-libra.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-30-lua-libra-capa.jpg)
 
 ```
-Lua em Libra: com você, a casa fica leve. Você escolhe a música, arruma a sala e junta todo mundo. Qual música é a cara da sua casa? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Libra busca harmonia nos vínculos.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Libra, signo de Ar regido por Vênus, ela procura a palavra justa, a companhia e um ambiente agradável.
+
+Em 30 de dezembro, a Lua percorre Libra, onde permanece até as 7h15 de 1º de janeiro.
+
+Com quem a conversa sempre devolve o seu equilíbrio?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 6. 31/12, 12:15: Peixes, 31 de dezembro
@@ -111,34 +153,76 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 7. 31/12, 22:00: Ascendente em Touro
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-31-ascendente-touro.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-31-ascendente-touro-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-31-ascendente-touro.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-31-ascendente-touro-capa.jpg)
 
 ```
-Ascendente em Touro: sua calma acalma os outros. Dá vontade de sentar do seu lado e ficar. Qual é o seu Ascendente? A hora costuma estar na certidão. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Touro transmite calma e firmeza.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Touro, regido por Vênus, a calma, a firmeza e o gosto pela beleza são percebidos de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+O que devolve a calma a você?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 8. 01/01, 18:00: Lua em Escorpião
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-01-lua-escorpiao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-01-lua-escorpiao-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-01-lua-escorpiao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-01-lua-escorpiao-capa.jpg)
 
 ```
-Lua em Escorpião abre o ano. Quem nasceu com ela ama por inteiro: está na festa e também às três da manhã. Quem segue com você em 2027? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Escorpião ama com profundidade.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Escorpião, signo de Água regido por Marte e, na tradição moderna, por Plutão, ela sente com intensidade e escolhe a quem confiar.
+
+Em 1º de janeiro, às 7h15, a Lua entra em Escorpião, onde permanece até o dia 3.
+
+Quem tem a sua confiança inteira?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 9. 02/01, 17:00: Ascendente em Libra
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-02-ascendente-libra.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-02-ascendente-libra-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-02-ascendente-libra.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-02-ascendente-libra-capa.jpg)
 
 ```
-Ascendente em Libra deixa todo mundo à vontade. Você apresenta um, apresenta outro, e a roda cresce. Quem você apresentou e virou amizade? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Libra aproxima as pessoas.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Libra, regido por Vênus, a gentileza e o senso de equilíbrio são percebidos de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Que amizade começou por seu intermédio?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 10. 03/01, 13:00: Ascendente em Escorpião
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-03-ascendente-escorpiao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-03-ascendente-escorpiao-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-03-ascendente-escorpiao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-03-ascendente-escorpiao-capa.jpg)
 
 ```
-Você entra e a sala percebe. Ascendente em Escorpião tem presença: fala baixo e chega longe. E de você, o que dizem no primeiro minuto? O som é nosso e está livre. Pode usar no seu vídeo. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Escorpião revela intensidade e reserva.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Escorpião, regido por Marte e, na tradição moderna, por Plutão, o olhar atento e a reserva são percebidos de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+O que costumam perceber primeiro em você?
+
+O som deste vídeo é original e livre para uso.
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 11. 04/01, 12:15: Touro, 4 de janeiro
@@ -161,10 +245,20 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 12. 04/01, 19:00: Lua em Sagitário
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-04-lua-sagitario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-04-lua-sagitario-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-04-lua-sagitario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-04-lua-sagitario-capa.jpg)
 
 ```
-Lua em Sagitário: perto de você, o dia melhora. Você acha graça, solta a risada e alegra a turma inteira. Quem ri com você toda vez? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Sagitário encontra alento no horizonte.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Sagitário, signo de Fogo regido por Júpiter, ela se renova com estudo, viagem e boa conversa.
+
+Em 4 de janeiro, a Lua percorre Sagitário, onde permanece até as 6h17 do dia 6.
+
+Que viagem ainda anima você ao ser lembrada?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 13. 05/01, 12:15: Virgem, 5 de janeiro
@@ -187,10 +281,22 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 14. 05/01, 22:00: Ascendente em Leão
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-05-ascendente-leao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-05-ascendente-leao-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-05-ascendente-leao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-05-ascendente-leao-capa.jpg)
 
 ```
-Ascendente em Leão: seu entusiasmo contagia. Em dez minutos, todo mundo topa a sua ideia. Qual ideia sua virou programa da turma? O som é nosso e está livre. Pode usar no seu vídeo. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Leão irradia confiança.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Leão, regido pelo Sol, o entusiasmo e a generosidade são percebidos de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Que ideia sua reuniu outras pessoas?
+
+O som deste vídeo é original e livre para uso.
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 15. 06/01, 12:15: Câncer, 6 de janeiro
@@ -213,10 +319,20 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 16. 06/01, 22:00: Lua em Capricórnio
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-06-lua-capricornio.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-06-lua-capricornio-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-06-lua-capricornio.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-06-lua-capricornio-capa.jpg)
 
 ```
-Lua em Capricórnio: seu amor aparece em atitude. Conta paga, mala pronta, carona às cinco da manhã. Qual atitude disse “eu te amo” para você? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Capricórnio demonstra amor com constância.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Capricórnio, signo de Terra regido por Saturno, ela cumpre o que promete e permanece ao lado de quem ama.
+
+Em 6 de janeiro, às 6h17, a Lua entra em Capricórnio, onde permanece até o dia 8.
+
+Que atitude demonstrou amor a você?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 17. 07/01, 12:15: Capricórnio, 7 de janeiro
@@ -239,10 +355,20 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 18. 07/01, 22:00: Ascendente em Sagitário
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-07-ascendente-sagitario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-07-ascendente-sagitario-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-07-ascendente-sagitario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-07-ascendente-sagitario-capa.jpg)
 
 ```
-Ascendente em Sagitário chega com uma história boa. E dá vontade de viver a próxima com você. Qual história sua todo mundo pede de novo? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Sagitário convida à descoberta.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Sagitário, regido por Júpiter, o otimismo e a franqueza são percebidos de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Que história sua costuma ser pedida outra vez?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 19. 08/01, 12:15: Sagitário, 8 de janeiro
@@ -265,10 +391,20 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 20. 08/01, 18:00: Ascendente em Capricórnio
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-08-ascendente-capricornio.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-08-ascendente-capricornio-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-08-ascendente-capricornio.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-08-ascendente-capricornio-capa.jpg)
 
 ```
-No primeiro encontro já dizem: dá para confiar. Aí vem a sua piada e pega todo mundo de surpresa. Ascendente em Capricórnio é isso. Quem já se surpreendeu com o seu humor? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Capricórnio transmite credibilidade.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Capricórnio, regido por Saturno, a responsabilidade é percebida de imediato, e o humor se revela com a convivência.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Quem já se surpreendeu com o seu humor?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 21. 09/01, 12:15: Gêmeos, 9 de janeiro
@@ -291,18 +427,38 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 22. 09/01, 17:00: Lua em Aquário
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-09-lua-aquario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-09-lua-aquario-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-09-lua-aquario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-09-lua-aquario-capa.jpg)
 
 ```
-Lua em Aquário: você dá espaço e continua perto. Passa um mês, e a conversa volta do mesmo ponto. Com quem a sua conversa sempre volta do mesmo ponto? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Aquário une afeto e liberdade.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Aquário, signo de Ar regido por Saturno e, na tradição moderna, por Urano, ela valoriza a amizade, a franqueza e a independência.
+
+Em 9 de janeiro, a Lua percorre Aquário, onde permanece até as 7h35 do dia 11.
+
+Com quem a amizade resiste a qualquer distância?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 23. 10/01, 13:00: Faz com este som
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-10-o-som-da-virada.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-10-o-som-da-virada-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-10-o-som-da-virada.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-10-o-som-da-virada-capa.jpg)
 
 ```
-Antes da virada: o que acham de você. Depois da virada: o que só quem convive sabe. O som é nosso e está livre. Grava o seu com este som. Os melhores a gente pede para repostar. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente e a Lua oferecem duas leituras complementares do mesmo mapa.
+
+O Ascendente, signo que surgia no horizonte leste no momento do nascimento, descreve a primeira impressão. A Lua descreve a vida emocional, que se revela na intimidade.
+
+Em que as duas leituras coincidem no seu mapa?
+
+O som deste vídeo é original e livre para uso.
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 24. 11/01, 12:15: Leão, 11 de janeiro
@@ -325,10 +481,20 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 25. 11/01, 19:00: Lua em Peixes
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-11-lua-peixes.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-11-lua-peixes-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes-capa.jpg)
 
 ```
-Lua em Peixes: você entende pelo tom de voz. Basta um “oi” para saber como a pessoa está. Quem entende você assim? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Peixes percebe o que não foi dito.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Peixes, signo de Água regido por Júpiter e, na tradição moderna, por Netuno, ela percebe o ambiente e acolhe sem julgar.
+
+Em 11 de janeiro, às 7h35, a Lua entra em Peixes, onde permanece até o dia 13.
+
+Quem compreende você antes das palavras?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 26. 12/01, 12:15: Libra, 12 de janeiro
@@ -351,10 +517,22 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 27. 12/01, 22:00: Ascendente em Aquário
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-12-ascendente-aquario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-12-ascendente-aquario-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario-capa.jpg)
 
 ```
-Ascendente em Aquário: um jeito só seu, na roupa, na ideia, na playlist. E tem gente que se inspira nele. O que em você já virou inspiração para alguém? O som é nosso e está livre. Pode usar no seu vídeo. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Aquário valoriza a originalidade.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Aquário, regido por Saturno e, na tradição moderna, por Urano, a originalidade e a independência são percebidas de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Que ideia sua já inspirou alguém?
+
+O som deste vídeo é original e livre para uso.
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 28. 13/01, 12:15: Aquário, 13 de janeiro
@@ -377,10 +555,20 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 29. 13/01, 22:00: Ascendente em Câncer
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-13-ascendente-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-13-ascendente-cancer-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer-capa.jpg)
 
 ```
-Ascendente em Câncer acolhe de primeira. A pessoa chega tímida e sai contando a vida. Quem já abriu o coração para você em dez minutos? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Câncer oferece acolhimento.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Câncer, regido pela Lua, a receptividade e a delicadeza são percebidas de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Quem confia as próprias histórias a você?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 30. 14/01, 12:15: Escorpião, 14 de janeiro
@@ -403,10 +591,20 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 31. 14/01, 22:00: Lua em Áries
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-14-lua-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-14-lua-aries-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries-capa.jpg)
 
 ```
-Lua em Áries: você defende quem ama. Quem está do seu lado sabe a sorte que tem. Quem você defende de olhos fechados? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Áries responde com coragem.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Áries, signo de Fogo regido por Marte, ela sente com rapidez, fala com franqueza e protege quem ama.
+
+Em 14 de janeiro, a Lua percorre Áries, onde permanece até a 1h43 do dia 16.
+
+Quem você defende sem hesitar?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 32. 15/01, 12:15: Áries, 15 de janeiro
@@ -429,40 +627,90 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 33. 15/01, 18:00: Ascendente em Gêmeos
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-15-ascendente-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-15-ascendente-gemeos-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos-capa.jpg)
 
 ```
-Com Ascendente em Gêmeos, o assunto rende. Você puxa conversa na fila, no elevador, na festa, e em cinco minutos já parece amizade antiga. Qual amizade sua começou numa conversa de fila? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Gêmeos aproxima pela palavra.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Gêmeos, regido por Mercúrio, a curiosidade e a facilidade com as palavras são percebidas de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Que amizade começou em uma conversa inesperada?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 34. 16/01, 17:00: Lua em Touro
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-16-lua-touro.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-16-lua-touro-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro-capa.jpg)
 
 ```
-Lua em Touro: seu abraço tem tempo de sobra. É nele que muita gente descansa. Quem merece um abraço seu hoje? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Touro oferece calma e permanência.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Touro, signo de Terra regido por Vênus, a Lua é exaltada: encontra conforto, estabilidade e prazer nas coisas simples.
+
+Em 16 de janeiro, à 1h43, a Lua entra em Touro, onde permanece até o dia 18.
+
+Que lugar transmite calma a você?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 35. 17/01, 13:00: Ascendente em Áries
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-17-ascendente-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-17-ascendente-aries-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries-capa.jpg)
 
 ```
-O Ascendente é a primeira impressão. Em Áries, a pessoa olha e pensa: essa aí resolve. E a sua coragem puxa os outros. Qual é o seu? Precisa da hora em que você nasceu. Costuma estar na certidão. O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+O Ascendente em Áries age com iniciativa.
+
+O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Áries, regido por Marte, a iniciativa e a franqueza são percebidas de imediato.
+
+O cálculo exige a hora de nascimento, que costuma constar na certidão.
+
+Que decisão recente partiu de você?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 36. 18/01, 13:00: Lua em Gêmeos
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-18-lua-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-18-lua-gemeos-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos-capa.jpg)
 
 ```
-Lua em Gêmeos: você transforma sentimento em conversa. Põe em palavras o que muita gente guarda. Com quem você fala sobre tudo? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Gêmeos traduz emoção em palavra.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Gêmeos, signo de Ar regido por Mercúrio, ela organiza o sentimento por meio da conversa, da escrita e da curiosidade.
+
+Em 18 de janeiro, às 5h32, a Lua entra em Gêmeos, onde permanece até o dia 20.
+
+Com quem você conversa sobre tudo?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```
 
 ## 37. 20/01, 22:00: Lua em Câncer
 
-[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-20-lua-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2027-01-20-lua-cancer-capa.jpg)
+[Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer-capa.jpg)
 
 ```
-Lua em Câncer: você guarda as lembranças de todo mundo. A foto, a receita, a história da avó. Qual lembrança de família você guarda com carinho? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+A Lua em Câncer preserva a memória da família.
+
+Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Câncer, signo de Água que ela própria rege, a Lua está em seu domicílio: guarda lembranças, protege e nutre os vínculos.
+
+Em 20 de janeiro, às 6h21, a Lua entra em Câncer, onde permanece até o dia 22.
+
+Que lembrança de família você preserva?
+
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+
+#mapaastral #astrologia #signos
 ```

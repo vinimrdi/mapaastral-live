@@ -7,73 +7,73 @@
    "uso": "previsão 2027",
    "signo": "Áries",
    "nova": "fila/previsoes-2027-b2/aries.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: na lista; TikTok: na lista"
   },
   {
    "uso": "previsão 2027",
    "signo": "Touro",
    "nova": "fila/previsoes-2027-b2/touro.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: na lista; TikTok: na lista"
   },
   {
    "uso": "previsão 2027",
    "signo": "Gêmeos",
    "nova": "fila/previsoes-2027-b2/gemeos.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
   },
   {
    "uso": "previsão 2027",
    "signo": "Câncer",
    "nova": "fila/previsoes-2027-b2/cancer.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: na lista; TikTok: na lista"
   },
   {
    "uso": "previsão 2027",
    "signo": "Leão",
    "nova": "fila/previsoes-2027-b2/leao.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
   },
   {
    "uso": "previsão 2027",
    "signo": "Virgem",
    "nova": "fila/previsoes-2027-b2/virgem.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
   },
   {
    "uso": "previsão 2027",
    "signo": "Libra",
    "nova": "fila/previsoes-2027-b2/libra.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: na lista; TikTok: na lista"
   },
   {
    "uso": "previsão 2027",
    "signo": "Escorpião",
    "nova": "fila/previsoes-2027-b2/escorpiao.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: na lista; TikTok: na lista"
   },
   {
    "uso": "previsão 2027",
    "signo": "Sagitário",
    "nova": "fila/previsoes-2027-b2/sagitario.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
   },
   {
    "uso": "previsão 2027",
    "signo": "Capricórnio",
    "nova": "fila/previsoes-2027-b2/capricornio.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
   },
   {
    "uso": "previsão 2027",
    "signo": "Aquário",
    "nova": "fila/previsoes-2027-b2/aquario.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
   },
   {
    "uso": "previsão 2027",
    "signo": "Peixes",
    "nova": "fila/previsoes-2027-b2/peixes.jpg",
-   "situacao": "nova pronta, falta anexar"
+   "situacao": "Instagram: na lista; TikTok: na lista"
   },
   {
    "uso": "post do signo",
@@ -206,6 +206,174 @@
     "fila/signos-b2/aries-aberta.jpg"
    ],
    "situacao": "nova pronta, falta anexar"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Peixes",
+   "nova": "fila/reels-b2/2026-12-27-ascendente-peixes.mp4",
+   "antiga": "fila/2026-12-27-ascendente-peixes.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Virgem",
+   "nova": "fila/reels-b2/2026-12-28-lua-virgem.mp4",
+   "antiga": "fila/2026-12-28-lua-virgem.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Virgem",
+   "nova": "fila/reels-b2/2026-12-29-ascendente-virgem.mp4",
+   "antiga": "fila/2026-12-29-ascendente-virgem.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Libra",
+   "nova": "fila/reels-b2/2026-12-30-lua-libra.mp4",
+   "antiga": "fila/2026-12-30-lua-libra.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Touro",
+   "nova": "fila/reels-b2/2026-12-31-ascendente-touro.mp4",
+   "antiga": "fila/2026-12-31-ascendente-touro.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Escorpião",
+   "nova": "fila/reels-b2/2027-01-01-lua-escorpiao.mp4",
+   "antiga": "fila/2027-01-01-lua-escorpiao.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Libra",
+   "nova": "fila/reels-b2/2027-01-02-ascendente-libra.mp4",
+   "antiga": "fila/2027-01-02-ascendente-libra.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Escorpião",
+   "nova": "fila/reels-b2/2027-01-03-ascendente-escorpiao.mp4",
+   "antiga": "fila/2027-01-03-ascendente-escorpiao.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Sagitário",
+   "nova": "fila/reels-b2/2027-01-04-lua-sagitario.mp4",
+   "antiga": "fila/2027-01-04-lua-sagitario.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Leão",
+   "nova": "fila/reels-b2/2027-01-05-ascendente-leao.mp4",
+   "antiga": "fila/2027-01-05-ascendente-leao.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Capricórnio",
+   "nova": "fila/reels-b2/2027-01-06-lua-capricornio.mp4",
+   "antiga": "fila/2027-01-06-lua-capricornio.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Sagitário",
+   "nova": "fila/reels-b2/2027-01-07-ascendente-sagitario.mp4",
+   "antiga": "fila/2027-01-07-ascendente-sagitario.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Capricórnio",
+   "nova": "fila/reels-b2/2027-01-08-ascendente-capricornio.mp4",
+   "antiga": "fila/2027-01-08-ascendente-capricornio.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Aquário",
+   "nova": "fila/reels-b2/2027-01-09-lua-aquario.mp4",
+   "antiga": "fila/2027-01-09-lua-aquario.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente e Lua",
+   "nova": "fila/reels-b2/2027-01-10-o-som-da-virada.mp4",
+   "antiga": "fila/2027-01-10-o-som-da-virada.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Peixes",
+   "nova": "fila/reels-b2/2027-01-11-lua-peixes.mp4",
+   "antiga": "fila/2027-01-11-lua-peixes.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Aquário",
+   "nova": "fila/reels-b2/2027-01-12-ascendente-aquario.mp4",
+   "antiga": "fila/2027-01-12-ascendente-aquario.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Câncer",
+   "nova": "fila/reels-b2/2027-01-13-ascendente-cancer.mp4",
+   "antiga": "fila/2027-01-13-ascendente-cancer.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Áries",
+   "nova": "fila/reels-b2/2027-01-14-lua-aries.mp4",
+   "antiga": "fila/2027-01-14-lua-aries.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Gêmeos",
+   "nova": "fila/reels-b2/2027-01-15-ascendente-gemeos.mp4",
+   "antiga": "fila/2027-01-15-ascendente-gemeos.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Touro",
+   "nova": "fila/reels-b2/2027-01-16-lua-touro.mp4",
+   "antiga": "fila/2027-01-16-lua-touro.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Ascendente em Áries",
+   "nova": "fila/reels-b2/2027-01-17-ascendente-aries.mp4",
+   "antiga": "fila/2027-01-17-ascendente-aries.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Gêmeos",
+   "nova": "fila/reels-b2/2027-01-18-lua-gemeos.mp4",
+   "antiga": "fila/2027-01-18-lua-gemeos.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+  },
+  {
+   "uso": "Reel",
+   "peca": "Lua em Câncer",
+   "nova": "fila/reels-b2/2027-01-20-lua-cancer.mp4",
+   "antiga": "fila/2027-01-20-lua-cancer.mp4",
+   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
   }
  ]
 }
