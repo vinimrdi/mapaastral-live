@@ -6,16 +6,19 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 **Luas cheias com nome:** publicadas em 27/12, 16h59, nas duas redes. Não enviar de novo. Legenda corrigida nas duas (lida às 17h37).
 
-**Som nos posts de foto do TikTok (regra do Vinicius, 27/12, 17h35):** em todo post novo de foto ou carrossel, usar "Add sound" antes de agendar. Depois de agendado não dá para incluir. Só instrumental, sem voz, no clima do elemento:
+**Som (regra permanente do Vinicius, 27/12, 17h50):** escolher sempre áudio ligado a astrologia, relaxamento, meditação, yoga ou theta healing, calmo. Sem voz, letra ou fala, porque a voz atrapalha a leitura. Vale para foto e carrossel no TikTok, para o Instagram quando houver a opção e para os próximos Reels. Os sons de natureza aprovados, por elemento, continuam quando forem a melhor escolha.
+
+No TikTok, usar "Add sound" antes de agendar; depois não dá para incluir. No Instagram pelo computador não há essa opção para foto.
 
 | Elemento | Signos | Buscar |
 |---|---|---|
-| Fogo | Áries, Leão, Sagitário | warm piano fireplace instrumental |
-| Terra | Touro, Virgem, Capricórnio | forest nature meditation |
-| Ar | Gêmeos, Libra, Aquário | wind ambient meditation |
-| Água | Câncer, Escorpião, Peixes | ocean waves piano meditation |
+| Fogo | Áries, Leão, Sagitário | yoga meditation fireplace |
+| Terra | Touro, Virgem, Capricórnio | forest meditation relax |
+| Ar | Gêmeos, Libra, Aquário | wind chimes meditation |
+| Água | Câncer, Escorpião, Peixes | ocean waves meditation |
+| Luas e carrosséis do ano | todos | theta healing instrumental, astrology ambient |
 
-Nos posts de Lua, vale o signo da Lua. Em carrossel do mês ou do ano, usar Água. Ouvir antes. Reels mantêm o som original. No Instagram pelo computador não há essa opção para foto.
+Ouvir a faixa inteira antes. Se tiver voz, trocar. O som não entra na legenda como promessa de cura ou saúde. Os Reels já prontos mantêm o som original.
 
 **TikTok recusou às 17h06** com "You can only schedule up to 30 posts", com 50 agendados na lista (24 vídeos e 26 fotos). A regra exata não está provada. Uma tentativa em 28/12, depois das 17h10, com o derivado de 2/1. Se recusar, a primeira vaga deve abrir em 1/1, depois das 18:00: primeiro as 5 legendas a refazer, com Touro 4/1 na frente, depois os derivados por data.
 
