@@ -6,6 +6,8 @@ As 37 peças foram aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília
 
 O link da bio precisa ser https://mapaastral.live/ig/.
 
+**Arte B (creme), 27/12/2026, 9h27:** os 12 posts de signo usam as imagens de fila/signos-b/, já ligadas abaixo. As legendas não mudaram. Peixes 31/12, Touro 4/1 e Virgem 5/1 já estão agendados na arte antiga: para esses três, seguir o TROCA-B.md.
+
 | Dia | Peça | Tipo | Instagram | TikTok |
 |---|---|---|---|---|
 | dom 27/12 | Lua em Leão | reel | 12:15 | 12:15 |
@@ -120,7 +122,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 31/12, Peixes, 31 de dezembro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/peixes-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/peixes-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/peixes-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/peixes-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/peixes-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/peixes-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-aberta.jpg)
 
 ```
 Abraço de Peixes na virada vale pelo ano inteiro.
@@ -194,7 +196,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 04/01, Touro, 4 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/touro-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/touro-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/touro-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/touro-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/touro-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/touro-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-aberta.jpg)
 
 ```
 Casa de gente de Touro tem sempre lugar para mais um.
@@ -224,7 +226,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 05/01, Virgem, 5 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/virgem.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/virgem-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/virgem.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/virgem-aberta.jpg)
 
 ```
 Passou pela mão de Virgem, ficou melhor.
@@ -256,7 +258,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 06/01, Câncer, 6 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/cancer-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/cancer-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/cancer-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/cancer-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/cancer-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/cancer-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-aberta.jpg)
 
 ```
 Quem tem alguém de Câncer por perto já comeu bem hoje.
@@ -288,7 +290,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 07/01, Capricórnio, 7 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/capricornio.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/capricornio-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/capricornio.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/capricornio-aberta.jpg)
 
 ```
 Se alguém de Capricórnio prometeu, pode contar.
@@ -318,7 +320,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 08/01, Sagitário, 8 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/sagitario-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/sagitario-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/sagitario-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/sagitario-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/sagitario-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/sagitario-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-aberta.jpg)
 
 ```
 As melhores histórias começam com um “vamos?” de Sagitário.
@@ -350,7 +352,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 09/01, Gêmeos, 9 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/gemeos.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/gemeos-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/gemeos.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/gemeos-aberta.jpg)
 
 ```
 Amizade com Gêmeos rende assunto para a vida inteira.
@@ -394,7 +396,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 11/01, Leão, 11 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/leao.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/leao-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/leao.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/leao-aberta.jpg)
 
 ```
 Todo time precisa de alguém de Leão na torcida.
@@ -426,7 +428,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 12/01, Libra, 12 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/libra.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/libra-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/libra.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/libra-aberta.jpg)
 
 ```
 Com alguém de Libra na roda, todo mundo é ouvido.
@@ -460,7 +462,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 13/01, Aquário, 13 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aquario-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aquario-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aquario-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aquario-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aquario-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aquario-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-aberta.jpg)
 
 ```
 Todo grupo tem alguém de Aquário que pensou nisso antes.
@@ -492,7 +494,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 14/01, Escorpião, 14 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/escorpiao.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/escorpiao-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/escorpiao.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/escorpiao-aberta.jpg)
 
 ```
 Segredo contado a Escorpião fica bem guardado.
@@ -522,7 +524,7 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 
 ## 15/01, Áries, 15 de janeiro
 
-Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aries-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aries-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aries-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aries-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aries-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aries-aberta.jpg)
+Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-carrossel-1.jpg) · [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-carrossel-2.jpg) · [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-carrossel-3.jpg) · [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-carrossel-4.jpg) · [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-aberta.jpg)
 
 ```
 Muita coisa boa existe porque alguém de Áries começou.

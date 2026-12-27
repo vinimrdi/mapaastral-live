@@ -1,6 +1,6 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. Nada daqui está agendado até constar na lista do TikTok Studio.
+37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 estão na lista do TikTok Studio, conferido em 27/12, 9h10. Não enviar de novo. Os 12 posts de signo ainda estão na arte antiga: para trocar pela B, seguir o TROCA-B.md.
 
 - Subir em https://www.tiktok.com/tiktokstudio/upload. Vídeos na aba Videos, imagens na aba Photos.
 - Em "When to post", escolher Schedule. O TikTok aceita até 30 dias à frente.
@@ -91,7 +91,7 @@ Lua em Libra: com você, a casa fica leve. Você escolhe a música, arruma a sal
 
 ## 6. 31/12, 12:15: Peixes, 31 de dezembro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/peixes-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-aberta.jpg)
 
 ```
 Abraço de Peixes na virada vale pelo ano inteiro.
@@ -139,7 +139,7 @@ Você entra e a sala percebe. Ascendente em Escorpião tem presença: fala baixo
 
 ## 11. 04/01, 12:15: Touro, 4 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/touro-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-aberta.jpg)
 
 ```
 Casa de gente de Touro tem sempre lugar para mais um.
@@ -163,7 +163,7 @@ Lua em Sagitário: perto de você, o dia melhora. Você acha graça, solta a ris
 
 ## 13. 05/01, 12:15: Virgem, 5 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/virgem-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/virgem-aberta.jpg)
 
 ```
 Passou pela mão de Virgem, ficou melhor.
@@ -187,7 +187,7 @@ Ascendente em Leão: seu entusiasmo contagia. Em dez minutos, todo mundo topa a 
 
 ## 15. 06/01, 12:15: Câncer, 6 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/cancer-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-aberta.jpg)
 
 ```
 Quem tem alguém de Câncer por perto já comeu bem hoje.
@@ -213,7 +213,7 @@ Lua em Capricórnio: seu amor aparece em atitude. Conta paga, mala pronta, caron
 
 ## 17. 07/01, 12:15: Capricórnio, 7 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/capricornio-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/capricornio-aberta.jpg)
 
 ```
 Se alguém de Capricórnio prometeu, pode contar.
@@ -237,7 +237,7 @@ Ascendente em Sagitário chega com uma história boa. E dá vontade de viver a p
 
 ## 19. 08/01, 12:15: Sagitário, 8 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/sagitario-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-aberta.jpg)
 
 ```
 As melhores histórias começam com um “vamos?” de Sagitário.
@@ -263,7 +263,7 @@ No primeiro encontro já dizem: dá para confiar. Aí vem a sua piada e pega tod
 
 ## 21. 09/01, 12:15: Gêmeos, 9 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/gemeos-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/gemeos-aberta.jpg)
 
 ```
 Amizade com Gêmeos rende assunto para a vida inteira.
@@ -295,7 +295,7 @@ Antes da virada: o que acham de você. Depois da virada: o que só quem convive 
 
 ## 24. 11/01, 12:15: Leão, 11 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/leao-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/leao-aberta.jpg)
 
 ```
 Todo time precisa de alguém de Leão na torcida.
@@ -321,7 +321,7 @@ Lua em Peixes: você entende pelo tom de voz. Basta um “oi” para saber como 
 
 ## 26. 12/01, 12:15: Libra, 12 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/libra-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/libra-aberta.jpg)
 
 ```
 Com alguém de Libra na roda, todo mundo é ouvido.
@@ -347,7 +347,7 @@ Ascendente em Aquário: um jeito só seu, na roupa, na ideia, na playlist. E tem
 
 ## 28. 13/01, 12:15: Aquário, 13 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aquario-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-aberta.jpg)
 
 ```
 Todo grupo tem alguém de Aquário que pensou nisso antes.
@@ -373,7 +373,7 @@ Ascendente em Câncer acolhe de primeira. A pessoa chega tímida e sai contando 
 
 ## 30. 14/01, 12:15: Escorpião, 14 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/escorpiao-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/escorpiao-aberta.jpg)
 
 ```
 Segredo contado a Escorpião fica bem guardado.
@@ -397,7 +397,7 @@ Lua em Áries: você defende quem ama. Quem está do seu lado sabe a sorte que t
 
 ## 32. 15/01, 12:15: Áries, 15 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos/aries-aberta.jpg)
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-aberta.jpg)
 
 ```
 Muita coisa boa existe porque alguém de Áries começou.

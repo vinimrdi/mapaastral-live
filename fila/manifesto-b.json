@@ -1,0 +1,469 @@
+{
+ "atualizado": "2026-12-27",
+ "regra": "A arte antiga só vai para o arquivo quando a nova aparecer na lista de programados.",
+ "arquivadas": 0,
+ "pecas": [
+  {
+   "uso": "previsão 2027",
+   "signo": "Áries",
+   "antiga": "fila/previsoes-2027/aries.jpg",
+   "nova": "fila/previsoes-2027-b/aries.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Touro",
+   "antiga": "fila/previsoes-2027/touro.jpg",
+   "nova": "fila/previsoes-2027-b/touro.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Gêmeos",
+   "antiga": "fila/previsoes-2027/gemeos.jpg",
+   "nova": "fila/previsoes-2027-b/gemeos.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Câncer",
+   "antiga": "fila/previsoes-2027/cancer.jpg",
+   "nova": "fila/previsoes-2027-b/cancer.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Leão",
+   "antiga": "fila/previsoes-2027/leao.jpg",
+   "nova": "fila/previsoes-2027-b/leao.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Virgem",
+   "antiga": "fila/previsoes-2027/virgem.jpg",
+   "nova": "fila/previsoes-2027-b/virgem.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Libra",
+   "antiga": "fila/previsoes-2027/libra.jpg",
+   "nova": "fila/previsoes-2027-b/libra.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Escorpião",
+   "antiga": "fila/previsoes-2027/escorpiao.jpg",
+   "nova": "fila/previsoes-2027-b/escorpiao.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Sagitário",
+   "antiga": "fila/previsoes-2027/sagitario.jpg",
+   "nova": "fila/previsoes-2027-b/sagitario.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Capricórnio",
+   "antiga": "fila/previsoes-2027/capricornio.jpg",
+   "nova": "fila/previsoes-2027-b/capricornio.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Aquário",
+   "antiga": "fila/previsoes-2027/aquario.jpg",
+   "nova": "fila/previsoes-2027-b/aquario.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "previsão 2027",
+   "signo": "Peixes",
+   "antiga": "fila/previsoes-2027/peixes.jpg",
+   "nova": "fila/previsoes-2027-b/peixes.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2026-12-31",
+   "signo": "Peixes",
+   "antiga": "fila/signos/peixes.jpg",
+   "nova": "fila/signos-b/peixes.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2026-12-31, TikTok",
+   "signo": "Peixes",
+   "antiga": "fila/signos/peixes-aberta.jpg",
+   "nova": "fila/signos-b/peixes-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2026-12-31, carrossel 1",
+   "signo": "Peixes",
+   "antiga": "fila/signos/peixes-carrossel-1.jpg",
+   "nova": "fila/signos-b/peixes-carrossel-1.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2026-12-31, carrossel 2",
+   "signo": "Peixes",
+   "antiga": "fila/signos/peixes-carrossel-2.jpg",
+   "nova": "fila/signos-b/peixes-carrossel-2.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2026-12-31, carrossel 3",
+   "signo": "Peixes",
+   "antiga": "fila/signos/peixes-carrossel-3.jpg",
+   "nova": "fila/signos-b/peixes-carrossel-3.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2026-12-31, carrossel 4",
+   "signo": "Peixes",
+   "antiga": "fila/signos/peixes-carrossel-4.jpg",
+   "nova": "fila/signos-b/peixes-carrossel-4.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2026-12-31, carrossel 5",
+   "signo": "Peixes",
+   "antiga": "fila/signos/peixes-carrossel-5.jpg",
+   "nova": "fila/signos-b/peixes-carrossel-5.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-04",
+   "signo": "Touro",
+   "antiga": "fila/signos/touro.jpg",
+   "nova": "fila/signos-b/touro.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-04, TikTok",
+   "signo": "Touro",
+   "antiga": "fila/signos/touro-aberta.jpg",
+   "nova": "fila/signos-b/touro-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-04, carrossel 1",
+   "signo": "Touro",
+   "antiga": "fila/signos/touro-carrossel-1.jpg",
+   "nova": "fila/signos-b/touro-carrossel-1.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-04, carrossel 2",
+   "signo": "Touro",
+   "antiga": "fila/signos/touro-carrossel-2.jpg",
+   "nova": "fila/signos-b/touro-carrossel-2.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-04, carrossel 3",
+   "signo": "Touro",
+   "antiga": "fila/signos/touro-carrossel-3.jpg",
+   "nova": "fila/signos-b/touro-carrossel-3.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-04, carrossel 4",
+   "signo": "Touro",
+   "antiga": "fila/signos/touro-carrossel-4.jpg",
+   "nova": "fila/signos-b/touro-carrossel-4.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-04, carrossel 5",
+   "signo": "Touro",
+   "antiga": "fila/signos/touro-carrossel-5.jpg",
+   "nova": "fila/signos-b/touro-carrossel-5.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-05",
+   "signo": "Virgem",
+   "antiga": "fila/signos/virgem.jpg",
+   "nova": "fila/signos-b/virgem.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-05, TikTok",
+   "signo": "Virgem",
+   "antiga": "fila/signos/virgem-aberta.jpg",
+   "nova": "fila/signos-b/virgem-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-06",
+   "signo": "Câncer",
+   "antiga": "fila/signos/cancer.jpg",
+   "nova": "fila/signos-b/cancer.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-06, TikTok",
+   "signo": "Câncer",
+   "antiga": "fila/signos/cancer-aberta.jpg",
+   "nova": "fila/signos-b/cancer-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-06, carrossel 1",
+   "signo": "Câncer",
+   "antiga": "fila/signos/cancer-carrossel-1.jpg",
+   "nova": "fila/signos-b/cancer-carrossel-1.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-06, carrossel 2",
+   "signo": "Câncer",
+   "antiga": "fila/signos/cancer-carrossel-2.jpg",
+   "nova": "fila/signos-b/cancer-carrossel-2.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-06, carrossel 3",
+   "signo": "Câncer",
+   "antiga": "fila/signos/cancer-carrossel-3.jpg",
+   "nova": "fila/signos-b/cancer-carrossel-3.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-06, carrossel 4",
+   "signo": "Câncer",
+   "antiga": "fila/signos/cancer-carrossel-4.jpg",
+   "nova": "fila/signos-b/cancer-carrossel-4.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-06, carrossel 5",
+   "signo": "Câncer",
+   "antiga": "fila/signos/cancer-carrossel-5.jpg",
+   "nova": "fila/signos-b/cancer-carrossel-5.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-07",
+   "signo": "Capricórnio",
+   "antiga": "fila/signos/capricornio.jpg",
+   "nova": "fila/signos-b/capricornio.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-07, TikTok",
+   "signo": "Capricórnio",
+   "antiga": "fila/signos/capricornio-aberta.jpg",
+   "nova": "fila/signos-b/capricornio-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-08",
+   "signo": "Sagitário",
+   "antiga": "fila/signos/sagitario.jpg",
+   "nova": "fila/signos-b/sagitario.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-08, TikTok",
+   "signo": "Sagitário",
+   "antiga": "fila/signos/sagitario-aberta.jpg",
+   "nova": "fila/signos-b/sagitario-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-08, carrossel 1",
+   "signo": "Sagitário",
+   "antiga": "fila/signos/sagitario-carrossel-1.jpg",
+   "nova": "fila/signos-b/sagitario-carrossel-1.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-08, carrossel 2",
+   "signo": "Sagitário",
+   "antiga": "fila/signos/sagitario-carrossel-2.jpg",
+   "nova": "fila/signos-b/sagitario-carrossel-2.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-08, carrossel 3",
+   "signo": "Sagitário",
+   "antiga": "fila/signos/sagitario-carrossel-3.jpg",
+   "nova": "fila/signos-b/sagitario-carrossel-3.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-08, carrossel 4",
+   "signo": "Sagitário",
+   "antiga": "fila/signos/sagitario-carrossel-4.jpg",
+   "nova": "fila/signos-b/sagitario-carrossel-4.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-08, carrossel 5",
+   "signo": "Sagitário",
+   "antiga": "fila/signos/sagitario-carrossel-5.jpg",
+   "nova": "fila/signos-b/sagitario-carrossel-5.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-09",
+   "signo": "Gêmeos",
+   "antiga": "fila/signos/gemeos.jpg",
+   "nova": "fila/signos-b/gemeos.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-09, TikTok",
+   "signo": "Gêmeos",
+   "antiga": "fila/signos/gemeos-aberta.jpg",
+   "nova": "fila/signos-b/gemeos-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-11",
+   "signo": "Leão",
+   "antiga": "fila/signos/leao.jpg",
+   "nova": "fila/signos-b/leao.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-11, TikTok",
+   "signo": "Leão",
+   "antiga": "fila/signos/leao-aberta.jpg",
+   "nova": "fila/signos-b/leao-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-12",
+   "signo": "Libra",
+   "antiga": "fila/signos/libra.jpg",
+   "nova": "fila/signos-b/libra.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-12, TikTok",
+   "signo": "Libra",
+   "antiga": "fila/signos/libra-aberta.jpg",
+   "nova": "fila/signos-b/libra-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-13",
+   "signo": "Aquário",
+   "antiga": "fila/signos/aquario.jpg",
+   "nova": "fila/signos-b/aquario.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-13, TikTok",
+   "signo": "Aquário",
+   "antiga": "fila/signos/aquario-aberta.jpg",
+   "nova": "fila/signos-b/aquario-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-13, carrossel 1",
+   "signo": "Aquário",
+   "antiga": "fila/signos/aquario-carrossel-1.jpg",
+   "nova": "fila/signos-b/aquario-carrossel-1.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-13, carrossel 2",
+   "signo": "Aquário",
+   "antiga": "fila/signos/aquario-carrossel-2.jpg",
+   "nova": "fila/signos-b/aquario-carrossel-2.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-13, carrossel 3",
+   "signo": "Aquário",
+   "antiga": "fila/signos/aquario-carrossel-3.jpg",
+   "nova": "fila/signos-b/aquario-carrossel-3.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-13, carrossel 4",
+   "signo": "Aquário",
+   "antiga": "fila/signos/aquario-carrossel-4.jpg",
+   "nova": "fila/signos-b/aquario-carrossel-4.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-13, carrossel 5",
+   "signo": "Aquário",
+   "antiga": "fila/signos/aquario-carrossel-5.jpg",
+   "nova": "fila/signos-b/aquario-carrossel-5.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-14",
+   "signo": "Escorpião",
+   "antiga": "fila/signos/escorpiao.jpg",
+   "nova": "fila/signos-b/escorpiao.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-14, TikTok",
+   "signo": "Escorpião",
+   "antiga": "fila/signos/escorpiao-aberta.jpg",
+   "nova": "fila/signos-b/escorpiao-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-15",
+   "signo": "Áries",
+   "antiga": "fila/signos/aries.jpg",
+   "nova": "fila/signos-b/aries.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-15, TikTok",
+   "signo": "Áries",
+   "antiga": "fila/signos/aries-aberta.jpg",
+   "nova": "fila/signos-b/aries-aberta.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-15, carrossel 1",
+   "signo": "Áries",
+   "antiga": "fila/signos/aries-carrossel-1.jpg",
+   "nova": "fila/signos-b/aries-carrossel-1.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-15, carrossel 2",
+   "signo": "Áries",
+   "antiga": "fila/signos/aries-carrossel-2.jpg",
+   "nova": "fila/signos-b/aries-carrossel-2.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-15, carrossel 3",
+   "signo": "Áries",
+   "antiga": "fila/signos/aries-carrossel-3.jpg",
+   "nova": "fila/signos-b/aries-carrossel-3.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-15, carrossel 4",
+   "signo": "Áries",
+   "antiga": "fila/signos/aries-carrossel-4.jpg",
+   "nova": "fila/signos-b/aries-carrossel-4.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  },
+  {
+   "uso": "post de 2027-01-15, carrossel 5",
+   "signo": "Áries",
+   "antiga": "fila/signos/aries-carrossel-5.jpg",
+   "nova": "fila/signos-b/aries-carrossel-5.jpg",
+   "situacao": "antiga no lugar, nova pronta"
+  }
+ ]
+}

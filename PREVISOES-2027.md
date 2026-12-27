@@ -1,14 +1,16 @@
 # Previsões de 2027, os 12 signos
 
-> **EM PAUSA. NÃO AGENDAR NEM PUBLICAR NENHUMA DESTAS 12 PEÇAS.**
-> Ordem do Vinicius em 27/12/2026, 8h29. A pausa vale para o Instagram e o TikTok, inclusive Áries hoje às 23:30. Só volta com um novo sim dele. As datas abaixo ficam só como registro. As outras 37 peças não entram nesta pausa.
+> **APROVADO. FALTA ANEXAR E AGENDAR.**
+> Vinicius aprovou as 24 legendas em 27/12/2026, 9h26, e trocou a arte para o modelo B (creme) às 9h27. A pausa das 8h29 acabou.
+> Em 27/12, 9h30, nenhuma das 12 estava na lista do Instagram nem na do TikTok. Só marcar como agendada a que aparecer na lista.
+> Começar por Áries no Instagram, hoje, 27/12, 23:30.
 
-Artes e agenda aprovadas pelo Vinicius em 27/12/2026, 6h31. Horários de Brasília. Nada daqui está agendado até constar na lista de programados de cada rede.
+Agenda aprovada pelo Vinicius em 27/12/2026, 6h31. Horários de Brasília. Nada daqui está agendado até constar na lista de programados de cada rede.
 
 - São 12 imagens de 1080x1350, uma por post, iguais nas duas redes. Uma legenda para o Instagram e outra para o TikTok.
 - **Instagram:** publicar como imagem única. Se a agenda abrir depois das 23h de 27/12, Áries passa para 28/12, 05:30.
 - **TikTok:** https://www.tiktok.com/tiktokstudio/upload, aba Photos, "When to post", Schedule. Depois de agendado não dá para editar: confira antes.
-- Não mexer nas 37 peças já agendadas. Antes de cada envio, olhar a lista, para não sair em dobro.
+- Antes de cada envio, olhar a lista, para não sair em dobro.
 - O link da bio do Instagram precisa ser https://mapaastral.live/ig/.
 
 ## Instagram, em ordem
@@ -47,7 +49,7 @@ Artes e agenda aprovadas pelo Vinicius em 27/12/2026, 6h31. Horários de Brasíl
 
 ## Áries
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/aries.jpg) · Instagram 27/12, 23:30 · TikTok 30/12, 20:30
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/aries.jpg) · Instagram 27/12, 23:30 · TikTok 30/12, 20:30
 
 Legenda do Instagram
 
@@ -79,7 +81,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Touro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/touro.jpg) · Instagram 28/12, 10:00 · TikTok 28/12, 14:30
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/touro.jpg) · Instagram 28/12, 10:00 · TikTok 28/12, 14:30
 
 Legenda do Instagram
 
@@ -111,7 +113,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Escorpião
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/escorpiao.jpg) · Instagram 28/12, 14:30 · TikTok 28/12, 16:00
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/escorpiao.jpg) · Instagram 28/12, 14:30 · TikTok 28/12, 16:00
 
 Legenda do Instagram
 
@@ -143,7 +145,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Câncer
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/cancer.jpg) · Instagram 28/12, 23:30 · TikTok 28/12, 19:00
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/cancer.jpg) · Instagram 28/12, 23:30 · TikTok 28/12, 19:00
 
 Legenda do Instagram
 
@@ -175,7 +177,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Peixes
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/peixes.jpg) · Instagram 29/12, 10:00 · TikTok 28/12, 17:30
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/peixes.jpg) · Instagram 29/12, 10:00 · TikTok 28/12, 17:30
 
 Legenda do Instagram
 
@@ -207,7 +209,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Libra
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/libra.jpg) · Instagram 29/12, 14:30 · TikTok 29/12, 16:00
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/libra.jpg) · Instagram 29/12, 14:30 · TikTok 29/12, 16:00
 
 Legenda do Instagram
 
@@ -239,7 +241,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Gêmeos
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/gemeos.jpg) · Instagram 29/12, 23:30 · TikTok 29/12, 20:30
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/gemeos.jpg) · Instagram 29/12, 23:30 · TikTok 29/12, 20:30
 
 Legenda do Instagram
 
@@ -271,7 +273,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Sagitário
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/sagitario.jpg) · Instagram 30/12, 10:00 · TikTok 29/12, 17:30
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/sagitario.jpg) · Instagram 30/12, 10:00 · TikTok 29/12, 17:30
 
 Legenda do Instagram
 
@@ -303,7 +305,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Virgem
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/virgem.jpg) · Instagram 30/12, 14:30 · TikTok 30/12, 16:00
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/virgem.jpg) · Instagram 30/12, 14:30 · TikTok 30/12, 16:00
 
 Legenda do Instagram
 
@@ -335,7 +337,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Aquário
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/aquario.jpg) · Instagram 30/12, 23:30 · TikTok 30/12, 19:00
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/aquario.jpg) · Instagram 30/12, 23:30 · TikTok 30/12, 19:00
 
 Legenda do Instagram
 
@@ -367,7 +369,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Capricórnio
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/capricornio.jpg) · Instagram 31/12, 07:45 · TikTok 29/12, 19:00
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/capricornio.jpg) · Instagram 31/12, 07:45 · TikTok 29/12, 19:00
 
 Legenda do Instagram
 
@@ -399,7 +401,7 @@ Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
 
 ## Leão
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027/leao.jpg) · Instagram 31/12, 23:30 · TikTok 30/12, 17:30
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/previsoes-2027-b/leao.jpg) · Instagram 31/12, 23:30 · TikTok 30/12, 17:30
 
 Legenda do Instagram
 
