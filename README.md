@@ -15,6 +15,9 @@ Conta oficial no TikTok: [@mapaastral.live](https://www.tiktok.com/@mapaastral.l
 - Trocar um post que ainda não foi agendado: mudar `fila/fila.json`. Depois de agendado, a mudança é no Buffer.
 - A chave do Buffer mora só no segredo `BUFFER_API_KEY`. Nunca neste ramo.
 
+## Tempo de leitura
+Cada texto fica parado por 0,8 s mais meio segundo por palavra, no mínimo 3,2 s, contados depois que terminou de aparecer. Troca de tela em 1,2 s, só por opacidade. De 23 a 28 s por vídeo, medidos quadro a quadro.
+
 ## Som
 Melodia própria. Piano e marimba: VSCO 2 Community Edition (CC0). Natureza: gravações reais do Freesound (CC0): 425074 hmilleo, 222638 tec studios, 350578 Equality_X12, 368453 SierraHWills, 405139 Mjeno, 427085 Maxyspb, 418274 29chaza e 264312 olliehahn12.
 
