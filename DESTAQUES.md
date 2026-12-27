@@ -2,7 +2,7 @@
 
 Aprovado por inteiro pelo Vinicius em 27/12/2026, 18h26. Cinco capas, 29 Stories e a foto de perfil clara.
 
-**Situação em 27/12/2026: nada publicado.** Só marcar como feito o que aparecer no perfil.
+**Situação em 27/12/2026: foto de perfil clara aplicada no Instagram e no TikTok (relato do Vinicius, 19h04). Nenhum Story publicado, nenhum destaque criado.** Só marcar como feito o que aparecer no perfil.
 
 ## Regras
 
@@ -13,13 +13,9 @@ Aprovado por inteiro pelo Vinicius em 27/12/2026, 18h26. Cinco capas, 29 Stories
 - Música calma, instrumental, sem voz. A mesma no conjunto inteiro.
 - As figurinhas entram pelo aplicativo, no espaço livre acima da marca, sem cobrir texto.
 
-## Parte 1: foto de perfil, pelo navegador
+## Parte 1: foto de perfil, FEITA
 
-Arquivo: [foto-de-perfil-clara-1080.png](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/perfil/foto-de-perfil-clara-1080.png)
-
-1. Instagram: Editar perfil, Alterar foto, enviar o arquivo.
-2. TikTok: Editar perfil, foto, enviar o arquivo, sem mudar o enquadramento.
-3. Conferir as duas páginas depois de recarregar. Não mudar nome, bio nem link.
+Aplicada e conferida nas duas redes em 27/12/2026. Não trocar de novo. Arquivo usado: [foto-de-perfil-clara-1080.png](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/perfil/foto-de-perfil-clara-1080.png)
 
 ## Parte 2: Stories e destaques, pelo celular
 
