@@ -2,7 +2,11 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé.
 
-**Situação lida nas duas listas em 27/12/2026 (Instagram 14h50, TikTok 16h41):** Instagram com 36 itens, TikTok com 50, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
+**Situação lida nas duas listas em 27/12/2026 (as duas às 17h07):** Instagram com 36 itens, TikTok com 50, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
+
+**Luas cheias com nome:** publicadas em 27/12, 16h59, nas duas redes. Não enviar de novo. A legenda no ar diz Lua das Flores em Sagitário; o certo é Escorpião. Corrigir só essa linha, sem apagar o post.
+
+**TikTok recusou às 17h06** com "You can only schedule up to 30 posts", com 50 agendados na lista (24 vídeos e 26 fotos). A regra exata não está provada. Uma tentativa em 28/12, depois das 17h10, com o derivado de 2/1. Se recusar, a primeira vaga deve abrir em 1/1, depois das 18:00: primeiro as 5 legendas a refazer, com Touro 4/1 na frente, depois os derivados por data.
 
 **Carrossel do ano no TikTok:** certo na lista às 16h41, uma vez só, 27/12, 21:00. Não enviar de novo.
 
@@ -16,7 +20,7 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 **Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok não há mais trocas: só 5 legendas a refazer.
 
-**Posts novos, só no Instagram:** primeiro o carrossel Todas as Luas de 2027, em 28/12, depois das 15:00, logo depois de Peixes. Depois, Luas cheias de 2027, carrossel de 13 imagens, se o Instagram recusar em 27/12; no TikTok sai no próprio dia 27. Olhar o perfil e a lista antes. Em seguida, Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. No TikTok, Todas as Luas e janeiro já estão na lista: não enviar de novo. Nenhum deles substitui nada. Os derivados das Luas entram por data de saída, depois das trocas em caso de empate. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). 
+**Posts novos, só no Instagram:** primeiro o carrossel Todas as Luas de 2027, em 28/12, depois das 15:00, logo depois de Peixes. Em seguida, Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. No TikTok, Todas as Luas e janeiro já estão na lista: não enviar de novo. Nenhum deles substitui nada. Os derivados das Luas entram por data de saída, depois das trocas em caso de empate. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). 
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
