@@ -1,7 +1,7 @@
 {
  "atualizado": "2026-12-27",
  "regra": "A arte antiga só vai para o arquivo quando a nova aparecer na lista de programados.",
- "arquivadas": 0,
+ "arquivadas": 6,
  "pecas": [
   {
    "uso": "previsão 2027",
@@ -375,5 +375,6 @@
    "antiga": "fila/2027-01-20-lua-cancer.mp4",
    "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
   }
- ]
+ ],
+ "arquivo": "fila/arquivo/previsoes-2027-b/: Áries, Touro, Escorpião, Câncer, Peixes e Libra, com a arte nova confirmada nas duas listas em 27/12/2026, 10h57"
 }
