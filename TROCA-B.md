@@ -2,17 +2,19 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Horários de Brasília.
 
-**Situação lida nas duas listas em 27/12/2026 (Instagram 14h50, TikTok 15h53):** Instagram com 36 itens, TikTok com 49, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
+**Situação lida nas duas listas em 27/12/2026 (Instagram 14h50, TikTok 16h31):** Instagram com 36 itens, TikTok com 50, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
+
+**Hoje, antes das 20:30, só no TikTok:** corrigir a legenda do carrossel Todas as Luas de 2027, que sai às 21:00. A da lista diz que agosto tem duas Luas cheias; são duas Luas novas, em 2 e 31/8. As imagens estão certas. O texto certo está em [LUAS-2027.md](LUAS-2027.md).
 
 **Refazer só a legenda:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1, nas duas redes, porque o texto trata a pessoa no masculino. Lua em Gêmeos, 18/1, e Lua em Câncer, 20/1, só no TikTok, porque a data da Lua está errada. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md). Touro, post de signo, 4/1, 12:15, só no TikTok: a lista diz que a quadratura é exata às 13h28 do dia 4, mas ela é exata no dia 3, perto de 11h55. O texto certo está em [LEGENDAS-SIGNOS.md](LEGENDAS-SIGNOS.md).
 
-**Instagram parado hoje:** em 27/12 ele recusou os Reels de 17/1 e 18/1 e o carrossel de 31/12. A data não é a causa. Voltar em 28/12, depois das 15:00, uma peça por vez, começando por Peixes. Se recusar, parar.
+**Instagram parado hoje:** em 27/12 ele recusou os Reels de 17/1 e 18/1 e o carrossel de 31/12, e o carrossel do ano, marcado para as 21:00 do próprio dia 27, com a mensagem "Ocorreu um erro ao programar sua publicação. Tente novamente." A data não é a causa. Voltar em 28/12, depois das 15:00, uma peça por vez, começando por Peixes. Se recusar, parar.
 
 **Link:** sempre mapaastral.live, sem nada depois, em toda legenda nova. O que já está na lista com /tt ou /ig abre o mapa do mesmo jeito e não precisa ser refeito.
 
 **Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok não há mais trocas: só 5 legendas a refazer.
 
-**Post novo, só no Instagram:** Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. No TikTok já está na lista: não enviar de novo. Não substitui nada. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). No Instagram, entra logo depois de Peixes.
+**Posts novos, só no Instagram:** primeiro o carrossel Todas as Luas de 2027, em 28/12, depois das 15:00, logo depois de Peixes. Em seguida, Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. No TikTok já está na lista: não enviar de novo. Não substitui nada. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). 
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
