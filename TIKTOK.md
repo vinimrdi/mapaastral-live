@@ -9,6 +9,7 @@
 - Subir em https://www.tiktok.com/tiktokstudio/upload. Vídeos na aba Videos, imagens na aba Photos.
 - Em "When to post", escolher Schedule. O TikTok aceita até 30 dias à frente.
 - Manter o áudio original. A capa é o primeiro quadro do vídeo: não precisa escolher outra.
+- Post de foto novo leva som, incluído antes de agendar. A busca por elemento está em [TROCA-B.md](TROCA-B.md).
 - Lua em Leão vale só até 27/12, 19h12. Depois disso, pular.
 - Os outros Reels de Lua e os posts de signo têm data fixa: se o dia passar, pular.
 - Pacote com tudo: https://github.com/vinimrdi/mapaastral-live/archive/refs/heads/reels.zip

@@ -4,7 +4,18 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 **Situação lida nas duas listas em 27/12/2026 (as duas às 17h07):** Instagram com 36 itens, TikTok com 50, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
 
-**Luas cheias com nome:** publicadas em 27/12, 16h59, nas duas redes. Não enviar de novo. A legenda no ar diz Lua das Flores em Sagitário; o certo é Escorpião. Corrigir só essa linha, sem apagar o post.
+**Luas cheias com nome:** publicadas em 27/12, 16h59, nas duas redes. Não enviar de novo. Legenda corrigida nas duas (lida às 17h37).
+
+**Som nos posts de foto do TikTok (regra do Vinicius, 27/12, 17h35):** em todo post novo de foto ou carrossel, usar "Add sound" antes de agendar. Depois de agendado não dá para incluir. Só instrumental, sem voz, no clima do elemento:
+
+| Elemento | Signos | Buscar |
+|---|---|---|
+| Fogo | Áries, Leão, Sagitário | warm piano fireplace instrumental |
+| Terra | Touro, Virgem, Capricórnio | forest nature meditation |
+| Ar | Gêmeos, Libra, Aquário | wind ambient meditation |
+| Água | Câncer, Escorpião, Peixes | ocean waves piano meditation |
+
+Nos posts de Lua, vale o signo da Lua. Em carrossel do mês ou do ano, usar Água. Ouvir antes. Reels mantêm o som original. No Instagram pelo computador não há essa opção para foto.
 
 **TikTok recusou às 17h06** com "You can only schedule up to 30 posts", com 50 agendados na lista (24 vídeos e 26 fotos). A regra exata não está provada. Uma tentativa em 28/12, depois das 17h10, com o derivado de 2/1. Se recusar, a primeira vaga deve abrir em 1/1, depois das 18:00: primeiro as 5 legendas a refazer, com Touro 4/1 na frente, depois os derivados por data.
 
