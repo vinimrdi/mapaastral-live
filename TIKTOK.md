@@ -1,6 +1,6 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Situação lida nas duas listas em 27/12, 14h46:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 14h50:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e o post de Peixes no TikTok. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
 >
 > **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
@@ -144,6 +144,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 ```
 
 ## 6. 31/12, 12:15: Peixes, 31 de dezembro
+
+**TikTok: feito, não enviar de novo. Instagram: falta trocar, a antiga continua na lista.**
 
 **Marte em Virgem converte o afeto de Peixes em gesto.**
 
@@ -707,7 +709,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 35. 17/01, 13:00: Ascendente em Áries
 
-**TikTok: feito. Instagram: ainda não está na lista, tentar em seg 28/12, depois das 19:00.**
+**TikTok: feito. Instagram: ainda não está na lista, tentar em seg 28/12, depois das 15:00.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries-capa.jpg)
 
@@ -727,7 +729,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 36. 18/01, 13:00: Lua em Gêmeos
 
-**TikTok: feito. Instagram: ainda não está na lista, tentar em ter 29/12, depois das 19:00.**
+**TikTok: feito. Instagram: ainda não está na lista, tentar em seg 28/12, depois das 15:00.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos-capa.jpg)
 
@@ -747,7 +749,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 37. 20/01, 22:00: Lua em Câncer
 
-**TikTok: feito. Instagram: ainda não está na lista, tentar em qui 31/12, depois das 19:00.**
+**TikTok: feito. Instagram: ainda não está na lista, tentar em seg 28/12, depois das 15:00.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer-capa.jpg)
 

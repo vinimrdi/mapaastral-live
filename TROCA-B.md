@@ -2,15 +2,15 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Horários de Brasília.
 
-**Situação lida nas duas listas em 27/12/2026, 14h46:** Instagram com 36 itens, TikTok com 48, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram. Não enviar esses de novo.
+**Situação lida nas duas listas em 27/12/2026, 14h50:** Instagram com 36 itens, TikTok com 48, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e o post de Peixes no TikTok. Não enviar esses de novo.
 
 **Refazer só a legenda:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1, nas duas redes, porque o texto trata a pessoa no masculino. Lua em Gêmeos, 18/1, e Lua em Câncer, 20/1, só no TikTok, porque a data da Lua está errada. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md).
 
-**Instagram, Reels de 17, 18 e 20 de janeiro:** o Instagram recusou 17/1 e 18/1 em 27/12. Tentar em 28/12, 29/12 e 31/12, depois das 19:00.
+**Instagram parado hoje:** em 27/12 ele recusou os Reels de 17/1 e 18/1 e o carrossel de 31/12. A data não é a causa. Voltar em 28/12, depois das 15:00, uma peça por vez, começando por Peixes. Se recusar, parar.
 
 **Link:** sempre mapaastral.live, sem nada depois, em toda legenda nova. O que já está na lista com /tt ou /ig abre o mapa do mesmo jeito e não precisa ser refeito.
 
-**Próximo:** Peixes, post de signo, 31/12, 12:15 nas duas redes. Trocar até 11:15. Depois Touro, 4/1, e Virgem, 5/1, na mesma hora.
+**Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, nas duas redes.
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
@@ -54,13 +54,12 @@ Entram direto na arte final. O prazo do primeiro é 6 de janeiro, 12:15.
 | 14/01 | 12:15 | Escorpião | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao.jpg) |
 | 15/01 | 12:15 | Áries | [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-5.jpg) |
 
-## TikTok: 12 trocas
+## TikTok: 11 trocas
 
 Imagem única e vertical, 1080x1920. Legendas no [TIKTOK.md](TIKTOK.md).
 
 | Dia | Hora | Signo | Arquivo |
 |---|---|---|---|
-| 31/12 | 12:15 | Peixes | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-aberta.jpg) |
 | 04/01 | 12:15 | Touro | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-aberta.jpg) |
 | 05/01 | 12:15 | Virgem | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/virgem-aberta.jpg) |
 | 06/01 | 12:15 | Câncer | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-aberta.jpg) |

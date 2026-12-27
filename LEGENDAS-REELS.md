@@ -138,7 +138,7 @@ Post novo. O Instagram recusou estas datas em 27/12.
 
 ## Ascendente em Áries, Instagram
 
-- Instagram: dom 17/01, 19:00. Tentar em seg 28/12, depois das 19:00
+- Instagram: dom 17/01, 19:00. Tentar em seg 28/12, depois das 15:00
 
 ```
 O Ascendente em Áries age com iniciativa.
@@ -156,7 +156,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## Lua em Gêmeos, Instagram
 
-- Instagram: seg 18/01, 19:00. Tentar em ter 29/12, depois das 19:00
+- Instagram: seg 18/01, 19:00. Tentar em seg 28/12, depois das 15:00
 
 ```
 A Lua em Gêmeos traduz emoção em palavra.
@@ -174,7 +174,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## Lua em Câncer, Instagram
 
-- Instagram: qua 20/01, 19:00. Tentar em qui 31/12, depois das 19:00
+- Instagram: qua 20/01, 19:00. Tentar em seg 28/12, depois das 15:00
 
 ```
 A Lua em Câncer preserva a memória da família.

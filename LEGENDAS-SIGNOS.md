@@ -4,7 +4,7 @@ Copiar daqui, sem mudar nada. Horários de Brasília. Trocar até 1 hora antes: 
 
 ## 04. Peixes, post de signo
 
-- TikTok: qui 31/12, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: qui 31/12, 12:15, trocar até 11:15
 
 **Instagram**
