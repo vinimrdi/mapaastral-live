@@ -1,6 +1,7 @@
 // Calendário pessoal do mapaastral.live. Cálculo separado do texto. Depende só de astronomy-engine (MIT).
 // Regras e fontes: documento "Método do calendário pessoal".
 import * as A from 'astronomy-engine';
+import { exata, TROCAS_LUA } from './luas.js';
 
 export const AREAS = ['trabalho', 'dinheiro', 'amor', 'corpo', 'conversa', 'descanso'];
 export const REGRA = {
@@ -177,7 +178,7 @@ export function luaDoDia(m, data, fuso = 'America/Sao_Paulo') {
   const a = inicioDoDia(data, fuso), b = inicioDoDia(soma(data, 1), fuso), r = [], n = 12, L = [...Array(n + 1)].map((_, i) => longitude('Lua', new Date(a + (b - a) * i / n)));
   for (let i = 0; i < n; i++) {
     const cr = v => { const x = dif(L[i], v), y = dif(L[i + 1], v); return x < 0 && y >= 0 && y - x < 5; }, q = v => new Date(exato('Lua', v, a + (b - a) * i / n, a + (b - a) * (i + 1) / n));
-    for (let s = 0; s < 12; s++) if (cr(s * 30)) r.push({ tipo: 'signo', signo: s, casa: m.ascSigno == null ? null : (s - m.ascSigno + 12) % 12 + 1, quando: q(s * 30) });
+    for (let s = 0; s < 12; s++) if (cr(s * 30)) r.push({ tipo: 'signo', signo: s, casa: m.ascSigno == null ? null : (s - m.ascSigno + 12) % 12 + 1, quando: new Date(exata(+q(s * 30), TROCAS_LUA)) });
     for (const p of new Map(pontos(m).map(p => [p.ponto, p])).values()) for (const g of [0, 60, 90, 120, 180]) for (const v of g % 180 ? [mod(p.l + g), mod(p.l - g)] : [mod(p.l + g)]) if (cr(v)) r.push({ tipo: 'toque', ponto: p.ponto, aspecto: NOME[g], grau: g, areas: pontos(m).filter(x => x.ponto === p.ponto).map(x => x.area), quando: q(v) });
   }
   return { signo: sig(L[0]), casa: casaDe(m, L[0]), meioDia: { signo: sig(L[n / 2]), casa: casaDe(m, L[n / 2]) }, eventos: r.sort((x, y) => x.quando - y.quando) };

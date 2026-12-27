@@ -2,6 +2,7 @@
 import * as A from 'astronomy-engine';
 import { readFileSync } from 'fs';
 import { longitude, angulos, nascimento, calendario, luaDoDia, casaDe, sinastria, SIGNOS, AREAS } from '../src/metodo/calendario.js';
+import { exata, FASES_LUA, TROCAS_LUA } from '../src/metodo/luas.js';
 import { lerDia, lerLivre, distribui, NOME_AREA } from '../src/metodo/leituras.js';
 import { LUA_SIGNO } from '../src/metodo/textos.js';
 
@@ -21,13 +22,13 @@ export const somaDias = (data, n) => new Date(Date.parse(data + 'T00:00Z') + n *
 export const posicoes = d => PLANETAS.map(n => ({ n, l: longitude(n, d), retro: !['Sol', 'Lua'].includes(n) && dif(longitude(n, new Date(+d + DIA / 2)), longitude(n, new Date(+d - DIA / 2))) < 0 }));
 
 // A biblioteca marca cada fase cerca de 33 s depois das efemerides suicas (54 fases conferidas, 2026 a 2029). O mesmo ajuste esta em src/ceu.js.
-const LUA_AJ = 33e3, certa = d => new Date(+d - LUA_AJ);
+const LUA_AJ = 33e3, certa = d => new Date(exata(+d - LUA_AJ, FASES_LUA)); // os segundos que sobram vem da tabela de src/metodo/luas.js
 const FASES = ['Lua nova', 'quarto crescente', 'Lua cheia', 'quarto minguante'];
 const nomeFase = f => f < 8 || f > 352 ? 'nova' : f < 82 ? 'crescente' : f < 98 ? 'no quarto crescente' : f < 172 ? 'crescente gibosa' : f < 188 ? 'cheia' : f < 262 ? 'minguante' : f < 278 ? 'no quarto minguante' : 'no fim do ciclo';
 export function lua(data) {
   const de = new Date(data + 'T00:00:00-03:00'), ate = new Date(+de + DIA), s0 = Math.floor(longitude('Lua', de) / 30), s1 = Math.floor(longitude('Lua', ate) / 30);
   let troca = null;
-  if (s0 !== s1) { let a = +de, b = +ate; for (let k = 0; k < 20; k++) { const c = (a + b) / 2; Math.floor(longitude('Lua', new Date(c)) / 30) === s0 ? a = c : b = c; } troca = new Date(b); }
+  if (s0 !== s1) { let a = +de, b = +ate; for (let k = 0; k < 20; k++) { const c = (a + b) / 2; Math.floor(longitude('Lua', new Date(c)) / 30) === s0 ? a = c : b = c; } troca = new Date(exata(b, TROCAS_LUA)); }
   const m = meioDia(data), q = A.SearchMoonQuarter(de), prox = q.time.date < ate ? A.NextMoonQuarter(q) : q;
   return { de: SIGNOS[s0], para: SIGNOS[s1], troca, meio: signo(longitude('Lua', m)), fase: nomeFase(A.MoonPhase(m)), luz: Math.round(A.Illumination(A.Body.Moon, m).phase_fraction * 100),
     hoje: q.time.date < ate ? { nome: FASES[q.quarter], d: certa(q.time.date) } : null, prox: { nome: FASES[prox.quarter], d: certa(prox.time.date), signo: signo(longitude('Lua', prox.time.date)) },
@@ -39,7 +40,7 @@ export function fases(desde, ate) {
   for (let q = A.SearchMoonQuarter(desde); q.time.date < ate; q = A.NextMoonQuarter(q)) r.push({ q: q.quarter, d: certa(q.time.date), nome: FASES[q.quarter], signo: signo(longitude('Lua', q.time.date)) });
   return r;
 }
-export const faseDe = data => { const m = +meioDia(data), F = fases(new Date(m - 9 * DIA), new Date(m + 40 * DIA)); return { ultima: F.filter(f => iso(f.d) <= data).pop(), vem: F.filter(f => iso(f.d) > data), angulo: A.MoonPhase(meioDia(data)), idade: Math.floor((m - A.SearchMoonPhase(0, new Date(m - 30 * DIA), 30.5).date) / DIA) }; };
+export const faseDe = data => { const m = +meioDia(data), T = fases(new Date(m - 32 * DIA), new Date(m + 40 * DIA)), F = T.filter(f => +f.d > m - 9 * DIA), nova = T.filter(f => f.q === 0 && iso(f.d) <= data).pop(); return { ultima: F.filter(f => iso(f.d) <= data).pop(), vem: F.filter(f => iso(f.d) > data), angulo: A.MoonPhase(meioDia(data)), idade: Math.max(0, Math.floor((m - nova.d) / DIA)) }; };
 
 const ASP = [[0, 'conjunção', 'juntos no mesmo ponto'], [60, 'sextil', 'ângulo que a tradição lê como fácil'], [90, 'quadratura', 'ângulo que a tradição lê como desafiador'], [120, 'trígono', 'ângulo que a tradição lê como fácil'], [180, 'oposição', 'um de frente para o outro']];
 export function encontros(data) {
