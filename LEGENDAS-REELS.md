@@ -1,6 +1,6 @@
 # Legendas dos Reels
 
-Copiar daqui, sem resumir nem reescrever: as datas da Lua foram conferidas. Horários de Brasília.
+Copiar daqui, com os emojis, sem resumir nem reescrever: as datas da Lua foram conferidas.
 
 # Corrigir a legenda
 
@@ -16,7 +16,7 @@ O texto da lista trata a pessoa no masculino.
 **Instagram**
 
 ```
-O Ascendente em Leão irradia confiança.
+O Ascendente em Leão ♌ irradia confiança.
 
 O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Leão, regido pelo Sol, o entusiasmo e a generosidade são percebidos de imediato.
 
@@ -34,7 +34,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-O Ascendente em Leão irradia confiança.
+O Ascendente em Leão ♌ irradia confiança.
 
 O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Leão, regido pelo Sol, o entusiasmo e a generosidade são percebidos de imediato.
 
@@ -59,7 +59,7 @@ O texto da lista trata a pessoa no masculino.
 **Instagram**
 
 ```
-A Lua em Capricórnio demonstra amor com constância.
+🌙 A Lua em Capricórnio ♑ demonstra amor com constância.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Capricórnio, signo de Terra regido por Saturno, ela cumpre o que promete e permanece ao lado de quem ama.
 
@@ -75,7 +75,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-A Lua em Capricórnio demonstra amor com constância.
+🌙 A Lua em Capricórnio ♑ demonstra amor com constância.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Capricórnio, signo de Terra regido por Saturno, ela cumpre o que promete e permanece ao lado de quem ama.
 
@@ -97,7 +97,7 @@ A hora na lista está errada: diz 12h14. A Lua entra em Gêmeos às 5h32.
 **TikTok**
 
 ```
-A Lua em Gêmeos traduz emoção em palavra.
+🌙 A Lua em Gêmeos ♊ traduz emoção em palavra.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Gêmeos, signo de Ar regido por Mercúrio, ela organiza o sentimento por meio da conversa, da escrita e da curiosidade.
 
@@ -119,7 +119,7 @@ A data na lista está errada: diz 22h43 e dia 23. A Lua entra em Câncer às 6h2
 **TikTok**
 
 ```
-A Lua em Câncer preserva a memória da família.
+🌙 A Lua em Câncer ♋ preserva a memória da família.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Câncer, signo de Água que ela própria rege, a Lua está em seu domicílio: guarda lembranças, protege e nutre os vínculos.
 
@@ -141,7 +141,7 @@ Post novo. O Instagram recusou estas datas em 27/12.
 - Instagram: dom 17/01, 19:00. Tentar em seg 28/12, depois das 15:00
 
 ```
-O Ascendente em Áries age com iniciativa.
+O Ascendente em Áries ♈ age com iniciativa.
 
 O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Áries, regido por Marte, a iniciativa e a franqueza são percebidas de imediato.
 
@@ -159,7 +159,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 - Instagram: seg 18/01, 19:00. Tentar em seg 28/12, depois das 15:00
 
 ```
-A Lua em Gêmeos traduz emoção em palavra.
+🌙 A Lua em Gêmeos ♊ traduz emoção em palavra.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Gêmeos, signo de Ar regido por Mercúrio, ela organiza o sentimento por meio da conversa, da escrita e da curiosidade.
 
@@ -177,7 +177,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 - Instagram: qua 20/01, 19:00. Tentar em seg 28/12, depois das 15:00
 
 ```
-A Lua em Câncer preserva a memória da família.
+🌙 A Lua em Câncer ♋ preserva a memória da família.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Câncer, signo de Água que ela própria rege, a Lua está em seu domicílio: guarda lembranças, protege e nutre os vínculos.
 

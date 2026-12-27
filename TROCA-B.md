@@ -1,10 +1,12 @@
 # Trocas para a arte final
 
-Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Horários de Brasília.
+Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé.
 
-**Situação lida nas duas listas em 27/12/2026 (Instagram 14h50, TikTok 16h31):** Instagram com 36 itens, TikTok com 50, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
+**Situação lida nas duas listas em 27/12/2026 (Instagram 14h50, TikTok 16h41):** Instagram com 36 itens, TikTok com 50, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
 
-**Hoje, antes das 20:30, só no TikTok:** corrigir a legenda do carrossel Todas as Luas de 2027, que sai às 21:00. A da lista diz que agosto tem duas Luas cheias; são duas Luas novas, em 2 e 31/8. As imagens estão certas. O texto certo está em [LUAS-2027.md](LUAS-2027.md).
+**Carrossel do ano no TikTok:** certo na lista às 16h41, uma vez só, 27/12, 21:00. Não enviar de novo.
+
+**Regra do Vinicius, 27/12, 16h40:** legenda sempre com emojis de signo e de fase da Lua, na imagem nunca. Não escrever o nome do fuso em arte, legenda, guia nem post. O que já está agendado fica como está.
 
 **Refazer só a legenda:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1, nas duas redes, porque o texto trata a pessoa no masculino. Lua em Gêmeos, 18/1, e Lua em Câncer, 20/1, só no TikTok, porque a data da Lua está errada. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md). Touro, post de signo, 4/1, 12:15, só no TikTok: a lista diz que a quadratura é exata às 13h28 do dia 4, mas ela é exata no dia 3, perto de 11h55. O texto certo está em [LEGENDAS-SIGNOS.md](LEGENDAS-SIGNOS.md).
 

@@ -1,6 +1,6 @@
 # Previsões de 2027, os 12 signos
 
-Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Dias e horas aprovados às 6h31. Horários de Brasília.
+Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Dias e horas aprovados às 6h31.
 
 **Concluído. Lido nas duas listas em 27/12/2026, 11h50:** Instagram, 12 de 12. TikTok, 12 de 12. Sem repetidos. Não enviar de novo.
 

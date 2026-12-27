@@ -6,7 +6,7 @@
 
 **O agendamento é feito nos agendadores nativos: Instagram ou Meta Business Suite, e TikTok Studio. Sem Buffer. Antes de agendar uma peça, confira a lista de programados, para não sair duas vezes.**
 
-As 37 peças foram aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. Use os arquivos abaixo, com o áudio original do vídeo. A legenda do TikTok está em fila/fila.json, campo "tiktok".
+As 37 peças foram aprovadas pelo Vinicius em 26/12/2026. Use os arquivos abaixo, com o áudio original do vídeo. A legenda do TikTok está em fila/fila.json, campo "tiktok".
 
 O link da bio precisa ser https://mapaastral.live.
 
@@ -157,11 +157,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-aberta.jpg)
 
 ```
-Na última noite do ano, Marte em Virgem pede presença e gesto.
+♓ Na última noite do ano, Marte em Virgem ♍ pede presença e gesto.
 
 Em 31 de dezembro, Marte está a 9° de Virgem, signo oposto ao seu. Para quem tem o Sol em Peixes, essa é a casa 7, a das relações, e o afeto se expressa em atos: chegar cedo, ajudar nos preparativos, permanecer até o fim.
 
-Às 9h02, o Sol, em Capricórnio, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
+Às 9h02, o Sol, em Capricórnio ♑, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -259,9 +259,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-aberta.jpg)
 
 ```
-Vênus, regente de Touro, conduz o afeto para dentro de casa.
+♉ Vênus, regente de Touro, conduz o afeto para dentro de casa.
 
-Em 4 de janeiro, Vênus está a 27° de Escorpião, e Júpiter, a 26° de Leão. Os dois formam uma quadratura, aspecto de 90° que intensifica o desejo e a generosidade.
+Em 4 de janeiro, Vênus está a 27° de Escorpião ♏, e Júpiter, a 26° de Leão ♌. Os dois formam uma quadratura, aspecto de 90° que intensifica o desejo e a generosidade.
 
 Para quem tem o Sol em Touro, Escorpião corresponde à casa 7, a das relações, e Leão, à casa 4, a do lar. A combinação favorece um jantar em casa, com mesa posta e conversa demorada.
 
@@ -299,9 +299,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/virgem.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/virgem-aberta.jpg)
 
 ```
-Em Virgem, Marte trabalha com precisão.
+♍ Em Virgem, Marte trabalha com precisão.
 
-Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, torna-se retrógrado, condição que mantém até 1º de abril, já em Leão.
+Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, torna-se retrógrado, condição que mantém até 1º de abril, já em Leão ♌.
 
 Para quem tem o Sol em Virgem, Marte percorre a casa 1, a da identidade e da iniciativa. O período favorece revisar, corrigir e aperfeiçoar antes de iniciar um novo trabalho.
 
@@ -317,7 +317,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-05-ascendente-leao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-05-ascendente-leao-capa.jpg) · Som: Virada de fogo
 
 ```
-O Ascendente em Leão irradia confiança.
+O Ascendente em Leão ♌ irradia confiança.
 
 O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Leão, regido pelo Sol, o entusiasmo e a generosidade são percebidos de imediato.
 
@@ -341,11 +341,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-aberta.jpg)
 
 ```
-A Lua, regente de Câncer, ingressa em Capricórnio às 6h17.
+♋ A Lua, regente de Câncer, ingressa em Capricórnio ♑ às 6h17.
 
 Para quem tem o Sol em Câncer, Capricórnio corresponde à casa 7, a das relações. O cuidado se expressa em atos constantes: a palavra cumprida, a presença pontual, a refeição preparada com antecedência.
 
-No dia 7, às 17h24, a Lua nova ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
+No dia 7, às 17h24, a Lua nova 🌑 ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -359,7 +359,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-06-lua-capricornio.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-06-lua-capricornio-capa.jpg) · Som: Virada de terra
 
 ```
-A Lua em Capricórnio demonstra amor com constância.
+🌙 A Lua em Capricórnio ♑ demonstra amor com constância.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Capricórnio, signo de Terra regido por Saturno, ela cumpre o que promete e permanece ao lado de quem ama.
 
@@ -381,11 +381,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/capricornio.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/capricornio-aberta.jpg)
 
 ```
-A primeira Lua nova de 2027 ocorre no seu signo.
+♑ A primeira Lua nova 🌑 de 2027 ocorre no seu signo.
 
 Em 7 de janeiro, às 17h24, o Sol e a Lua se encontram a 17° de Capricórnio. Para quem tem o Sol no signo, a conjunção ocorre na casa 1, a da identidade e da iniciativa.
 
-O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
+O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário ♒. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -421,9 +421,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-aberta.jpg)
 
 ```
-Com Vênus em Sagitário, o afeto prefere a estrada.
+♐ Com Vênus em Sagitário, o afeto prefere a estrada.
 
-Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, ela forma trígono exato com Netuno, em Áries, aspecto de 120° que une afeto e imaginação.
+Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, ela forma trígono exato com Netuno, em Áries ♈, aspecto de 120° que une afeto e imaginação.
 
 Para quem tem o Sol em Sagitário, Vênus está na casa 1, a da identidade, e Netuno, na casa 5, a da criação e do romance. É uma noite favorável para planejar uma viagem a dois.
 
@@ -461,9 +461,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos-aberta.jpg)
 
 ```
-Vênus e Urano trazem o inesperado às relações de Gêmeos.
+♊ Vênus e Urano trazem o inesperado às relações de Gêmeos.
 
-Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sagitário, e Urano, a 2° de Gêmeos.
+Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sagitário ♐, e Urano, a 2° de Gêmeos.
 
 Para quem tem o Sol em Gêmeos, Vênus percorre a casa 7, a das relações, e Urano, a casa 1, a da identidade. O sábado favorece encontros imprevistos e conversas com pessoas de outro repertório.
 
@@ -521,7 +521,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/leao.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/leao-aberta.jpg)
 
 ```
-Em Leão, Júpiter retrógrado pede a revisão do próprio percurso.
+♌ Em Leão, Júpiter retrógrado pede a revisão do próprio percurso.
 
 Em 11 de janeiro, Júpiter está a 25° do signo. A fase retrógrada começou em 12 de dezembro de 2026 e termina em 12 de abril de 2027.
 
@@ -561,7 +561,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/libra.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/libra-aberta.jpg)
 
 ```
-Com Saturno em Áries, as relações de Libra pedem acordos explícitos.
+♎ Com Saturno em Áries ♈, as relações de Libra pedem acordos explícitos.
 
 Em 12 de janeiro, Saturno está a 8° de Áries, signo oposto ao seu. Para quem tem o Sol em Libra, ele percorre a casa 7, a das relações, onde permanece até 13 de abril de 2028.
 
@@ -603,7 +603,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-aberta.jpg)
 
 ```
-Mercúrio ingressa em Aquário e refina a palavra.
+♒ Mercúrio ingressa em Aquário e refina a palavra.
 
 Em 13 de janeiro, às 3h05, Mercúrio entra no seu signo, onde permanece até o dia 31. Para quem tem o Sol em Aquário, ele percorre a casa 1, a da identidade e da iniciativa.
 
@@ -643,9 +643,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao-aberta.jpg)
 
 ```
-Mercúrio se aproxima de Plutão e conduz a conversa às origens.
+♏ Mercúrio se aproxima de Plutão e conduz a conversa às origens.
 
-Em 14 de janeiro, Mercúrio está a 2° de Aquário, e Plutão, seu regente moderno, a 4°. A conjunção é exata no dia 15, às 23h48.
+Em 14 de janeiro, Mercúrio está a 2° de Aquário ♒, e Plutão, seu regente moderno, a 4°. A conjunção é exata no dia 15, às 23h48.
 
 Para quem tem o Sol em Escorpião, Aquário corresponde à casa 4, a do lar e das origens. São dias favoráveis a conversas francas e à descoberta de histórias de família.
 
@@ -683,11 +683,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 Instagram: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-5.jpg) · [TikTok](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-aberta.jpg)
 
 ```
-Áries inicia. Saturno conclui.
+♈ Áries inicia. Saturno conclui.
 
 Em 15 de janeiro, Saturno está a 9° de Áries. Para quem tem o Sol no signo, ele percorre a casa 1, a da identidade, e acrescenta método à iniciativa.
 
-Às 17h34, a Lua chega ao quarto crescente, também em Áries. Às 18h39, Vênus, em Sagitário, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
+Às 17h34, a Lua chega ao quarto crescente 🌓, também em Áries. Às 18h39, Vênus, em Sagitário ♐, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -741,7 +741,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries-capa.jpg) · Som: Virada de fogo
 
 ```
-O Ascendente em Áries age com iniciativa.
+O Ascendente em Áries ♈ age com iniciativa.
 
 O Ascendente é o signo que surgia no horizonte leste no momento do nascimento e descreve a primeira impressão. Com o Ascendente em Áries, regido por Marte, a iniciativa e a franqueza são percebidas de imediato.
 
@@ -761,7 +761,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos-capa.jpg) · Som: Virada de ar
 
 ```
-A Lua em Gêmeos traduz emoção em palavra.
+🌙 A Lua em Gêmeos ♊ traduz emoção em palavra.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Gêmeos, signo de Ar regido por Mercúrio, ela organiza o sentimento por meio da conversa, da escrita e da curiosidade.
 
@@ -781,7 +781,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer-capa.jpg) · Som: Virada de agua
 
 ```
-A Lua em Câncer preserva a memória da família.
+🌙 A Lua em Câncer ♋ preserva a memória da família.
 
 Na astrologia, a Lua descreve a vida emocional e a forma de cuidar. Em Câncer, signo de Água que ela própria rege, a Lua está em seu domicílio: guarda lembranças, protege e nutre os vínculos.
 

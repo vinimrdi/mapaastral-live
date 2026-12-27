@@ -1,6 +1,6 @@
 # Legendas dos 12 posts de signo
 
-Copiar daqui, sem mudar nada. Horários de Brasília. Trocar até 1 hora antes: criar o novo, ver os dois na lista, só então excluir o antigo.
+Copiar daqui, sem mudar nada, com os emojis. Trocar até 1 hora antes: criar o novo, ver os dois na lista, só então excluir o antigo.
 
 ## 04. Peixes, post de signo
 
@@ -10,11 +10,11 @@ Copiar daqui, sem mudar nada. Horários de Brasília. Trocar até 1 hora antes: 
 **Instagram**
 
 ```
-Na última noite do ano, Marte em Virgem pede presença e gesto.
+♓ Na última noite do ano, Marte em Virgem ♍ pede presença e gesto.
 
 Em 31 de dezembro, Marte está a 9° de Virgem, signo oposto ao seu. Para quem tem o Sol em Peixes, essa é a casa 7, a das relações, e o afeto se expressa em atos: chegar cedo, ajudar nos preparativos, permanecer até o fim.
 
-Às 9h02, o Sol, em Capricórnio, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
+Às 9h02, o Sol, em Capricórnio ♑, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -24,11 +24,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Na última noite do ano, Marte em Virgem pede presença e gesto.
+♓ Na última noite do ano, Marte em Virgem ♍ pede presença e gesto.
 
 Em 31 de dezembro, Marte está a 9° de Virgem, signo oposto ao seu. Para quem tem o Sol em Peixes, essa é a casa 7, a das relações, e o afeto se expressa em atos: chegar cedo, ajudar nos preparativos, permanecer até o fim.
 
-Às 9h02, o Sol, em Capricórnio, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
+Às 9h02, o Sol, em Capricórnio ♑, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
 
 Calcule o seu mapa astral gratuito em mapaastral.live.
 
@@ -43,9 +43,9 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Vênus, regente de Touro, conduz o afeto para dentro de casa.
+♉ Vênus, regente de Touro, conduz o afeto para dentro de casa.
 
-Em 4 de janeiro, Vênus está a 27° de Escorpião, e Júpiter, a 26° de Leão. Os dois formam uma quadratura, aspecto de 90° que intensifica o desejo e a generosidade.
+Em 4 de janeiro, Vênus está a 27° de Escorpião ♏, e Júpiter, a 26° de Leão ♌. Os dois formam uma quadratura, aspecto de 90° que intensifica o desejo e a generosidade.
 
 Para quem tem o Sol em Touro, Escorpião corresponde à casa 7, a das relações, e Leão, à casa 4, a do lar. A combinação favorece um jantar em casa, com mesa posta e conversa demorada.
 
@@ -57,9 +57,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Vênus, regente de Touro, conduz o afeto para dentro de casa.
+♉ Vênus, regente de Touro, conduz o afeto para dentro de casa.
 
-Em 4 de janeiro, Vênus está a 27° de Escorpião, e Júpiter, a 26° de Leão. Os dois formam uma quadratura, aspecto de 90° que intensifica o desejo e a generosidade.
+Em 4 de janeiro, Vênus está a 27° de Escorpião ♏, e Júpiter, a 26° de Leão ♌. Os dois formam uma quadratura, aspecto de 90° que intensifica o desejo e a generosidade.
 
 Para quem tem o Sol em Touro, Escorpião corresponde à casa 7, a das relações, e Leão, à casa 4, a do lar. A combinação favorece um jantar em casa, com mesa posta e conversa demorada.
 
@@ -76,9 +76,9 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Em Virgem, Marte trabalha com precisão.
+♍ Em Virgem, Marte trabalha com precisão.
 
-Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, torna-se retrógrado, condição que mantém até 1º de abril, já em Leão.
+Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, torna-se retrógrado, condição que mantém até 1º de abril, já em Leão ♌.
 
 Para quem tem o Sol em Virgem, Marte percorre a casa 1, a da identidade e da iniciativa. O período favorece revisar, corrigir e aperfeiçoar antes de iniciar um novo trabalho.
 
@@ -90,9 +90,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Em Virgem, Marte trabalha com precisão.
+♍ Em Virgem, Marte trabalha com precisão.
 
-Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, torna-se retrógrado, condição que mantém até 1º de abril, já em Leão.
+Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, torna-se retrógrado, condição que mantém até 1º de abril, já em Leão ♌.
 
 Para quem tem o Sol em Virgem, Marte percorre a casa 1, a da identidade e da iniciativa. O período favorece revisar, corrigir e aperfeiçoar antes de iniciar um novo trabalho.
 
@@ -109,11 +109,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-A Lua, regente de Câncer, ingressa em Capricórnio às 6h17.
+♋ A Lua, regente de Câncer, ingressa em Capricórnio ♑ às 6h17.
 
 Para quem tem o Sol em Câncer, Capricórnio corresponde à casa 7, a das relações. O cuidado se expressa em atos constantes: a palavra cumprida, a presença pontual, a refeição preparada com antecedência.
 
-No dia 7, às 17h24, a Lua nova ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
+No dia 7, às 17h24, a Lua nova 🌑 ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -123,11 +123,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-A Lua, regente de Câncer, ingressa em Capricórnio às 6h17.
+♋ A Lua, regente de Câncer, ingressa em Capricórnio ♑ às 6h17.
 
 Para quem tem o Sol em Câncer, Capricórnio corresponde à casa 7, a das relações. O cuidado se expressa em atos constantes: a palavra cumprida, a presença pontual, a refeição preparada com antecedência.
 
-No dia 7, às 17h24, a Lua nova ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
+No dia 7, às 17h24, a Lua nova 🌑 ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
 
 Calcule o seu mapa astral gratuito em mapaastral.live.
 
@@ -142,11 +142,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-A primeira Lua nova de 2027 ocorre no seu signo.
+♑ A primeira Lua nova 🌑 de 2027 ocorre no seu signo.
 
 Em 7 de janeiro, às 17h24, o Sol e a Lua se encontram a 17° de Capricórnio. Para quem tem o Sol no signo, a conjunção ocorre na casa 1, a da identidade e da iniciativa.
 
-O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
+O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário ♒. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -156,11 +156,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-A primeira Lua nova de 2027 ocorre no seu signo.
+♑ A primeira Lua nova 🌑 de 2027 ocorre no seu signo.
 
 Em 7 de janeiro, às 17h24, o Sol e a Lua se encontram a 17° de Capricórnio. Para quem tem o Sol no signo, a conjunção ocorre na casa 1, a da identidade e da iniciativa.
 
-O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
+O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário ♒. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
 
 Calcule o seu mapa astral gratuito em mapaastral.live.
 
@@ -175,9 +175,9 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Com Vênus em Sagitário, o afeto prefere a estrada.
+♐ Com Vênus em Sagitário, o afeto prefere a estrada.
 
-Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, ela forma trígono exato com Netuno, em Áries, aspecto de 120° que une afeto e imaginação.
+Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, ela forma trígono exato com Netuno, em Áries ♈, aspecto de 120° que une afeto e imaginação.
 
 Para quem tem o Sol em Sagitário, Vênus está na casa 1, a da identidade, e Netuno, na casa 5, a da criação e do romance. É uma noite favorável para planejar uma viagem a dois.
 
@@ -189,9 +189,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Com Vênus em Sagitário, o afeto prefere a estrada.
+♐ Com Vênus em Sagitário, o afeto prefere a estrada.
 
-Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, ela forma trígono exato com Netuno, em Áries, aspecto de 120° que une afeto e imaginação.
+Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, ela forma trígono exato com Netuno, em Áries ♈, aspecto de 120° que une afeto e imaginação.
 
 Para quem tem o Sol em Sagitário, Vênus está na casa 1, a da identidade, e Netuno, na casa 5, a da criação e do romance. É uma noite favorável para planejar uma viagem a dois.
 
@@ -208,9 +208,9 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Vênus e Urano trazem o inesperado às relações de Gêmeos.
+♊ Vênus e Urano trazem o inesperado às relações de Gêmeos.
 
-Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sagitário, e Urano, a 2° de Gêmeos.
+Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sagitário ♐, e Urano, a 2° de Gêmeos.
 
 Para quem tem o Sol em Gêmeos, Vênus percorre a casa 7, a das relações, e Urano, a casa 1, a da identidade. O sábado favorece encontros imprevistos e conversas com pessoas de outro repertório.
 
@@ -222,9 +222,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Vênus e Urano trazem o inesperado às relações de Gêmeos.
+♊ Vênus e Urano trazem o inesperado às relações de Gêmeos.
 
-Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sagitário, e Urano, a 2° de Gêmeos.
+Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sagitário ♐, e Urano, a 2° de Gêmeos.
 
 Para quem tem o Sol em Gêmeos, Vênus percorre a casa 7, a das relações, e Urano, a casa 1, a da identidade. O sábado favorece encontros imprevistos e conversas com pessoas de outro repertório.
 
@@ -241,7 +241,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Em Leão, Júpiter retrógrado pede a revisão do próprio percurso.
+♌ Em Leão, Júpiter retrógrado pede a revisão do próprio percurso.
 
 Em 11 de janeiro, Júpiter está a 25° do signo. A fase retrógrada começou em 12 de dezembro de 2026 e termina em 12 de abril de 2027.
 
@@ -255,7 +255,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Em Leão, Júpiter retrógrado pede a revisão do próprio percurso.
+♌ Em Leão, Júpiter retrógrado pede a revisão do próprio percurso.
 
 Em 11 de janeiro, Júpiter está a 25° do signo. A fase retrógrada começou em 12 de dezembro de 2026 e termina em 12 de abril de 2027.
 
@@ -274,7 +274,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Com Saturno em Áries, as relações de Libra pedem acordos explícitos.
+♎ Com Saturno em Áries ♈, as relações de Libra pedem acordos explícitos.
 
 Em 12 de janeiro, Saturno está a 8° de Áries, signo oposto ao seu. Para quem tem o Sol em Libra, ele percorre a casa 7, a das relações, onde permanece até 13 de abril de 2028.
 
@@ -288,7 +288,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Com Saturno em Áries, as relações de Libra pedem acordos explícitos.
+♎ Com Saturno em Áries ♈, as relações de Libra pedem acordos explícitos.
 
 Em 12 de janeiro, Saturno está a 8° de Áries, signo oposto ao seu. Para quem tem o Sol em Libra, ele percorre a casa 7, a das relações, onde permanece até 13 de abril de 2028.
 
@@ -307,7 +307,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Mercúrio ingressa em Aquário e refina a palavra.
+♒ Mercúrio ingressa em Aquário e refina a palavra.
 
 Em 13 de janeiro, às 3h05, Mercúrio entra no seu signo, onde permanece até o dia 31. Para quem tem o Sol em Aquário, ele percorre a casa 1, a da identidade e da iniciativa.
 
@@ -321,7 +321,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Mercúrio ingressa em Aquário e refina a palavra.
+♒ Mercúrio ingressa em Aquário e refina a palavra.
 
 Em 13 de janeiro, às 3h05, Mercúrio entra no seu signo, onde permanece até o dia 31. Para quem tem o Sol em Aquário, ele percorre a casa 1, a da identidade e da iniciativa.
 
@@ -340,9 +340,9 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Mercúrio se aproxima de Plutão e conduz a conversa às origens.
+♏ Mercúrio se aproxima de Plutão e conduz a conversa às origens.
 
-Em 14 de janeiro, Mercúrio está a 2° de Aquário, e Plutão, seu regente moderno, a 4°. A conjunção é exata no dia 15, às 23h48.
+Em 14 de janeiro, Mercúrio está a 2° de Aquário ♒, e Plutão, seu regente moderno, a 4°. A conjunção é exata no dia 15, às 23h48.
 
 Para quem tem o Sol em Escorpião, Aquário corresponde à casa 4, a do lar e das origens. São dias favoráveis a conversas francas e à descoberta de histórias de família.
 
@@ -354,9 +354,9 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Mercúrio se aproxima de Plutão e conduz a conversa às origens.
+♏ Mercúrio se aproxima de Plutão e conduz a conversa às origens.
 
-Em 14 de janeiro, Mercúrio está a 2° de Aquário, e Plutão, seu regente moderno, a 4°. A conjunção é exata no dia 15, às 23h48.
+Em 14 de janeiro, Mercúrio está a 2° de Aquário ♒, e Plutão, seu regente moderno, a 4°. A conjunção é exata no dia 15, às 23h48.
 
 Para quem tem o Sol em Escorpião, Aquário corresponde à casa 4, a do lar e das origens. São dias favoráveis a conversas francas e à descoberta de histórias de família.
 
@@ -373,11 +373,11 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 **Instagram**
 
 ```
-Áries inicia. Saturno conclui.
+♈ Áries inicia. Saturno conclui.
 
 Em 15 de janeiro, Saturno está a 9° de Áries. Para quem tem o Sol no signo, ele percorre a casa 1, a da identidade, e acrescenta método à iniciativa.
 
-Às 17h34, a Lua chega ao quarto crescente, também em Áries. Às 18h39, Vênus, em Sagitário, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
+Às 17h34, a Lua chega ao quarto crescente 🌓, também em Áries. Às 18h39, Vênus, em Sagitário ♐, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
 
 Calcule o seu mapa astral gratuito no link da bio.
 
@@ -387,11 +387,11 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok**
 
 ```
-Áries inicia. Saturno conclui.
+♈ Áries inicia. Saturno conclui.
 
 Em 15 de janeiro, Saturno está a 9° de Áries. Para quem tem o Sol no signo, ele percorre a casa 1, a da identidade, e acrescenta método à iniciativa.
 
-Às 17h34, a Lua chega ao quarto crescente, também em Áries. Às 18h39, Vênus, em Sagitário, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
+Às 17h34, a Lua chega ao quarto crescente 🌓, também em Áries. Às 18h39, Vênus, em Sagitário ♐, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
 
 Calcule o seu mapa astral gratuito em mapaastral.live.
 
