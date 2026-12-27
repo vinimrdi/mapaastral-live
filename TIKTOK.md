@@ -1,6 +1,6 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Situação lida nas duas listas em 27/12, 11h50:** Instagram com 26 itens, TikTok com 49, sem repetidos. Já na arte nova: as 12 previsões e o Reel Ascendente em Peixes, nas duas redes. Não enviar esses de novo. Os outros Reels e os posts de signo que estão nas listas ainda são os antigos: para trocar, seguir o [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 12h13:** Instagram com 26 itens, TikTok com 49, sem repetidos. Já na arte nova, nas duas redes: as 12 previsões e 5 Reels (Ascendente em Peixes, Lua em Virgem, Ascendente em Virgem, Lua em Libra e Ascendente em Touro). Não enviar esses de novo. O que ainda está na arte antiga se troca pelo [TROCA-B.md](TROCA-B.md).
 
 37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 já estão na lista do TikTok Studio: não enviar de novo como peça extra, só como troca.
 
@@ -81,6 +81,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 ## 3. 28/12, 13:00: Lua em Virgem
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-28-lua-virgem.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-28-lua-virgem-capa.jpg)
 
 ```
@@ -98,6 +100,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 ```
 
 ## 4. 29/12, 22:00: Ascendente em Virgem
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-29-ascendente-virgem.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-29-ascendente-virgem-capa.jpg)
 
@@ -118,6 +122,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 ```
 
 ## 5. 30/12, 22:00: Lua em Libra
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-30-lua-libra.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-30-lua-libra-capa.jpg)
 
@@ -154,6 +160,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 ```
 
 ## 7. 31/12, 22:00: Ascendente em Touro
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-31-ascendente-touro.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-31-ascendente-touro-capa.jpg)
 

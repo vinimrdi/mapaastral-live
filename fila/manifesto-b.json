@@ -1,7 +1,7 @@
 {
  "atualizado": "2026-12-27",
  "regra": "A arte antiga só vai para o arquivo quando a nova aparecer na lista de programados.",
- "arquivadas": 26,
+ "arquivadas": 34,
  "pecas": [
   {
    "uso": "previsão 2027",
@@ -218,29 +218,29 @@
    "uso": "Reel",
    "peca": "Lua em Virgem",
    "nova": "fila/reels-b2/2026-12-28-lua-virgem.mp4",
-   "antiga": "fila/2026-12-28-lua-virgem.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2026-12-28-lua-virgem.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
    "peca": "Ascendente em Virgem",
    "nova": "fila/reels-b2/2026-12-29-ascendente-virgem.mp4",
-   "antiga": "fila/2026-12-29-ascendente-virgem.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2026-12-29-ascendente-virgem.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
    "peca": "Lua em Libra",
    "nova": "fila/reels-b2/2026-12-30-lua-libra.mp4",
-   "antiga": "fila/2026-12-30-lua-libra.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2026-12-30-lua-libra.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
    "peca": "Ascendente em Touro",
    "nova": "fila/reels-b2/2026-12-31-ascendente-touro.mp4",
-   "antiga": "fila/2026-12-31-ascendente-touro.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2026-12-31-ascendente-touro.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
@@ -376,5 +376,5 @@
    "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
   }
  ],
- "arquivo": "fila/arquivo/: previsoes-2027/ (12, escura), previsoes-2027-b/ (12, creme com barra) e o vídeo e a capa antigos de Ascendente em Peixes. Novas confirmadas nas duas listas em 27/12/2026, 11h50"
+ "arquivo": "fila/arquivo/: previsoes-2027/ (12, escura), previsoes-2027-b/ (12, creme com barra) e vídeo e capa antigos de 5 Reels. Novas confirmadas nas duas listas em 27/12/2026, 12h13"
 }
