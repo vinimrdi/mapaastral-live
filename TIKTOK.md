@@ -1,6 +1,6 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Situação lida nas duas listas em 27/12, 14h59:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e 5 posts de signo no TikTok: Peixes, Touro, Virgem, Câncer e Leão. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 15h06:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e 9 posts de signo no TikTok. Lá faltam Gêmeos, Aquário e Escorpião. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
 >
 > **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
@@ -369,6 +369,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 17. 07/01, 12:15: Capricórnio, 7 de janeiro
 
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
+
 **A Lua nova em Capricórnio inaugura o seu ciclo.**
 
 [Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/capricornio-aberta.jpg)
@@ -406,6 +408,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 ```
 
 ## 19. 08/01, 12:15: Sagitário, 8 de janeiro
+
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
 
 **Vênus em Sagitário deseja companhia para ir mais longe.**
 
@@ -543,6 +547,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 26. 12/01, 12:15: Libra, 12 de janeiro
 
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
+
 **Saturno na casa 7 pede clareza aos acordos de Libra.**
 
 [Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/libra-aberta.jpg)
@@ -658,6 +664,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 ```
 
 ## 32. 15/01, 12:15: Áries, 15 de janeiro
+
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
 
 **Saturno acrescenta método à iniciativa de Áries.**
 
