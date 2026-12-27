@@ -127,9 +127,10 @@ fs.writeFileSync(`${S}/llms.txt`, `# ${MARCA}
 - [Início](${HOST}/): fazer o mapa astral grátis
 ${LS.filter(p => !p.fora).map(p => `- [${p.nome}](${url(p.slug)}): ${p.descricao}`).join('\n')}
 
-## Canal oficial
+## Canais oficiais
 
 - [Instagram](${PERFIS[0]}): @mapaastral.live
+- [TikTok](${PERFIS[1]}): @mapaastral.live
 `);
 
 // Enderecos curtos: o que vai nos posts antigos, no convite e nos perfis. Levam para o inicio com o canal, sem guardar quem postou.

@@ -5,7 +5,7 @@ export const MARCA = 'mapaastral.live';
 export const FRASE = 'Seu céu, dia por dia, com o motivo de cada um.';
 export const DESCRICAO = 'Mapa astral, leitura do dia e calendário pessoal em português do Brasil, feitos do mapa de cada pessoa.';
 // Perfis oficiais. So entra endereco que existe e e da marca.
-export const PERFIS = ['https://www.instagram.com/mapaastral.live/'];
+export const PERFIS = ['https://www.instagram.com/mapaastral.live/', 'https://www.tiktok.com/@mapaastral.live'];
 // Quem responde pelo site: aparece em /metodo/ e /privacidade/. Campo null ainda nao foi informado: nao inventar. So o que esta preenchido vai para a pagina.
 // CNPJ e cidade entram nas paginas quando preenchidos.
 export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Planner Inteligência Digital Ltda', cnpj: null, cidade: null, email: 'contato@mapaastral.live' };
