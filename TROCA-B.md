@@ -2,15 +2,17 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Horários de Brasília.
 
-**Situação lida nas duas listas em 27/12/2026, 13h42:** Instagram com 30 itens, TikTok com 48, sem repetidos. Feito nas duas redes: as 12 previsões de 2027 e os 15 Reels até 10 de janeiro. Não enviar esses de novo.
+**Situação lida nas duas listas em 27/12/2026, 14h12:** Instagram com 35 itens, TikTok com 48, sem repetidos. Feito nas duas redes: as 12 previsões de 2027 e os 20 Reels até 15 de janeiro. Não enviar esses de novo.
 
 **Refazer só a legenda, nas duas redes:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1. O texto da lista trata a pessoa no masculino. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md).
+
+**Link:** sempre mapaastral.live, sem nada depois, em toda legenda nova. O que já está na lista com /tt ou /ig abre o mapa do mesmo jeito e não precisa ser refeito.
 
 **Próximo:** Peixes, post de signo, 31/12, 12:15 nas duas redes. Trocar até 11:15. Depois Touro, 4/1, e Virgem, 5/1, na mesma hora.
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
-**Pacotes:** [os 12 posts de signo](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/posts-de-signo.zip), [os 9 Reels que faltam](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/reels-que-faltam.zip).
+**Pacotes:** [os 12 posts de signo](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/posts-de-signo.zip), [os 4 Reels que faltam](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/reels-que-faltam.zip).
 
 As legendas também mudaram. Usar as legendas novas dos guias, não as que estão nos posts antigos.
 
@@ -69,33 +71,23 @@ Imagem única e vertical, 1080x1920. Legendas no [TIKTOK.md](TIKTOK.md).
 | 14/01 | 12:15 | Escorpião | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao-aberta.jpg) |
 | 15/01 | 12:15 | Áries | [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-aberta.jpg) |
 
-## Reels no Instagram: 9 que ainda não estão na lista
+## Reels no Instagram: 4 que ainda não estão na lista
 
-Entram direto na arte nova. O primeiro é 11 de janeiro, 19:00.
+Entram direto na arte nova. O primeiro é 16 de janeiro, 19:00.
 
 | Dia | Hora | Reel | Arquivos |
 |---|---|---|---|
-| 11/01 | 19:00 | Lua em Peixes | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes-capa.jpg) |
-| 12/01 | 19:00 | Ascendente em Aquário | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario-capa.jpg) |
-| 13/01 | 19:00 | Ascendente em Câncer | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer-capa.jpg) |
-| 14/01 | 19:00 | Lua em Áries | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries-capa.jpg) |
-| 15/01 | 19:00 | Ascendente em Gêmeos | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos-capa.jpg) |
 | 16/01 | 19:00 | Lua em Touro | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro-capa.jpg) |
 | 17/01 | 19:00 | Ascendente em Áries | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries-capa.jpg) |
 | 18/01 | 19:00 | Lua em Gêmeos | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos-capa.jpg) |
 | 20/01 | 19:00 | Lua em Câncer | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer-capa.jpg) |
 
-## Reels no TikTok: 9 trocas
+## Reels no TikTok: 4 trocas
 
 Legendas no [TIKTOK.md](TIKTOK.md).
 
 | Dia | Hora | Reel | Arquivos |
 |---|---|---|---|
-| 11/01 | 19:00 | Lua em Peixes | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes-capa.jpg) |
-| 12/01 | 22:00 | Ascendente em Aquário | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario-capa.jpg) |
-| 13/01 | 22:00 | Ascendente em Câncer | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer-capa.jpg) |
-| 14/01 | 22:00 | Lua em Áries | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries-capa.jpg) |
-| 15/01 | 18:00 | Ascendente em Gêmeos | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos-capa.jpg) |
 | 16/01 | 17:00 | Lua em Touro | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-16-lua-touro-capa.jpg) |
 | 17/01 | 13:00 | Ascendente em Áries | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries-capa.jpg) |
 | 18/01 | 13:00 | Lua em Gêmeos | [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos.mp4) · [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos-capa.jpg) |

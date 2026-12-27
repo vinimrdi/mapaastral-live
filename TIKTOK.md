@@ -1,6 +1,8 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Situação lida nas duas listas em 27/12, 13h42:** Instagram com 30 itens, TikTok com 48, sem repetidos. Na arte nova, nas duas redes: as 12 previsões e os 15 Reels até 10 de janeiro. Não enviar esses de novo, salvo a correção de legenda de Ascendente em Leão e Lua em Capricórnio. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 14h12:** Instagram com 35 itens, TikTok com 48, sem repetidos. Na arte nova, nas duas redes: as 12 previsões e os 20 Reels até 15 de janeiro. Não enviar esses de novo, salvo a correção de legenda de Ascendente em Leão e Lua em Capricórnio. O que falta está no [TROCA-B.md](TROCA-B.md).
+>
+> **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
 37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 já estão na lista do TikTok Studio: não enviar de novo como peça extra, só como troca.
 
@@ -56,7 +58,7 @@
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-lua-leao.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/2026-12-27-lua-leao-capa.jpg)
 
 ```
-Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, a sua risada chega antes de você e a sala inteira sorri junto. Quem ri mais alto com você? O mapa é grátis em mapaastral.live/tt #mapaastral #astrologia #signos
+Hoje a Lua está em Leão. Se ela estava aí quando você nasceu, a sua risada chega antes de você e a sala inteira sorri junto. Quem ri mais alto com você? O mapa é grátis em mapaastral.live #mapaastral #astrologia #signos
 ```
 
 ## 2. 27/12, 19:00: Ascendente em Peixes
@@ -74,7 +76,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 Quem se sente à vontade para contar tudo a você?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -94,7 +96,7 @@ Em 28 de dezembro, a Lua percorre Virgem, onde permanece até as 23h26 do dia 29
 
 Quem conhece esse cuidado de perto?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -116,7 +118,7 @@ O que você organiza melhor do que ninguém?
 
 O som deste vídeo é original e livre para uso.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -136,7 +138,7 @@ Em 30 de dezembro, a Lua percorre Libra, onde permanece até as 7h15 de 1º de j
 
 Com quem a conversa sempre devolve o seu equilíbrio?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -154,7 +156,7 @@ Em 31 de dezembro, Marte está a 9° de Virgem, signo oposto ao seu. Para quem t
 
 Às 9h02, o Sol, em Capricórnio, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #peixes #mapaastral #astrologia
 ```
@@ -174,7 +176,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 O que devolve a calma a você?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -194,7 +196,7 @@ Em 1º de janeiro, às 7h15, a Lua entra em Escorpião, onde permanece até o di
 
 Quem tem a sua confiança inteira?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -214,7 +216,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 Que amizade começou por seu intermédio?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -236,7 +238,7 @@ O que costumam perceber primeiro em você?
 
 O som deste vídeo é original e livre para uso.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -254,7 +256,7 @@ Em 4 de janeiro, Vênus está a 27° de Escorpião, e Júpiter, a 26° de Leão.
 
 Para quem tem o Sol em Touro, Escorpião corresponde à casa 7, a das relações, e Leão, à casa 4, a do lar. A combinação favorece um jantar em casa, com mesa posta e conversa demorada.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #touro #mapaastral #astrologia
 ```
@@ -274,7 +276,7 @@ Em 4 de janeiro, a Lua percorre Sagitário, onde permanece até as 6h17 do dia 6
 
 Que viagem ainda anima você ao ser lembrada?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -292,7 +294,7 @@ Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, to
 
 Para quem tem o Sol em Virgem, Marte percorre a casa 1, a da identidade e da iniciativa. O período favorece revisar, corrigir e aperfeiçoar antes de iniciar um novo trabalho.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #virgem #mapaastral #astrologia
 ```
@@ -314,7 +316,7 @@ Que ideia sua reuniu outras pessoas?
 
 O som deste vídeo é original e livre para uso.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -332,7 +334,7 @@ Para quem tem o Sol em Câncer, Capricórnio corresponde à casa 7, a das relaç
 
 No dia 7, às 17h24, a Lua nova ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #cancer #mapaastral #astrologia
 ```
@@ -352,7 +354,7 @@ Em 6 de janeiro, às 6h17, a Lua entra em Capricórnio, onde permanece até o di
 
 Que atitude demonstrou amor a você?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -370,7 +372,7 @@ Em 7 de janeiro, às 17h24, o Sol e a Lua se encontram a 17° de Capricórnio. P
 
 O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #capricornio #mapaastral #astrologia
 ```
@@ -390,7 +392,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 Que história sua costuma ser pedida outra vez?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -408,7 +410,7 @@ Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, e
 
 Para quem tem o Sol em Sagitário, Vênus está na casa 1, a da identidade, e Netuno, na casa 5, a da criação e do romance. É uma noite favorável para planejar uma viagem a dois.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #sagitario #mapaastral #astrologia
 ```
@@ -428,7 +430,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 Quem já se surpreendeu com o seu humor?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -446,7 +448,7 @@ Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sag
 
 Para quem tem o Sol em Gêmeos, Vênus percorre a casa 7, a das relações, e Urano, a casa 1, a da identidade. O sábado favorece encontros imprevistos e conversas com pessoas de outro repertório.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #gemeos #mapaastral #astrologia
 ```
@@ -466,7 +468,7 @@ Em 9 de janeiro, a Lua percorre Aquário, onde permanece até as 7h35 do dia 11.
 
 Com quem a amizade resiste a qualquer distância?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -486,7 +488,7 @@ Em que as duas leituras coincidem no seu mapa?
 
 O som deste vídeo é original e livre para uso.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -504,12 +506,14 @@ Em 11 de janeiro, Júpiter está a 25° do signo. A fase retrógrada começou em
 
 Para quem tem o Sol em Leão, ele percorre a casa 1, a da identidade. O período favorece reconhecer o que já foi realizado e retomar, com mais critério, um plano que ficou em suspenso. Júpiter permanece em Leão até 26 de julho.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #leao #mapaastral #astrologia
 ```
 
 ## 25. 11/01, 19:00: Lua em Peixes
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes-capa.jpg)
 
@@ -522,7 +526,7 @@ Em 11 de janeiro, às 7h35, a Lua entra em Peixes, onde permanece até o dia 13.
 
 Quem compreende você antes das palavras?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -540,12 +544,14 @@ Em 12 de janeiro, Saturno está a 8° de Áries, signo oposto ao seu. Para quem 
 
 Saturno favorece vínculos com responsabilidades definidas. É um dia propício para dizer com precisão o que você oferece e o que espera.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #libra #mapaastral #astrologia
 ```
 
 ## 27. 12/01, 22:00: Ascendente em Aquário
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario-capa.jpg)
 
@@ -560,7 +566,7 @@ Que ideia sua já inspirou alguém?
 
 O som deste vídeo é original e livre para uso.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -578,12 +584,14 @@ Em 13 de janeiro, às 3h05, Mercúrio entra no seu signo, onde permanece até o 
 
 No dia 14, às 7h02, forma trígono exato com Urano, seu regente moderno, na casa 5, a da criação. São dois dias favoráveis para escrever, apresentar e discutir uma ideia original.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #aquario #mapaastral #astrologia
 ```
 
 ## 29. 13/01, 22:00: Ascendente em Câncer
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer-capa.jpg)
 
@@ -596,7 +604,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 Quem confia as próprias histórias a você?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -614,12 +622,14 @@ Em 14 de janeiro, Mercúrio está a 2° de Aquário, e Plutão, seu regente mode
 
 Para quem tem o Sol em Escorpião, Aquário corresponde à casa 4, a do lar e das origens. São dias favoráveis a conversas francas e à descoberta de histórias de família.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #escorpiao #mapaastral #astrologia
 ```
 
 ## 31. 14/01, 22:00: Lua em Áries
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries-capa.jpg)
 
@@ -632,7 +642,7 @@ Em 14 de janeiro, a Lua percorre Áries, onde permanece até a 1h43 do dia 16.
 
 Quem você defende sem hesitar?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -650,12 +660,14 @@ Em 15 de janeiro, Saturno está a 9° de Áries. Para quem tem o Sol no signo, e
 
 Às 17h34, a Lua chega ao quarto crescente, também em Áries. Às 18h39, Vênus, em Sagitário, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #aries #mapaastral #astrologia
 ```
 
 ## 33. 15/01, 18:00: Ascendente em Gêmeos
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos-capa.jpg)
 
@@ -668,7 +680,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 Que amizade começou em uma conversa inesperada?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -686,7 +698,7 @@ Em 16 de janeiro, à 1h43, a Lua entra em Touro, onde permanece até o dia 18.
 
 Que lugar transmite calma a você?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -704,7 +716,7 @@ O cálculo exige a hora de nascimento, que costuma constar na certidão.
 
 Que decisão recente partiu de você?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -722,7 +734,7 @@ Em 18 de janeiro, às 5h32, a Lua entra em Gêmeos, onde permanece até o dia 20
 
 Com quem você conversa sobre tudo?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```
@@ -740,7 +752,7 @@ Em 20 de janeiro, às 6h21, a Lua entra em Câncer, onde permanece até o dia 22
 
 Que lembrança de família você preserva?
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #mapaastral #astrologia #signos
 ```

@@ -10,7 +10,7 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 - **Instagram:** imagem única, formato 4:5.
 - **TikTok:** https://www.tiktok.com/tiktokstudio/upload, aba Photos, "When to post", Schedule. Conferir antes: depois de agendado não dá para trocar a imagem.
 - Antes de cada envio, olhar a lista, para não sair em dobro.
-- O link da bio do Instagram precisa ser https://mapaastral.live/ig/.
+- O link da bio do Instagram precisa ser https://mapaastral.live.
 
 ## Instagram, em ordem
 
@@ -104,7 +104,7 @@ Netuno, em Áries desde janeiro de 2026, amplia a imaginação. Saturno, no sign
 
 Júpiter, em Leão até 26 de julho, percorre a casa 5, a da criação. Os trígonos com Saturno, exatos em 3 de abril e 11 de julho, favorecem a conclusão de uma obra autoral.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #aries #mapaastral #horoscopo2027
 ```
@@ -138,7 +138,7 @@ Em Leão até 26 de julho, ele percorre a casa 4, a do lar e da família. O seme
 
 Em Virgem a partir dessa data, Júpiter ocupa a casa 5, a da criação e do prazer, em outro signo de Terra. A música, a cozinha e os ofícios manuais passam a ter lugar regular na sua semana.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #touro #mapaastral #horoscopo2027
 ```
@@ -172,7 +172,7 @@ Ele leva cerca de 84 anos para percorrer o zodíaco e está em Gêmeos desde abr
 
 O sextil com Netuno, exato em 15 de janeiro e 6 de junho, aproxima técnica e imaginação. O trígono com Plutão, exato em 15 de junho, dá profundidade e permanência às escolhas do período.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #gemeos #mapaastral #horoscopo2027
 ```
@@ -206,7 +206,7 @@ Em Áries durante todo o ano, ele atribui prazo, responsabilidade e autoria ao s
 
 Até 26 de julho, Júpiter ocupa Leão, a casa 2, a dos recursos e dos talentos, e forma dois trígonos com Saturno, em 3 de abril e 11 de julho. Em seguida, entra em Virgem, a casa 3, a da comunicação: é o período de ensinar, escrever e apresentar o que você faz.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #cancer #mapaastral #horoscopo2027
 ```
@@ -240,7 +240,7 @@ Júpiter permanece em Leão até 26 de julho e amplia a presença, a confiança 
 
 Desde o fim de julho, Júpiter percorre Virgem, a casa 2, a dos recursos e do que você valoriza. O segundo semestre favorece a seleção: menos compromissos e critérios mais claros.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #leao #mapaastral #horoscopo2027
 ```
@@ -274,7 +274,7 @@ A passagem anterior terminou em setembro de 2016. Júpiter leva quase doze anos 
 
 Até julho, ele ocupa Leão, a casa 12, a do recolhimento: o período favorece concluir pendências e preservar o descanso. Em Virgem, na casa 1, Júpiter dá visibilidade ao rigor do seu trabalho e permanece no signo até 24 de agosto de 2028.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #virgem #mapaastral #horoscopo2027
 ```
@@ -308,7 +308,7 @@ Em Áries, signo oposto ao seu, Saturno pede acordos explícitos e compromisso. 
 
 Até 26 de julho, Júpiter percorre Leão, a casa 11, a das amizades e dos projetos coletivos. Os trígonos com Saturno, em 3 de abril e 11 de julho, favorecem a formalização de uma parceria. Depois, em Virgem, ele passa à casa 12, a do recolhimento, e o silêncio recupera lugar na sua agenda.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #libra #mapaastral #horoscopo2027
 ```
@@ -342,7 +342,7 @@ Em Leão até 26 de julho, ele leva a público um trabalho que amadureceu em res
 
 Em Virgem, no segundo semestre, Júpiter passa à casa 11, a das amizades e dos projetos coletivos, e amplia a sua rede de colaboração.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #escorpiao #mapaastral #horoscopo2027
 ```
@@ -376,7 +376,7 @@ Em Leão até 26 de julho, ele ocupa a casa 9, a dos estudos superiores, das via
 
 Em Virgem a partir dessa data, passa à casa 10, a da carreira, e o conhecimento adquirido encontra aplicação profissional. Urano, em Gêmeos, percorre a casa 7, a das relações, e aproxima pessoas de repertório diferente do seu.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #sagitario #mapaastral #horoscopo2027
 ```
@@ -410,7 +410,7 @@ O aspecto é exato em 3 de abril e em 11 de julho. Saturno, em Áries, percorre 
 
 Em 26 de julho, Júpiter entra em Virgem, a casa 9, a das viagens e dos estudos. Ao semestre dedicado aos alicerces, sucede um semestre de deslocamento e aprendizado.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #capricornio #mapaastral #horoscopo2027
 ```
@@ -444,7 +444,7 @@ Na casa 1, Plutão conduz uma transformação lenta e profunda da identidade. O 
 
 Urano, seu regente moderno, percorre Gêmeos, a casa 5, a da criação, em trígono com Plutão, exato em 15 de junho. Até 26 de julho, Júpiter ocupa Leão, a casa 7, a das relações, e favorece a parceria que dá sustentação à sua obra.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #aquario #mapaastral #horoscopo2027
 ```
@@ -478,7 +478,7 @@ Peixes, em 2027 Netuno, seu regente moderno, e Saturno percorrem a sua casa 2.
 
 Júpiter, seu regente tradicional, ocupa Leão, a casa 6, a da rotina, até 26 de julho, e favorece hábitos mais regulares. Depois, em Virgem, passa à casa 7, a das relações, e aproxima colaborações duradouras.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #peixes #mapaastral #horoscopo2027
 ```

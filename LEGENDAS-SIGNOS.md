@@ -30,7 +30,7 @@ Em 31 de dezembro, Marte está a 9° de Virgem, signo oposto ao seu. Para quem t
 
 Às 9h02, o Sol, em Capricórnio, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #peixes #mapaastral #astrologia
 ```
@@ -63,7 +63,7 @@ Em 4 de janeiro, Vênus está a 27° de Escorpião, e Júpiter, a 26° de Leão.
 
 Para quem tem o Sol em Touro, Escorpião corresponde à casa 7, a das relações, e Leão, à casa 4, a do lar. A combinação favorece um jantar em casa, com mesa posta e conversa demorada.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #touro #mapaastral #astrologia
 ```
@@ -96,7 +96,7 @@ Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, to
 
 Para quem tem o Sol em Virgem, Marte percorre a casa 1, a da identidade e da iniciativa. O período favorece revisar, corrigir e aperfeiçoar antes de iniciar um novo trabalho.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #virgem #mapaastral #astrologia
 ```
@@ -129,7 +129,7 @@ Para quem tem o Sol em Câncer, Capricórnio corresponde à casa 7, a das relaç
 
 No dia 7, às 17h24, a Lua nova ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #cancer #mapaastral #astrologia
 ```
@@ -162,7 +162,7 @@ Em 7 de janeiro, às 17h24, o Sol e a Lua se encontram a 17° de Capricórnio. P
 
 O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #capricornio #mapaastral #astrologia
 ```
@@ -195,7 +195,7 @@ Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, e
 
 Para quem tem o Sol em Sagitário, Vênus está na casa 1, a da identidade, e Netuno, na casa 5, a da criação e do romance. É uma noite favorável para planejar uma viagem a dois.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #sagitario #mapaastral #astrologia
 ```
@@ -228,7 +228,7 @@ Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sag
 
 Para quem tem o Sol em Gêmeos, Vênus percorre a casa 7, a das relações, e Urano, a casa 1, a da identidade. O sábado favorece encontros imprevistos e conversas com pessoas de outro repertório.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #gemeos #mapaastral #astrologia
 ```
@@ -261,7 +261,7 @@ Em 11 de janeiro, Júpiter está a 25° do signo. A fase retrógrada começou em
 
 Para quem tem o Sol em Leão, ele percorre a casa 1, a da identidade. O período favorece reconhecer o que já foi realizado e retomar, com mais critério, um plano que ficou em suspenso. Júpiter permanece em Leão até 26 de julho.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #leao #mapaastral #astrologia
 ```
@@ -294,7 +294,7 @@ Em 12 de janeiro, Saturno está a 8° de Áries, signo oposto ao seu. Para quem 
 
 Saturno favorece vínculos com responsabilidades definidas. É um dia propício para dizer com precisão o que você oferece e o que espera.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #libra #mapaastral #astrologia
 ```
@@ -327,7 +327,7 @@ Em 13 de janeiro, às 3h05, Mercúrio entra no seu signo, onde permanece até o 
 
 No dia 14, às 7h02, forma trígono exato com Urano, seu regente moderno, na casa 5, a da criação. São dois dias favoráveis para escrever, apresentar e discutir uma ideia original.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #aquario #mapaastral #astrologia
 ```
@@ -360,7 +360,7 @@ Em 14 de janeiro, Mercúrio está a 2° de Aquário, e Plutão, seu regente mode
 
 Para quem tem o Sol em Escorpião, Aquário corresponde à casa 4, a do lar e das origens. São dias favoráveis a conversas francas e à descoberta de histórias de família.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #escorpiao #mapaastral #astrologia
 ```
@@ -393,7 +393,7 @@ Em 15 de janeiro, Saturno está a 9° de Áries. Para quem tem o Sol no signo, e
 
 Às 17h34, a Lua chega ao quarto crescente, também em Áries. Às 18h39, Vênus, em Sagitário, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
 
-Calcule o seu mapa astral gratuito em mapaastral.live/tt.
+Calcule o seu mapa astral gratuito em mapaastral.live.
 
 #aries #mapaastral #astrologia
 ```

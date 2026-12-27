@@ -1,12 +1,14 @@
 # Agenda do Instagram e do TikTok
 
-> **Situação lida nas duas listas em 27/12, 13h42:** Instagram com 30 itens, TikTok com 48, sem repetidos. Na arte nova, nas duas redes: as 12 previsões e os 15 Reels até 10 de janeiro. Não enviar esses de novo, salvo a correção de legenda de Ascendente em Leão e Lua em Capricórnio. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 14h12:** Instagram com 35 itens, TikTok com 48, sem repetidos. Na arte nova, nas duas redes: as 12 previsões e os 20 Reels até 15 de janeiro. Não enviar esses de novo, salvo a correção de legenda de Ascendente em Leão e Lua em Capricórnio. O que falta está no [TROCA-B.md](TROCA-B.md).
+>
+> **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
 **O agendamento é feito nos agendadores nativos: Instagram ou Meta Business Suite, e TikTok Studio. Sem Buffer. Antes de agendar uma peça, confira a lista de programados, para não sair duas vezes.**
 
 As 37 peças foram aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. Use os arquivos abaixo, com o áudio original do vídeo. A legenda do TikTok está em fila/fila.json, campo "tiktok".
 
-O link da bio precisa ser https://mapaastral.live/ig/.
+O link da bio precisa ser https://mapaastral.live.
 
 **Posts de signo:** as imagens estão em fila/signos-b2/, com legendas novas. Peixes 31/12, Touro 4/1 e Virgem 5/1 já estão agendados na versão antiga: para esses três, seguir o TROCA-B.md.
 
@@ -516,6 +518,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 11/01, Lua em Peixes
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-11-lua-peixes-capa.jpg) · Som: Virada de agua
 
 ```
@@ -551,6 +555,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 ## 12/01, Ascendente em Aquário
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-12-ascendente-aquario-capa.jpg) · Som: Virada de ar
 
@@ -590,6 +596,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 13/01, Ascendente em Câncer
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-13-ascendente-cancer-capa.jpg) · Som: Virada de agua
 
 ```
@@ -626,6 +634,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 ## 14/01, Lua em Áries
 
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
+
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-14-lua-aries-capa.jpg) · Som: Virada de fogo
 
 ```
@@ -661,6 +671,8 @@ Calcule o seu mapa astral gratuito no link da bio.
 ```
 
 ## 15/01, Ascendente em Gêmeos
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-15-ascendente-gemeos-capa.jpg) · Som: Virada de ar
 
