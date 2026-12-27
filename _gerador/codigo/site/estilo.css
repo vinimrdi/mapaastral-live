@@ -68,3 +68,11 @@ blockquote{margin:16px 0;padding:16px 20px;background:var(--n1);border-radius:6p
 button.bt{border:0;font:inherit;font-weight:600;cursor:pointer}#fa .bt{font-weight:600}
 
 .of .rec{font-size:var(--t3);font-weight:600;color:var(--uru2,var(--uru));margin:0 0 6px}@media(min-width:900px){.of:not(.um){padding-top:calc(24px + 1.9em)}}
+
+/* paginas de busca: ascendente, lua hoje, calendario lunar */
+.rola{overflow-x:auto}table.asc td,table.asc th{padding:12px 6px 12px 0;white-space:nowrap}table.asc abbr{text-decoration:none}
+.doze,.meses{display:grid;gap:32px;margin-top:32px}.doze p{margin-top:8px;color:var(--apoio)}.doze>div{scroll-margin-top:24px}.meses table{margin-top:8px}.meses h3{font:450 var(--t7)/1.2 "Titulo",Georgia,serif}
+@media(max-width:599px){table.asc{font-size:var(--t2t)}table.asc td,table.asc th{padding-right:0}table.asc tbody th{font-size:var(--t2t)}}
+@media(min-width:600px){.doze,.meses{grid-template-columns:1fr 1fr;gap:40px}}@media(min-width:900px){.doze,.meses{grid-template-columns:repeat(3,1fr)}}
+@media print{header,footer,.trilha,.fim,.abre .bt,.abre .mini,.meses~*,section~section,#imp{display:none!important}html,body{background:#fff;color:#000}.abre{padding:0}.meses{grid-template-columns:repeat(3,1fr);gap:12px}.meses table,.meses h3{font-size:11px;line-height:1.2}.meses th,.meses td{padding:3px 4px 3px 0;color:#000;border-color:#bbb}.meses>div{break-inside:avoid}section{padding:0;border:0}h1{font-size:28px}h2,.abre .r{font-size:14px}}
+@media(max-width:599px){table.asc td{letter-spacing:-.03em}}

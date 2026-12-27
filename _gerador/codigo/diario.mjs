@@ -6,7 +6,9 @@ import { execFileSync } from 'child_process';
 const raiz = '../..', hoje = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date());
 execFileSync(process.execPath, ['site.mjs', hoje], { stdio: 'inherit' });
 
-const diaria = fs.readFileSync('dist/site/mapa-astral-diario/index.html', 'utf8');
-if (!diaria.includes(`datetime="${hoje}"`) || /undefined|NaN/.test(diaria) || diaria.length < 5000) throw new Error('A página diária saiu errada. Nada foi copiado.');
+for (const s of ['mapa-astral-diario', 'lua-hoje']) {
+  const h = fs.readFileSync(`dist/site/${s}/index.html`, 'utf8');
+  if (!h.includes(`datetime="${hoje}"`) || /undefined|NaN/.test(h) || h.length < 5000) throw new Error(`A página ${s} saiu errada. Nada foi copiado.`);
+}
 fs.cpSync('dist/site', raiz, { recursive: true });
 console.log(`Céu de ${hoje} copiado para a raiz.`);

@@ -1,7 +1,7 @@
 // Contas do ceu para as paginas publicas. Nada aqui usa dado de visitante. Lia e uma pessoa inventada, a mesma do prototipo.
 import * as A from 'astronomy-engine';
 import { readFileSync } from 'fs';
-import { longitude, nascimento, calendario, luaDoDia, casaDe, SIGNOS, AREAS } from '../src/metodo/calendario.js';
+import { longitude, angulos, nascimento, calendario, luaDoDia, casaDe, sinastria, SIGNOS, AREAS } from '../src/metodo/calendario.js';
 import { lerDia, lerLivre, distribui, NOME_AREA } from '../src/metodo/leituras.js';
 import { LUA_SIGNO } from '../src/metodo/textos.js';
 
@@ -33,6 +33,14 @@ export function lua(data) {
     hoje: q.time.date < ate ? { nome: FASES[q.quarter], d: certa(q.time.date) } : null, prox: { nome: FASES[prox.quarter], d: certa(prox.time.date), signo: signo(longitude('Lua', prox.time.date)) },
     leitura: LUA_SIGNO[Math.floor(longitude('Lua', m) / 30)][(Date.parse(data) / DIA) % 3] };
 }
+// As quatro fases, em ordem, a partir de uma data. Aceita data passada: serve para a ultima fase e para o calendario do ano.
+export function fases(desde, ate) {
+  const r = [];
+  for (let q = A.SearchMoonQuarter(desde); q.time.date < ate; q = A.NextMoonQuarter(q)) r.push({ q: q.quarter, d: certa(q.time.date), nome: FASES[q.quarter], signo: signo(longitude('Lua', q.time.date)) });
+  return r;
+}
+export const faseDe = data => { const m = +meioDia(data), F = fases(new Date(m - 9 * DIA), new Date(m + 40 * DIA)); return { ultima: F.filter(f => iso(f.d) <= data).pop(), vem: F.filter(f => iso(f.d) > data), angulo: A.MoonPhase(meioDia(data)), idade: Math.floor((m - A.SearchMoonPhase(0, new Date(m - 30 * DIA), 30.5).date) / DIA) }; };
+
 const ASP = [[0, 'conjunção', 'juntos no mesmo ponto'], [60, 'sextil', 'ângulo que a tradição lê como fácil'], [90, 'quadratura', 'ângulo que a tradição lê como desafiador'], [120, 'trígono', 'ângulo que a tradição lê como fácil'], [180, 'oposição', 'um de frente para o outro']];
 export function encontros(data) {
   const P = posicoes(meioDia(data)).filter(p => p.n !== 'Lua'), r = [];
@@ -73,4 +81,11 @@ export function liaDia(data) {
   const ano = +data.slice(0, 4), d = liaMes(ano, +data.slice(5, 7)).find(x => x.data === data), lu = luaDoDia(LIA, data);
   return d.marcas.length ? { ...d.marcas[0], area: d.marcas[0].area, livre: false } : { ...lerLivre(data, lu), livre: true };
 }
+// Teo tambem e inventado. Serve de exemplo na pagina de sinastria.
+export const TEO = nascimento({ data: '1992-09-21', hora: '21:10', cidade: { nome: 'Recife', uf: 'PE', lat: -8.05, lon: -34.88, fuso: 'America/Recife' } });
+export const liaTeo = sinastria(LIA, TEO);
+
+// Ascendente em Sao Paulo, sem horario de verao, com o Sol no meio de cada signo. Conferido contra 19.998 nascimentos sorteados (1960 a 2009, todo o Brasil): acerta o signo em 54% e fica no signo certo ou no vizinho em 98%.
+export const HORAS_ASC = [0, 3, 6, 9, 12, 15, 18, 21];
+export const tabelaAsc = SIGNOS.map((s, i) => { const dia = A.SearchSunLongitude(i * 30 + 15, new Date(Date.UTC(2001, 0, 1)), 370).date.toISOString().slice(0, 10); return { s, H: HORAS_ASC.map(h => signo(angulos(new Date(`${dia}T${String(h).padStart(2, '0')}:00:00-03:00`), SP.lat, SP.lon).asc)) }; });
 export { AREAS, NOME_AREA, SIGNOS };

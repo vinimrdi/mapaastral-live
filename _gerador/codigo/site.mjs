@@ -2,7 +2,7 @@
 // dist/site e o que sobe para o dominio. dist/publicas e a copia que abre dentro do prototipo.
 import fs from 'fs';
 import { assinatura } from './src/marca.js';
-import { HOST, MARCA, DESCRICAO, PERFIS, EMPRESA, MUDOU } from './site/dados.mjs';
+import { HOST, MARCA, DESCRICAO, PERFIS, EMPRESA, MUDOU, LUNAR, AVISO } from './site/dados.mjs';
 import { paginas, INICIO, DATAS } from './site/paginas.mjs';
 import { iso } from './site/ceu.mjs';
 import { P, rs } from './src/precos.js';
@@ -13,7 +13,7 @@ const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 /* ---------- dados estruturados ---------- */
 const ORG = { '@type': 'Organization', '@id': `${HOST}/#marca`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, logo: { '@type': 'ImageObject', url: `${HOST}/icone-512.png`, width: 512, height: 512 }, sameAs: PERFIS, ...(EMPRESA.razao && { legalName: EMPRESA.razao }), ...(EMPRESA.cnpj && { taxID: EMPRESA.cnpj }), ...(EMPRESA.email && { email: EMPRESA.email }) };
 const SITE = { '@type': 'WebSite', '@id': `${HOST}/#site`, url: `${HOST}/`, name: MARCA, inLanguage: 'pt-BR', publisher: { '@id': ORG['@id'] } };
-const APP = { '@type': 'WebApplication', '@id': `${HOST}/#painel`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web', inLanguage: 'pt-BR', offers: [['Mapa astral, retrato e leitura de hoje', 0, ''], ['Céu inteiro, por mês. 7 dias grátis no começo', P.mes, 'planos'], ['Céu inteiro, por ano. 7 dias grátis no começo', P.ano, 'planos'], ['Mapa em PDF e leitura completa com uma pessoa', P.avsin, 'planos']].map(([name, v, s]) => ({ '@type': 'Offer', name, price: v.toFixed(2), priceCurrency: 'BRL', url: url(s) })), publisher: { '@id': ORG['@id'] } };
+const APP = { '@type': 'WebApplication', '@id': `${HOST}/#painel`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web', inLanguage: 'pt-BR', offers: [['Mapa astral, retrato e leitura de hoje', 0, ''], ['Calendário do seu céu, por mês. 7 dias grátis no começo', P.mes, 'planos'], ['Calendário do seu céu, por ano. 7 dias grátis no começo', P.ano, 'planos'], ['Mapa em PDF e leitura completa com uma pessoa', P.avsin, 'planos']].map(([name, v, s]) => ({ '@type': 'Offer', name, price: v.toFixed(2), priceCurrency: 'BRL', url: url(s) })), publisher: { '@id': ORG['@id'] } };
 const ld = g => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>`;
 
 const cabeca = ({ titulo, descricao, slug, img, alt, fora }) => `<title>${esc(titulo)}</title>
@@ -37,7 +37,7 @@ function pagina(p, L, dentro) {
   const schema = ld([ORG, SITE, { '@type': p.tipo || 'WebPage', '@id': url(p.slug) + '#pagina', url: url(p.slug), name: p.titulo, headline: p.h1, description: p.descricao, inLanguage: 'pt-BR', dateModified: mudou, isPartOf: { '@id': SITE['@id'] }, publisher: { '@id': ORG['@id'] }, primaryImageOfPage: { '@type': 'ImageObject', url: `${HOST}/og/${p.img || p.slug}.jpg`, width: 1200, height: 630 }, breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${HOST}/` }, { '@type': 'ListItem', position: 2, name: p.nome, item: url(p.slug) }] } }]);
   // Topo: so o que ajuda a decidir. Rodape: tudo, com contato e quem responde.
   const liga = X => X.map(([s, n]) => `<a href="${s === 'obrigado' ? '/obrigado/' : u(s)}"${s === p.slug ? ' aria-current="page"' : ''}>${n}</a>`).join('');
-  const LER = [['mapa-astral', 'Mapa astral'], ['calendario-astrologico-pessoal', 'Calendário'], ['mapa-astral-diario', 'Diário'], ['proxima-lua', 'Próxima Lua'], ['metodo', 'Método']], ASS = [['planos', 'Planos'], ['obrigado', 'Meu acesso']], SAI = [['cancelamento', 'Cancelamento']], REG = [['termos', 'Termos de uso'], ['privacidade', 'Privacidade']];
+  const LER = [['mapa-astral', 'Mapa astral'], ['ascendente', 'Ascendente'], ['lua-hoje', 'Lua hoje'], ['calendario-astrologico-pessoal', 'Calendário'], ['metodo', 'Método']], MAIS = [['sinastria', 'Sinastria'], ['mapa-astral-diario', 'Trânsitos de hoje'], ['proxima-lua', 'Próxima Lua'], [LUNAR, 'Calendário lunar']], ASS = [['planos', 'Planos'], ['obrigado', 'Meu acesso']], SAI = [['cancelamento', 'Cancelamento']], REG = [['termos', 'Termos de uso'], ['privacidade', 'Privacidade']];
   const grupo = (t, X, extra = '') => `<div><b>${t}</b>${liga(X)}${extra}</div>`, acao = p.acao ?? `<a class="bt" href="${faz}">${p.cta}</a>`;
   return `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -51,14 +51,14 @@ ${schema}
 </head>
 <body>
 <a class="pula" href="#conteudo">Pular para o texto</a>
-<header><div class="w"><a class="casa" href="${casa}" aria-label="${MARCA}, início">${assinatura(20)}</a><nav class="largo" aria-label="Páginas">${liga(LER)}<i></i>${liga(ASS)}</nav><a class="bt s largo" href="${faz}">Fazer meu mapa</a><a class="lk" href="${u('planos')}"${p.slug === 'planos' ? ' aria-current="page"' : ''}>Planos</a><details class="mn"><summary>Menu</summary><nav aria-label="Menu"><a class="faz" href="${faz}">Fazer meu mapa grátis</a>${grupo('Conhecer', LER)}${grupo('Sua assinatura', [...ASS, ...SAI])}</nav></details></div></header>
+<header><div class="w"><a class="casa" href="${casa}" aria-label="${MARCA}, início">${assinatura(20)}</a><nav class="largo" aria-label="Páginas">${liga(LER)}<i></i>${liga(ASS)}</nav><a class="bt s largo" href="${faz}">Fazer meu mapa</a><a class="lk" href="${u('planos')}"${p.slug === 'planos' ? ' aria-current="page"' : ''}>Planos</a><details class="mn"><summary>Menu</summary><nav aria-label="Menu"><a class="faz" href="${faz}">Fazer meu mapa grátis</a>${grupo('Conhecer', [...LER, ...MAIS])}${grupo('Sua assinatura', [...ASS, ...SAI])}</nav></details></div></header>
 <main id="conteudo"><div class="w">
 <nav class="trilha" aria-label="Onde você está"><a href="${casa}">Início</a> / ${p.nome}</nav>
 <div class="abre${p.figura ? '' : ' so'}"><div><h1>${p.h1}</h1><p class="r">${p.resposta}</p>${acao}${p.mini ? `<p class="mini">${p.mini}</p>` : ''}</div>
 ${p.figura}</div>${p.corpo.trim()}
 </div>
 ${p.fim ? `<div class="fim"><div class="w"><h2>${p.fim[0]}</h2><p>${p.fim[1]}</p><a class="bt${p.slug === 'planos' ? ' s' : ''}" href="${faz}">${p.cta}</a></div></div>` : ''}</main>
-<footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', LER, `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
+<footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', [...LER, ...MAIS], `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
 ${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA}<script>(function(){var m=document.querySelector(".mn"),s=m.firstElementChild;document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;s.focus()}});document.addEventListener("click",function(e){if(!m.contains(e.target))m.open=false})})()</script>${p.script || p.corpo.includes('class="cob"') ? `<script>${p.script || DATAS}</script>` : ''}
 </body>
 </html>
@@ -79,6 +79,7 @@ for (const d of [S, D]) {
 // Sitemap: so paginas que devem aparecer na busca. lastmod muda quando o texto muda; a diaria muda todo dia.
 fs.writeFileSync(`${S}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[['', MUDOU.inicio], ...LS.filter(p => !p.fora).map(p => [p.slug, p.mudou || MUDOU[p.slug]])].map(([s, m]) => `  <url><loc>${url(s)}</loc><lastmod>${m}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 
+fs.writeFileSync(`${S}/${AVISO}.txt`, AVISO);
 fs.writeFileSync(`${S}/robots.txt`, `# ${MARCA}
 # Busca e assistentes podem ler as paginas publicas. Nenhuma delas tem dado de pessoa.
 # /c/ (convite) e o painel nao entram aqui: eles mandam noindex, e o robo precisa abrir para ler esse aviso.

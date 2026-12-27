@@ -2,7 +2,11 @@ name: Céu do dia
 on:
   schedule:
     - cron: '7 3 * * *' # 00:07 em Brasília
-    - cron: '37 8 * * *' # 05:37 em Brasília, reforço se a primeira atrasar
+    # O GitHub atrasa ou pula horários. Os reforços só publicam se o dia ainda não virou no site.
+    - cron: '41 3 * * *' # 00:41
+    - cron: '23 4 * * *' # 01:23
+    - cron: '53 5 * * *' # 02:53
+    - cron: '37 8 * * *' # 05:37
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,3 +36,12 @@ jobs:
           git commit -m "Céu de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
           git push
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          echo "publicou=1" >> "$GITHUB_ENV"
+      - name: Avisa Bing e outros buscadores (IndexNow)
+        if: env.publicou == '1'
+        continue-on-error: true
+        run: |
+          sleep 120
+          K=$(node -e "import('./_gerador/codigo/site/dados.mjs').then(d=>console.log(d.AVISO))")
+          U=$(grep -oP '(?<=<loc>)[^<]+(?=</loc><lastmod>'"$(TZ=America/Sao_Paulo date +%F)"')' sitemap.xml | jq -R . | jq -s .)
+          jq -n --arg k "$K" --argjson u "$U" '{host:"mapaastral.live",key:$k,keyLocation:("https://mapaastral.live/"+$k+".txt"),urlList:$u}' | curl -sS -w '\nIndexNow: %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data-binary @- https://api.indexnow.org/indexnow
