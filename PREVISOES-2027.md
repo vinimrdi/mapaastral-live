@@ -1,5 +1,8 @@
 # Previsões de 2027, os 12 signos
 
+> **EM PAUSA. NÃO AGENDAR NEM PUBLICAR NENHUMA DESTAS 12 PEÇAS.**
+> Ordem do Vinicius em 27/12/2026, 8h29. A pausa vale para o Instagram e o TikTok, inclusive Áries hoje às 23:30. Só volta com um novo sim dele. As datas abaixo ficam só como registro. As outras 37 peças não entram nesta pausa.
+
 Artes e agenda aprovadas pelo Vinicius em 27/12/2026, 6h31. Horários de Brasília. Nada daqui está agendado até constar na lista de programados de cada rede.
 
 - São 12 imagens de 1080x1350, uma por post, iguais nas duas redes. Uma legenda para o Instagram e outra para o TikTok.
