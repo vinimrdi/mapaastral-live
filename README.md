@@ -1,14 +1,15 @@
-# Reels do mapaastral.live
+# Agenda do mapaastral.live
 
 Fila, vídeos e robô de publicação. Este ramo não vai para o site.
 
 Conta oficial no TikTok: [@mapaastral.live](https://www.tiktok.com/@mapaastral.live). O robô só agenda em canal com esse nome.
 
-- `fila/fila.json`: um item por dia, com data, hora de Brasília, legenda de cada rede e o quadro da capa (`capa_ms`).
+- `fila/fila.json`: um item por peça, com data, hora de Brasília por rede, legenda de cada rede e o quadro da capa (`capa_ms`).
+- `fila/signos/`: imagens e carrosséis dos 12 signos.
 - `fila/*.mp4` e `fila/*-capa.jpg`: vídeos e capas, 1080 x 1920.
 - `segura: true` em um item deixa aquela data fora da agenda até a legenda ser liberada.
-- [INSTAGRAM.md](INSTAGRAM.md): links e legendas para agendar no Muse.
-- `agenda.mjs`: agenda o TikTok no Buffer. O Instagram sai pelo Muse, fora daqui. Roda a cada 3 horas pela tarefa "Reels". Nunca agenda o mesmo dia duas vezes.
+- [INSTAGRAM.md](INSTAGRAM.md): a agenda inteira, com links e legendas, caso seja preciso publicar à mão.
+- `agenda.mjs`: agenda o Instagram e o TikTok no Buffer. Nada pode ser agendado também no Muse. Roda de hora em hora pela tarefa "Reels". Nunca agenda o mesmo horário duas vezes na mesma rede e mostra no fim o que o Buffer tem agendado.
 - Conferir sem mandar nada: `npm i -g @bufferapp/cli@3.1.0 && node agenda.mjs fila --seco`.
 - **Trava**: enquanto existir `fila/PARADO`, o robô não agenda nada.
 - Parar tudo: desligar a tarefa "Reels" em Actions e pausar a fila no Buffer.
