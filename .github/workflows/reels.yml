@@ -1,9 +1,8 @@
 name: Reels
+# DESLIGADO em 26/12/2026: o Vinicius não usa Buffer; o agendamento é nativo. Só roda à mão.
 # Agenda os próximos posts no Instagram e no TikTok, pelo Buffer. Os arquivos, a fila e o robô ficam no ramo "reels".
 # Precisa do segredo BUFFER_API_KEY. Sem ele, só confere a fila e avisa.
 on:
-  schedule:
-    - cron: '20 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
