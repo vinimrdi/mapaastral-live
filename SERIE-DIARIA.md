@@ -1,6 +1,6 @@
 # Série de mensagens diárias, janeiro de 2027
 
-85 imagens de 1080 x 1350, uma por post, as mesmas nas duas redes. Pedido do Vinicius em 27/12/2026. **Nada desta série está agendado.** Só vale como agendado o que aparece na lista da rede.
+85 imagens de 1080 x 1350, uma por post, as mesmas nas duas redes. **As 85 foram aprovadas pelo Vinicius em 27/12/2026, 19h19.** Pedido dele no mesmo dia. Situação de cada uma e endereço para liberar imagem por imagem: [SERIE-DIARIA-ENVIO.md](SERIE-DIARIA-ENVIO.md). Só vale como agendado o que aparece na lista da rede.
 
 ![Folha de contato](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/folha-de-contato.jpg)
 
@@ -11,12 +11,15 @@ Esta série vem depois de tudo o que já foi aprovado. Ela não troca, não adia
 **Instagram**
 1. Em 28/12, depois das 15:00: Peixes 31/12, Todas as Luas de 2027, Luas de janeiro. Parar na primeira recusa.
 2. O restante de [TROCA-B.md](TROCA-B.md) e os derivados de janeiro em [luas-2027/01-janeiro.md](luas-2027/01-janeiro.md).
-3. Só então esta série, por número. Se um horário já passou, pular a peça: a data está na arte ou na legenda.
+3. Só então esta série, por número. Uma peça por vez, com a lista lida antes e depois.
+
+**Peça vencida:** se o horário passou sem a peça entrar, pular. Não mudar de dia: o texto e o céu são daquela data.
 
 **TikTok**
 1. As 5 legendas a refazer, com Touro 4/1 na frente.
 2. Os derivados das Luas de janeiro e a Lua do Lobo, 22/1.
 3. Esta série, por número, conforme abre vaga.
+4. Se o dia da peça chegar antes de abrir vaga, publicar na hora marcada, sem agendar. É a única publicação direta autorizada pelo Vinicius.
 
 ## Quantas cabem de verdade
 
@@ -30,7 +33,7 @@ Esta série vem depois de tudo o que já foi aprovado. Ela não troca, não adia
 
 **Dezembro:** de 28 a 31/12, o Instagram já tem 4 posts por dia, com intervalos de 4 a 5 horas. Não cabe mais nenhum.
 
-**Teto do TikTok:** a regra não está provada. Se o limite for de 30 na fila, com um envio por noite, perto das 21:00, a primeira peça desta série entra em 7/1, e cabem **71 das 85**. As 14 primeiras (nº 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 e 14) só saem no TikTok se forem publicadas na hora, sem agendar. Se o teste de 28/12, depois das 17:10, aceitar mais itens, entram antes. O TikTok também só aceita data até 30 dias à frente.
+**Teto do TikTok:** a regra não está provada. Se o limite for de 30 na fila, com um envio por noite, perto das 21:00, a primeira peça desta série entra em 7/1, e cabem **71 das 85**. As 14 primeiras (nº 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 e 14) saem no TikTok publicadas na hora marcada, sem agendar, como o Vinicius autorizou. Se o teste de 28/12, depois das 17:10, aceitar mais itens, entram antes. O TikTok também só aceita data até 30 dias à frente.
 
 **Instagram:** o limite também não está provado. Ele recusou com 36 itens na lista. Enviar uma peça por vez e parar na primeira recusa.
 
