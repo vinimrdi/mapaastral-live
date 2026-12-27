@@ -212,14 +212,14 @@ Imagem da Lua: NASA.
 #luacheia #luadasflores #mapaastral
 ```
 
-## sex 18/06, 12:15: Lua de Morango
+## sex 18/06, 12:15: Lua do Morango
 
-[Imagem 07-lua-de-morango.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/07-lua-de-morango.jpg)
+[Imagem 07-lua-do-morango.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/07-lua-do-morango.jpg)
 
 Instagram
 
 ```
-🌕🍓 A Lua de Morango marca o tempo da colheita silvestre.
+🌕🍓 A Lua do Morango marca o tempo da colheita silvestre.
 
 Em 18 de junho, às 21h44, a Lua cheia ocorre a 27° de Sagitário ♐, signo de Fogo regido por Júpiter.
 
@@ -233,13 +233,13 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 Imagem da Lua: NASA.
 
-#luacheia #luademorango #mapaastral
+#luacheia #luadomorango #mapaastral
 ```
 
 TikTok
 
 ```
-🌕🍓 A Lua de Morango marca o tempo da colheita silvestre.
+🌕🍓 A Lua do Morango marca o tempo da colheita silvestre.
 
 Em 18 de junho, às 21h44, a Lua cheia ocorre a 27° de Sagitário ♐, signo de Fogo regido por Júpiter.
 
@@ -251,21 +251,21 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 Imagem da Lua: NASA.
 
-#luacheia #luademorango #mapaastral
+#luacheia #luadomorango #mapaastral
 ```
 
-## dom 18/07, 12:15: Lua do Cervo
+## dom 18/07, 12:15: Lua do Veado
 
-[Imagem 08-lua-do-cervo.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/08-lua-do-cervo.jpg)
+[Imagem 08-lua-do-veado.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/08-lua-do-veado.jpg)
 
 Instagram
 
 ```
-🌕🦌 A Lua do Cervo é a Lua cheia mais distante da Terra em 2027.
+🌕🦌 A Lua do Veado é a Lua cheia mais distante da Terra em 2027.
 
 Em 18 de julho, às 12h44, a Lua cheia ocorre a 25° de Capricórnio ♑, signo de Terra regido por Saturno.
 
-Em julho, os chifres dos cervos machos chegam ao desenvolvimento pleno na América do Norte. Eles caem e crescem de novo a cada ano, e a Lua recebeu o nome desse ciclo.
+Em julho, os chifres dos veados machos chegam ao desenvolvimento pleno na América do Norte. Eles caem e crescem de novo a cada ano, e a Lua recebeu o nome desse ciclo.
 
 Em Capricórnio, a Lua forma quadratura com Saturno, em Áries, e define limites e responsabilidades.
 
@@ -275,13 +275,13 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 Imagem da Lua: NASA.
 
-#luacheia #luadocervo #mapaastral
+#luacheia #luadoveado #mapaastral
 ```
 
 TikTok
 
 ```
-🌕🦌 A Lua do Cervo é a Lua cheia mais distante da Terra em 2027.
+🌕🦌 A Lua do Veado é a Lua cheia mais distante da Terra em 2027.
 
 Em 18 de julho, às 12h44, a Lua cheia ocorre a 25° de Capricórnio ♑, signo de Terra regido por Saturno.
 
@@ -293,7 +293,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 Imagem da Lua: NASA.
 
-#luacheia #luadocervo #mapaastral
+#luacheia #luadoveado #mapaastral
 ```
 
 ## seg 16/08, 12:15: Lua do Esturjão
