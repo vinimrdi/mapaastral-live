@@ -1,8 +1,8 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Pausa de 27/12, 9h53:** não usar as imagens de fila/signos-b/ por enquanto. A arte dos signos espera a aprovação de um novo estudo. Os Reels não entram na pausa.
+> **Arte final aprovada em 27/12, 10h15.** Os 12 posts de signo têm imagem e legenda novas, já ligadas abaixo. Os Reels não mudam. Os 12 posts de signo na lista ainda estão na versão antiga: ver TROCA-B.md.
 
-37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 estão na lista do TikTok Studio, conferido em 27/12, 9h10. Não enviar de novo. Os 12 posts de signo ainda estão na arte antiga: para trocar pela B, seguir o TROCA-B.md.
+37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 estão na lista do TikTok Studio, conferido em 27/12, 10h30. Não enviar de novo. Os 12 posts de signo ainda estão na arte antiga: para trocar, seguir o TROCA-B.md.
 
 - Subir em https://www.tiktok.com/tiktokstudio/upload. Vídeos na aba Videos, imagens na aba Photos.
 - Em "When to post", escolher Schedule. O TikTok aceita até 30 dias à frente.
@@ -93,16 +93,18 @@ Lua em Libra: com você, a casa fica leve. Você escolhe a música, arruma a sal
 
 ## 6. 31/12, 12:15: Peixes, 31 de dezembro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/peixes-aberta.jpg)
+**Marte em Virgem converte o afeto de Peixes em gesto.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/peixes-aberta.jpg)
 
 ```
-Abraço de Peixes na virada vale pelo ano inteiro.
+Na última noite do ano, Marte em Virgem pede presença e gesto.
 
-Em 31 de dezembro, Marte está a 9° de Virgem, o signo em frente ao seu. Para quem tem o Sol em Peixes, essa é a área das relações. Marte é o planeta da atitude e Virgem cuida nos detalhes: chegar mais cedo para ajudar, guardar um prato para quem se atrasou, abraçar demorado à meia-noite.
+Em 31 de dezembro, Marte está a 9° de Virgem, signo oposto ao seu. Para quem tem o Sol em Peixes, essa é a casa 7, a das relações, e o afeto se expressa em atos: chegar cedo, ajudar nos preparativos, permanecer até o fim.
 
-Por volta das 9h, o Sol e Marte formam um ângulo de 120 graus, que a astrologia lê como apoio.
+Às 9h02, o Sol, em Capricórnio, forma trígono exato com Marte. Às 20h30, Mercúrio forma o mesmo aspecto e favorece uma conversa franca.
 
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #peixes #mapaastral #astrologia
 ```
@@ -141,16 +143,18 @@ Você entra e a sala percebe. Ascendente em Escorpião tem presença: fala baixo
 
 ## 11. 04/01, 12:15: Touro, 4 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/touro-aberta.jpg)
+**Vênus, sua regente, aprofunda os vínculos de Touro.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-aberta.jpg)
 
 ```
-Casa de gente de Touro tem sempre lugar para mais um.
+Vênus, regente de Touro, conduz o afeto para dentro de casa.
 
-Em 4 de janeiro, Vênus está a 27° de Escorpião e Júpiter a 26° de Leão. São 90 graus entre eles, um ângulo que a astrologia lê como movimento. Vênus rege Touro e Júpiter é generoso, então o dia combina com mesa posta e visita que fica até tarde.
+Em 4 de janeiro, Vênus está a 27° de Escorpião, e Júpiter, a 26° de Leão. Os dois formam uma quadratura, aspecto de 90° que intensifica o desejo e a generosidade.
 
-Para quem tem o Sol em Touro, Vênus está na área das relações. Com a hora em que você nasceu, a leitura fica mais precisa.
+Para quem tem o Sol em Touro, Escorpião corresponde à casa 7, a das relações, e Leão, à casa 4, a do lar. A combinação favorece um jantar em casa, com mesa posta e conversa demorada.
 
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #touro #mapaastral #astrologia
 ```
@@ -165,16 +169,18 @@ Lua em Sagitário: perto de você, o dia melhora. Você acha graça, solta a ris
 
 ## 13. 05/01, 12:15: Virgem, 5 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/virgem-aberta.jpg)
+**Marte em Virgem apura a técnica e modera o ritmo.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/virgem-aberta.jpg)
 
 ```
-Passou pela mão de Virgem, ficou melhor.
+Em Virgem, Marte trabalha com precisão.
 
-Em 5 de janeiro, Marte está a 10° de Virgem e anda bem devagar. No dia 10, por volta das 10h, ele fica retrógrado: visto da Terra, parece voltar pelo mesmo caminho. A fase vai até 1º de abril.
+Em 5 de janeiro, Marte está a 10° do signo e se move lentamente. No dia 10, torna-se retrógrado, condição que mantém até 1º de abril, já em Leão.
 
-Marte é o planeta da ação. Quando ele desacelera no seu signo, sobra tempo para fazer do jeito que você gosta, com a margem certa e o nome do arquivo certo.
+Para quem tem o Sol em Virgem, Marte percorre a casa 1, a da identidade e da iniciativa. O período favorece revisar, corrigir e aperfeiçoar antes de iniciar um novo trabalho.
 
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #virgem #mapaastral #astrologia
 ```
@@ -189,18 +195,18 @@ Ascendente em Leão: seu entusiasmo contagia. Em dez minutos, todo mundo topa a 
 
 ## 15. 06/01, 12:15: Câncer, 6 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/cancer-aberta.jpg)
+**A Lua em Capricórnio dá constância ao cuidado de Câncer.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/cancer-aberta.jpg)
 
 ```
-Quem tem alguém de Câncer por perto já comeu bem hoje.
+A Lua, regente de Câncer, ingressa em Capricórnio às 6h17.
 
-Em 6 de janeiro, às 6h17, a Lua entra em Capricórnio. A Lua rege Câncer, por isso a mudança dela conta mais para você. Capricórnio demonstra carinho fazendo coisas, e disso você entende: é você quem lembra que a amiga gosta do arroz soltinho e que o pai prefere o café mais fraco.
+Para quem tem o Sol em Câncer, Capricórnio corresponde à casa 7, a das relações. O cuidado se expressa em atos constantes: a palavra cumprida, a presença pontual, a refeição preparada com antecedência.
 
-Para quem tem o Sol em Câncer, Capricórnio é a área das relações. A sua hora de nascimento completa a leitura.
+No dia 7, às 17h24, a Lua nova ocorre a 17° do mesmo signo e inaugura um ciclo para os seus vínculos.
 
-Hoje a receita preferida pode ser a sua.
-
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #cancer #mapaastral #astrologia
 ```
@@ -215,16 +221,18 @@ Lua em Capricórnio: seu amor aparece em atitude. Conta paga, mala pronta, caron
 
 ## 17. 07/01, 12:15: Capricórnio, 7 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/capricornio-aberta.jpg)
+**A Lua nova em Capricórnio inaugura o seu ciclo.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/capricornio-aberta.jpg)
 
 ```
-Se alguém de Capricórnio prometeu, pode contar.
+A primeira Lua nova de 2027 ocorre no seu signo.
 
-Em 7 de janeiro, às 17h24, a Lua e o Sol se encontram a 17° de Capricórnio. É a Lua nova, que abre um ciclo de cerca de um mês, e desta vez ela acontece no seu signo.
+Em 7 de janeiro, às 17h24, o Sol e a Lua se encontram a 17° de Capricórnio. Para quem tem o Sol no signo, a conjunção ocorre na casa 1, a da identidade e da iniciativa.
 
-Você já cumpre o que promete aos outros. Este ciclo pode ter uma meta que é só sua. A hora em que você nasceu mostra em que área da vida ele começa.
+O ciclo se estende até a Lua nova seguinte, em 6 de fevereiro, em Aquário. É um período favorável para definir uma meta própria, com etapa, prazo e medida.
 
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #capricornio #mapaastral #astrologia
 ```
@@ -239,18 +247,18 @@ Ascendente em Sagitário chega com uma história boa. E dá vontade de viver a p
 
 ## 19. 08/01, 12:15: Sagitário, 8 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/sagitario-aberta.jpg)
+**Vênus em Sagitário deseja companhia para ir mais longe.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-aberta.jpg)
 
 ```
-As melhores histórias começam com um “vamos?” de Sagitário.
+Com Vênus em Sagitário, o afeto prefere a estrada.
 
-Em 8 de janeiro, Vênus está a 1° de Sagitário, a 120 graus de Netuno, em Áries, ângulo que a astrologia lê como harmonia. Vênus cuida do afeto e Netuno, do sonho. Se tem uma viagem guardada no celular, hoje é um bom dia para mostrar a alguém.
+Vênus percorre o seu signo desde as 5h53 de 7 de janeiro. Às 23h44 do dia 8, ela forma trígono exato com Netuno, em Áries, aspecto de 120° que une afeto e imaginação.
 
-Esta leitura parte do Sol em Sagitário. A sua Vênus de nascimento conta mais sobre o seu jeito de amar.
+Para quem tem o Sol em Sagitário, Vênus está na casa 1, a da identidade, e Netuno, na casa 5, a da criação e do romance. É uma noite favorável para planejar uma viagem a dois.
 
-Qual viagem virou a sua história favorita?
-
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #sagitario #mapaastral #astrologia
 ```
@@ -265,16 +273,18 @@ No primeiro encontro já dizem: dá para confiar. Aí vem a sua piada e pega tod
 
 ## 21. 09/01, 12:15: Gêmeos, 9 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/gemeos-aberta.jpg)
+**Vênus em oposição a Urano renova os vínculos de Gêmeos.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos-aberta.jpg)
 
 ```
-Amizade com Gêmeos rende assunto para a vida inteira.
+Vênus e Urano trazem o inesperado às relações de Gêmeos.
 
-Em 9 de janeiro, às 5h19, Vênus e Urano ficam frente a frente no céu, com Urano a 2° de Gêmeos. Vênus cuida do afeto e Urano gosta de surpresa. Dá um sábado ótimo para mandar um áudio de quatro minutos e terminar o dia num lugar que surgiu no meio da conversa.
+Em 9 de janeiro, às 5h19, os dois formam oposição exata: Vênus, a 2° de Sagitário, e Urano, a 2° de Gêmeos.
 
-Você já sabe para quem ligar.
+Para quem tem o Sol em Gêmeos, Vênus percorre a casa 7, a das relações, e Urano, a casa 1, a da identidade. O sábado favorece encontros imprevistos e conversas com pessoas de outro repertório.
 
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #gemeos #mapaastral #astrologia
 ```
@@ -297,18 +307,18 @@ Antes da virada: o que acham de você. Depois da virada: o que só quem convive 
 
 ## 24. 11/01, 12:15: Leão, 11 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/leao-aberta.jpg)
+**Júpiter retrógrado em Leão reexamina as suas conquistas.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/leao-aberta.jpg)
 
 ```
-Todo time precisa de alguém de Leão na torcida.
+Em Leão, Júpiter retrógrado pede a revisão do próprio percurso.
 
-Em 11 de janeiro, Júpiter está a 25° de Leão, retrógrado. Visto da Terra, ele parece andar para trás. Os astrólogos usam essa fase para rever o caminho, e Júpiter costuma aumentar o que toca. Em Leão, sobra calor para comemorar com os outros e orgulho para olhar a própria estrada.
+Em 11 de janeiro, Júpiter está a 25° do signo. A fase retrógrada começou em 12 de dezembro de 2026 e termina em 12 de abril de 2027.
 
-Com a hora de nascimento, dá para saber por qual área da sua vida ele está passando.
+Para quem tem o Sol em Leão, ele percorre a casa 1, a da identidade. O período favorece reconhecer o que já foi realizado e retomar, com mais critério, um plano que ficou em suspenso. Júpiter permanece em Leão até 26 de julho.
 
-Qual conquista sua merece aplauso hoje?
-
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #leao #mapaastral #astrologia
 ```
@@ -323,18 +333,18 @@ Lua em Peixes: você entende pelo tom de voz. Basta um “oi” para saber como 
 
 ## 26. 12/01, 12:15: Libra, 12 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/libra-aberta.jpg)
+**Saturno na casa 7 pede clareza aos acordos de Libra.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/libra-aberta.jpg)
 
 ```
-Com alguém de Libra na roda, todo mundo é ouvido.
+Com Saturno em Áries, as relações de Libra pedem acordos explícitos.
 
-Em 12 de janeiro, Saturno está a 8° de Áries, o signo em frente ao seu. Para quem tem o Sol em Libra, essa é a área das relações. Saturno gosta do que é construído aos poucos, como a amizade de anos e o namoro que sabe conversar.
+Em 12 de janeiro, Saturno está a 8° de Áries, signo oposto ao seu. Para quem tem o Sol em Libra, ele percorre a casa 7, a das relações, onde permanece até 13 de abril de 2028.
 
-Ele fica em Áries até abril de 2028. A hora em que você nasceu mostra em que área do seu mapa isso acontece.
+Saturno favorece vínculos com responsabilidades definidas. É um dia propício para dizer com precisão o que você oferece e o que espera.
 
-Com quem a conversa flui e as horas voam?
-
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #libra #mapaastral #astrologia
 ```
@@ -349,18 +359,18 @@ Ascendente em Aquário: um jeito só seu, na roupa, na ideia, na playlist. E tem
 
 ## 28. 13/01, 12:15: Aquário, 13 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aquario-aberta.jpg)
+**Mercúrio em Aquário dá expressão exata às suas ideias.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-aberta.jpg)
 
 ```
-Todo grupo tem alguém de Aquário que pensou nisso antes.
+Mercúrio ingressa em Aquário e refina a palavra.
 
-Em 13 de janeiro, às 3h06, Mercúrio entra em Aquário, já em harmonia com Urano. O ângulo entre os dois fica exato na manhã do dia 14. Mercúrio cuida das ideias e Urano é o regente moderno do seu signo, o da invenção.
+Em 13 de janeiro, às 3h05, Mercúrio entra no seu signo, onde permanece até o dia 31. Para quem tem o Sol em Aquário, ele percorre a casa 1, a da identidade e da iniciativa.
 
-O regente antigo é Saturno, que gosta de ver as coisas prontas. Com esses dois, a ideia que você anotar hoje pode virar projeto.
+No dia 14, às 7h02, forma trígono exato com Urano, seu regente moderno, na casa 5, a da criação. São dois dias favoráveis para escrever, apresentar e discutir uma ideia original.
 
-Qual ideia sua já virou costume entre os amigos?
-
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #aquario #mapaastral #astrologia
 ```
@@ -375,16 +385,18 @@ Ascendente em Câncer acolhe de primeira. A pessoa chega tímida e sai contando 
 
 ## 30. 14/01, 12:15: Escorpião, 14 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/escorpiao-aberta.jpg)
+**Mercúrio e Plutão aprofundam as conversas de família.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao-aberta.jpg)
 
 ```
-Segredo contado a Escorpião fica bem guardado.
+Mercúrio se aproxima de Plutão e conduz a conversa às origens.
 
-Em 14 de janeiro, Mercúrio está a 2° de Aquário e chega perto de Plutão, a 4°. O encontro exato é no dia 15, às 23h49. Mercúrio rege a conversa e Plutão vai fundo nos assuntos, um bom céu para aquele telefonema que começa com “e aí, novidades?” e dura uma hora.
+Em 14 de janeiro, Mercúrio está a 2° de Aquário, e Plutão, seu regente moderno, a 4°. A conjunção é exata no dia 15, às 23h48.
 
-Para quem tem o Sol em Escorpião, Aquário é a área da família. Plutão é o regente moderno do signo, e Marte é o antigo.
+Para quem tem o Sol em Escorpião, Aquário corresponde à casa 4, a do lar e das origens. São dias favoráveis a conversas francas e à descoberta de histórias de família.
 
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #escorpiao #mapaastral #astrologia
 ```
@@ -399,16 +411,18 @@ Lua em Áries: você defende quem ama. Quem está do seu lado sabe a sorte que t
 
 ## 32. 15/01, 12:15: Áries, 15 de janeiro
 
-[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b/aries-aberta.jpg)
+**Saturno acrescenta método à iniciativa de Áries.**
+
+[Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-aberta.jpg)
 
 ```
-Muita coisa boa existe porque alguém de Áries começou.
+Áries inicia. Saturno conclui.
 
-Em 15 de janeiro, Saturno está a 9° de Áries. Na astrologia, ele é o planeta que constrói com paciência, e está passando justo pelo signo que mais gosta de dar o primeiro passo. É uma boa companhia para quem tem um projeto em andamento.
+Em 15 de janeiro, Saturno está a 9° de Áries. Para quem tem o Sol no signo, ele percorre a casa 1, a da identidade, e acrescenta método à iniciativa.
 
-Às 17h34 a Lua chega ao quarto crescente, também em Áries. Se a ideia nasceu na sua cabeça, hoje dá para comemorar o tamanho que ela já tem.
+Às 17h34, a Lua chega ao quarto crescente, também em Áries. Às 18h39, Vênus, em Sagitário, forma trígono exato com Saturno e favorece a confirmação de um compromisso.
 
-Mapa grátis em mapaastral.live/tt. Leva só três perguntas.
+Calcule o seu mapa astral gratuito em mapaastral.live/tt.
 
 #aries #mapaastral #astrologia
 ```
