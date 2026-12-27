@@ -37,7 +37,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 09. Touro, post de signo
 
-- TikTok: seg 04/01, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: seg 04/01, 12:15, trocar até 11:15
 
 **Instagram**
@@ -70,7 +70,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 11. Virgem, post de signo
 
-- TikTok: ter 05/01, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: ter 05/01, 12:15, trocar até 11:15
 
 **Instagram**
@@ -103,7 +103,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 13. Câncer, post de signo
 
-- TikTok: qua 06/01, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: novo, ainda fora da lista, qua 06/01, 12:15
 
 **Instagram**
@@ -235,7 +235,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 22. Leão, post de signo
 
-- TikTok: seg 11/01, 12:15, trocar até 11:15
+- TikTok: feito, não enviar de novo
 - Instagram: novo, ainda fora da lista, seg 11/01, 12:15
 
 **Instagram**

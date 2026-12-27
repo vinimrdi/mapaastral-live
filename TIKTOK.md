@@ -1,6 +1,6 @@
 # Agenda do TikTok, pelo TikTok Studio
 
-> **Situação lida nas duas listas em 27/12, 14h50:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e o post de Peixes no TikTok. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 14h59:** Instagram com 36 itens, TikTok com 48, sem repetidos. Na arte nova: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e 5 posts de signo no TikTok: Peixes, Touro, Virgem, Câncer e Leão. Não enviar esses de novo, salvo as legendas a corrigir. O que falta está no [TROCA-B.md](TROCA-B.md).
 >
 > **Link, regra do Vinicius de 27/12, 13h58:** sempre mapaastral.live, sem nada depois. No Instagram a legenda diz "no link da bio" e a bio aponta para mapaastral.live.
 
@@ -247,6 +247,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 ## 11. 04/01, 12:15: Touro, 4 de janeiro
 
+**TikTok: feito, não enviar de novo. Instagram: falta trocar, a antiga continua na lista.**
+
 **Vênus, sua regente, aprofunda os vínculos de Touro.**
 
 [Imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/touro-aberta.jpg)
@@ -284,6 +286,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 ```
 
 ## 13. 05/01, 12:15: Virgem, 5 de janeiro
+
+**TikTok: feito, não enviar de novo. Instagram: falta trocar, a antiga continua na lista.**
 
 **Marte em Virgem apura a técnica e modera o ritmo.**
 
@@ -324,6 +328,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 ```
 
 ## 15. 06/01, 12:15: Câncer, 6 de janeiro
+
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
 
 **A Lua em Capricórnio dá constância ao cuidado de Câncer.**
 
@@ -496,6 +502,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 ```
 
 ## 24. 11/01, 12:15: Leão, 11 de janeiro
+
+**TikTok: feito, não enviar de novo. Instagram: ainda não está na lista.**
 
 **Júpiter retrógrado em Leão reexamina as suas conquistas.**
 
