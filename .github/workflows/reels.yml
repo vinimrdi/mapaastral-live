@@ -1,9 +1,9 @@
 name: Reels
-# Agenda os próximos Reels no TikTok, pelo Buffer. O Instagram sai pelo Muse. Os vídeos, a fila e o robô ficam no ramo "reels".
+# Agenda os próximos posts no Instagram e no TikTok, pelo Buffer. Os arquivos, a fila e o robô ficam no ramo "reels".
 # Precisa do segredo BUFFER_API_KEY. Sem ele, só confere a fila e avisa.
 on:
   schedule:
-    - cron: '20 */3 * * *'
+    - cron: '20 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
