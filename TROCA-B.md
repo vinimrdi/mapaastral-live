@@ -2,7 +2,7 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Horários de Brasília.
 
-**Situação lida nas duas listas em 27/12/2026, 15h13:** Instagram com 36 itens, TikTok com 48, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
+**Situação lida nas duas listas em 27/12/2026 (Instagram 14h50, TikTok 15h53):** Instagram com 36 itens, TikTok com 49, sem repetidos. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
 
 **Refazer só a legenda:** Ascendente em Leão, 5/1, e Lua em Capricórnio, 6/1, nas duas redes, porque o texto trata a pessoa no masculino. Lua em Gêmeos, 18/1, e Lua em Câncer, 20/1, só no TikTok, porque a data da Lua está errada. O texto certo está em [LEGENDAS-REELS.md](LEGENDAS-REELS.md). Touro, post de signo, 4/1, 12:15, só no TikTok: a lista diz que a quadratura é exata às 13h28 do dia 4, mas ela é exata no dia 3, perto de 11h55. O texto certo está em [LEGENDAS-SIGNOS.md](LEGENDAS-SIGNOS.md).
 
@@ -12,7 +12,7 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 
 **Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok não há mais trocas: só 5 legendas a refazer.
 
-**Post novo, nas duas redes:** Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. Ainda não está em nenhuma lista. Não substitui nada. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). No Instagram, entra logo depois de Peixes.
+**Post novo, só no Instagram:** Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. No TikTok já está na lista: não enviar de novo. Não substitui nada. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). No Instagram, entra logo depois de Peixes.
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
