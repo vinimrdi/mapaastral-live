@@ -1,7 +1,7 @@
 // Contas do ceu para as paginas publicas. Nada aqui usa dado de visitante. Lia e uma pessoa inventada, a mesma do prototipo.
 import * as A from 'astronomy-engine';
 import { readFileSync } from 'fs';
-import { longitude, angulos, nascimento, calendario, luaDoDia, casaDe, sinastria, SIGNOS, AREAS } from '../src/metodo/calendario.js';
+import { longitude, angulos, nascimento, calendario, luaDoDia, casaDe, sinastria, nomeFase, SIGNOS, AREAS } from '../src/metodo/calendario.js';
 import { exata, FASES_LUA, TROCAS_LUA } from '../src/metodo/luas.js';
 import { lerDia, lerLivre, distribui, NOME_AREA } from '../src/metodo/leituras.js';
 import { LUA_SIGNO } from '../src/metodo/textos.js';
@@ -24,13 +24,13 @@ export const posicoes = d => PLANETAS.map(n => ({ n, l: longitude(n, d), retro: 
 // A biblioteca marca cada fase cerca de 33 s depois das efemerides suicas (54 fases conferidas, 2026 a 2029). O mesmo ajuste esta em src/ceu.js.
 const LUA_AJ = 33e3, certa = d => new Date(exata(+d - LUA_AJ, FASES_LUA)); // os segundos que sobram vem da tabela de src/metodo/luas.js
 const FASES = ['Lua nova', 'quarto crescente', 'Lua cheia', 'quarto minguante'];
-const nomeFase = f => f < 8 || f > 352 ? 'nova' : f < 82 ? 'crescente' : f < 98 ? 'no quarto crescente' : f < 172 ? 'crescente gibosa' : f < 188 ? 'cheia' : f < 262 ? 'minguante' : f < 278 ? 'no quarto minguante' : 'no fim do ciclo';
+const fraseFase = f => nomeFase(f).replace(/^quarto/, 'no quarto'); // cabe em "a Lua está ..."
 export function lua(data) {
   const de = new Date(data + 'T00:00:00-03:00'), ate = new Date(+de + DIA), s0 = Math.floor(longitude('Lua', de) / 30), s1 = Math.floor(longitude('Lua', ate) / 30);
   let troca = null;
   if (s0 !== s1) { let a = +de, b = +ate; for (let k = 0; k < 20; k++) { const c = (a + b) / 2; Math.floor(longitude('Lua', new Date(c)) / 30) === s0 ? a = c : b = c; } troca = new Date(exata(b, TROCAS_LUA)); }
   const m = meioDia(data), q = A.SearchMoonQuarter(de), prox = q.time.date < ate ? A.NextMoonQuarter(q) : q;
-  return { de: SIGNOS[s0], para: SIGNOS[s1], troca, meio: signo(longitude('Lua', m)), fase: nomeFase(A.MoonPhase(m)), luz: Math.round(A.Illumination(A.Body.Moon, m).phase_fraction * 100),
+  return { de: SIGNOS[s0], para: SIGNOS[s1], troca, meio: signo(longitude('Lua', m)), fase: fraseFase(A.MoonPhase(m)), luz: Math.round(A.Illumination(A.Body.Moon, m).phase_fraction * 100),
     hoje: q.time.date < ate ? { nome: FASES[q.quarter], d: certa(q.time.date) } : null, prox: { nome: FASES[prox.quarter], d: certa(prox.time.date), signo: signo(longitude('Lua', prox.time.date)) },
     leitura: LUA_SIGNO[Math.floor(longitude('Lua', m) / 30)][(Date.parse(data) / DIA) % 3] };
 }

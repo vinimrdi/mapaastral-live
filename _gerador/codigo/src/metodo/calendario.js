@@ -4,9 +4,11 @@ import * as A from 'astronomy-engine';
 import { exata, TROCAS_LUA } from './luas.js';
 
 export const AREAS = ['trabalho', 'dinheiro', 'amor', 'corpo', 'conversa', 'descanso'];
+// Padrão único de distância, em graus. Todo contato vale a menos deste número. Página Método, aplicativo e textos leem daqui.
+export const ORBE = { dia: 1, curva: 3, pessoas: 3, mapa: 4 };
 export const REGRA = {
-  orbe: 1,          // graus: contato vale a menos de 1 grau
-  orbeCurva: 3,     // graus: aproximação dos planetas lentos na curva do ano
+  orbe: ORBE.dia,         // contato que marca o dia
+  orbeCurva: ORBE.curva,  // aproximação dos planetas lentos na curva do ano
   peso: { Júpiter: 2, Saturno: 2, Urano: 2, Netuno: 2, Plutão: 2, Marte: 1.3, Sol: 1, Vênus: 1, Mercúrio: 0.8 },
   aspecto: { 0: 1, 180: 0.9, 90: 0.85, 120: 0.8, 60: 0.6 },
   regenteDoAno: 1.5, // contato que envolve o planeta do ano pesa 50% mais
@@ -32,6 +34,11 @@ const DIA = 864e5, R = Math.PI / 180;
 export const mod = x => ((x % 360) + 360) % 360;
 const dif = (a, b) => { const x = mod(a - b); return x > 180 ? x - 360 : x; };
 const sig = l => Math.floor(mod(l) / 30);
+// Os oito nomes da fase, pelo ângulo entre a Lua e o Sol. Nova, quartos e cheia valem a até 8 graus do ponto exato.
+export const nomeFase = f => f < 8 || f > 352 ? 'nova' : f < 82 ? 'crescente' : f < 98 ? 'quarto crescente' : f < 172 ? 'crescente gibosa' : f < 188 ? 'cheia' : f < 262 ? 'minguante gibosa' : f < 278 ? 'quarto minguante' : 'minguante';
+// A posição do site fica a até 21 segundos de grau do Swiss Ephemeris. Mais perto que isso da troca de signo, os dois signos são possíveis.
+export const FOLGA = 0.006;
+export const naVirada = l => { const a = sig(l - FOLGA), b = sig(l + FOLGA); return a === b ? null : [a, b]; };
 
 // ---------- astronomia ----------
 export function longitude(planeta, data) {
@@ -185,10 +192,10 @@ export function luaDoDia(m, data, fuso = 'America/Sao_Paulo') {
 }
 
 // ---------- duas pessoas ----------
-// Contatos entre mapas a até 3 graus, só entre pontos pessoais. Sem nota e sem porcentagem.
+// Contatos entre mapas a menos de 3 graus, só entre pontos pessoais. Sem nota e sem porcentagem.
 export function sinastria(a, b) {
   const Q = m => [...['Sol', 'Lua', 'Mercúrio', 'Vênus', 'Marte'].filter(n => n !== 'Lua' || m.luaServe).map(n => [n, m.astros[n]]), ...(m.asc != null ? [['Ascendente', m.asc]] : [])], r = [];
-  for (const [x, lx] of Q(a)) for (const [y, ly] of Q(b)) for (const g of [0, 60, 90, 120, 180]) { const o = Math.abs(Math.abs(dif(lx, ly)) - g); if (o <= 3) r.push({ a: x, b: y, aspecto: NOME[g], grau: g, orbe: o, tom: g === 0 ? 'junto' : g % 180 && g !== 90 ? 'flui' : 'aperta' }); }
+  for (const [x, lx] of Q(a)) for (const [y, ly] of Q(b)) for (const g of [0, 60, 90, 120, 180]) { const o = Math.abs(Math.abs(dif(lx, ly)) - g); if (o < ORBE.pessoas) r.push({ a: x, b: y, aspecto: NOME[g], grau: g, orbe: o, tom: g === 0 ? 'junto' : g % 180 && g !== 90 ? 'flui' : 'aperta' }); }
   return r.sort((x, y) => x.orbe - y.orbe);
 }
 // Dias em comum: os dois calendários têm marca na mesma área, sem "cuidado" em nenhum.

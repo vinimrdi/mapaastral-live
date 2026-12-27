@@ -5,6 +5,6 @@
 - Netuno: CC BY 4.0. ItzImcool, NASA/JPL. Via Celestia.
 - Sol, Mercúrio, Vênus, Marte, Urano e Plutão: superfícies geradas por código nosso. Não são fotos.
 - Estrelas: d3-celestial (BSD-3). Ver LICENCA-d3-celestial.txt.
-- Cálculo: astronomy-engine (MIT). 3D: Three.js (MIT). Letras: Newsreader, Space Grotesk e JetBrains Mono (SIL OFL 1.1, licenças em dados/fontes).
+- Cálculo: astronomy-engine (MIT). Os avisos de licença vão para o ar em site/licencas.txt: atualizar ao trocar ou somar biblioteca. 3D: Three.js (MIT). Letras: Newsreader, Space Grotesk e JetBrains Mono (SIL OFL 1.1, licenças em dados/fontes).
 
 O crédito de Júpiter, Saturno e Netuno precisa aparecer no site.
