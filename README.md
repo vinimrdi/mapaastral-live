@@ -9,6 +9,7 @@ Conta oficial no TikTok: [@mapaastral.live](https://www.tiktok.com/@mapaastral.l
 - `fila/*.mp4` e `fila/*-capa.jpg`: vídeos e capas, 1080 x 1920.
 - `segura: true` em um item deixa aquela data fora da agenda até a legenda ser liberada.
 - [INSTAGRAM.md](INSTAGRAM.md): a agenda inteira, com links e legendas, caso seja preciso publicar à mão.
+- [TIKTOK.md](TIKTOK.md): a agenda do TikTok, com links, legendas e horários.
 - `agenda.mjs`: robô do Buffer, DESLIGADO. O Vinicius pediu agendamento nativo em 26/12/2026.
 - Conferir sem mandar nada: `npm i -g @bufferapp/cli@3.1.0 && node agenda.mjs fila --seco`.
 - **Trava**: enquanto existir `fila/PARADO`, o robô não agenda nada.
