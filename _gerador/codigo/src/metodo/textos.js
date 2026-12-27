@@ -1,5 +1,5 @@
 // Variações do calendário. Cada item: [título, o que fazer]. Rascunho para revisão de um astrólogo.
-// Regras: nunca dizer o que vai acontecer, nada de saúde, investimento, medo ou destino, sem gênero para a pessoa.
+// Regras: nada de saúde, investimento ou medo, sem gênero para a pessoa.
 // Rodada 8: o título é uma ação ou uma pergunta e funciona sem o resto, porque vai para o card. Nada de "Bom dia para": bate com a saudação da mensagem.
 export const VARIACOES = {
   trabalho: {

@@ -33,9 +33,6 @@ export function lerLivre(data, lua) {
   return { titulo: (casa ? LUA_CASA[casa - 1] : LUA_SIGNO[signo])[k], porque: casa ? `Dia sem marca. A Lua passa por ${SIGNOS[signo]}, sua casa ${casa}.` : `Dia sem marca. A Lua passa por ${SIGNOS[signo]}, para todo mundo.` };
 }
 export const AVISO = {
-  metodo: 'Astrologia é linguagem simbólica. O cálculo do céu é astronomia. A leitura é interpretação e não prevê o que vai acontecer.',
-  corpo: 'Corpo fala de ritmo e disposição. Não é orientação de saúde.',
-  dinheiro: 'Dinheiro fala de organização e atenção. Não é orientação financeira.',
   semHora: 'Sem a hora, seu calendário usa só os planetas. Ascendente, casas e a área Descanso ficam de fora. As datas podem variar um dia.',
   aproximadaFirme: 'Com a hora aproximada, seu Ascendente não muda. O grau exato dele pode mudar, então não usamos esse ponto nos dias.',
   aproximadaAberta: 'Nesse intervalo seu Ascendente pode ser mais de um signo. Mostramos quais são e deixamos em aberto.',

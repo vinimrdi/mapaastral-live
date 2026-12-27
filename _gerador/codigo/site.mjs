@@ -58,7 +58,7 @@ ${schema}
 ${p.figura}</div>${p.corpo.trim()}
 </div>
 ${p.fim ? `<div class="fim"><div class="w"><h2>${p.fim[0]}</h2><p>${p.fim[1]}</p><a class="bt${p.slug === 'planos' ? ' s' : ''}" href="${faz}">${p.cta}</a></div></div>` : ''}</main>
-<footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', LER, `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Astrologia é linguagem simbólica, para entretenimento e autoconhecimento. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
+<footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', LER, `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
 ${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA}<script>(function(){var m=document.querySelector(".mn"),s=m.firstElementChild;document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;s.focus()}});document.addEventListener("click",function(e){if(!m.contains(e.target))m.open=false})})()</script>${p.script || p.corpo.includes('class="cob"') ? `<script>${p.script || DATAS}</script>` : ''}
 </body>
 </html>
@@ -119,7 +119,6 @@ fs.writeFileSync(`${S}/llms.txt`, `# ${MARCA}
 - Suporte: ${EMPRESA.email}. Quem vende: ${EMPRESA.razao}.
 - Aceita quem não sabe a hora em que nasceu. Nesse caso, Ascendente e casas ficam em aberto. O site não estima a hora.
 - Cobre cidades do Brasil. O fuso e o horário de verão da época entram no cálculo.
-- Astrologia é linguagem simbólica. O site não prevê acontecimentos e não promete amor, dinheiro, saúde nem destino.
 - Lia, usada nos exemplos, é uma pessoa inventada.
 
 ## Páginas

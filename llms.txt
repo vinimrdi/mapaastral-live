@@ -8,7 +8,6 @@
 - Suporte: contato@mapaastral.live. Quem vende: Planner Inteligência Digital Ltda.
 - Aceita quem não sabe a hora em que nasceu. Nesse caso, Ascendente e casas ficam em aberto. O site não estima a hora.
 - Cobre cidades do Brasil. O fuso e o horário de verão da época entram no cálculo.
-- Astrologia é linguagem simbólica. O site não prevê acontecimentos e não promete amor, dinheiro, saúde nem destino.
 - Lia, usada nos exemplos, é uma pessoa inventada.
 
 ## Páginas
@@ -18,7 +17,7 @@
 - [Mapa astral diário](https://mapaastral.live/mapa-astral-diario/): Seu céu, dia por dia, com o motivo de cada um. Veja o signo e a fase da Lua, a posição dos planetas e como eles tocam o seu mapa astral. Atualizado todo dia, no horário de Brasília.
 - [Próxima Lua](https://mapaastral.live/proxima-lua/): A próxima é a Lua nova em Capricórnio, em 7 de janeiro de 2027, às 17:24 de Brasília. Veja o tema, um ritual de cinco minutos e as datas das próximas Luas novas e cheias.
 - [Calendário pessoal](https://mapaastral.live/calendario-astrologico-pessoal/): Os dias marcados do seu 2027, com o motivo. Um calendário feito do seu mapa astral: dias a favor e dias com cuidado em seis áreas, com o motivo de cada um. E as Luas, os eclipses e os retrógrados de 2027.
-- [Método](https://mapaastral.live/metodo/): Como o mapaastral.live calcula o mapa astral e o calendário, o que é astronomia, o que é interpretação, o que fica de fora e o que acontece com seus dados.
+- [Método](https://mapaastral.live/metodo/): Como o mapaastral.live calcula o mapa astral e o calendário, quais pontos entram na conta, a que distância e o que acontece com seus dados.
 - [Planos](https://mapaastral.live/planos/): Leia cada dia do seu calendário astrológico. 7 dias grátis, depois R$ 29 por mês ou R$ 179 por ano. Ou R$ 39 uma vez, pelo seu mapa em PDF e uma leitura a dois.
 - [Termos de uso](https://mapaastral.live/termos/): O que é grátis, o que é pago, como funcionam os 7 dias grátis, a renovação, o cancelamento e a devolução no mapaastral.live.
 - [Cancelamento](https://mapaastral.live/cancelamento/): Como cancelar no teste grátis, no plano por mês ou por ano, até quando você usa e como pedir o dinheiro de volta em 7 dias. Sem multa e sem explicar o motivo.
