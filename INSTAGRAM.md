@@ -1,5 +1,7 @@
 # Agenda do Instagram e do TikTok
 
+> **Pausa de 27/12, 9h53:** não usar as imagens de fila/signos-b/ por enquanto. A arte dos signos espera a aprovação de um novo estudo. Os Reels não entram na pausa.
+
 **O agendamento é feito nos agendadores nativos: Instagram ou Meta Business Suite, e TikTok Studio. Sem Buffer. Antes de agendar uma peça, confira a lista de programados, para não sair duas vezes.**
 
 As 37 peças foram aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. Use os arquivos abaixo, com o áudio original do vídeo. A legenda do TikTok está em fila/fila.json, campo "tiktok".

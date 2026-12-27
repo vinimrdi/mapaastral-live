@@ -1,5 +1,7 @@
 # Agenda do TikTok, pelo TikTok Studio
 
+> **Pausa de 27/12, 9h53:** não usar as imagens de fila/signos-b/ por enquanto. A arte dos signos espera a aprovação de um novo estudo. Os Reels não entram na pausa.
+
 37 peças aprovadas pelo Vinicius em 26/12/2026. Horários de Brasília. As 37 estão na lista do TikTok Studio, conferido em 27/12, 9h10. Não enviar de novo. Os 12 posts de signo ainda estão na arte antiga: para trocar pela B, seguir o TROCA-B.md.
 
 - Subir em https://www.tiktok.com/tiktokstudio/upload. Vídeos na aba Videos, imagens na aba Photos.

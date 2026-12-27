@@ -1,5 +1,10 @@
 # Troca para o modelo B (creme)
 
+> **PAUSA NA ARTE B DESDE 27/12/2026, 9h53.**
+> Ordem do Vinicius: não agendar nem trocar mais nada na arte B até ele aprovar o novo estudo tipográfico, todo creme.
+> Áries no Instagram, hoje às 23:30, já está agendada com a arte B. Não criar outra. Se o estudo for aprovado a tempo, ela troca pela nova. Se não, fica.
+> As legendas, os dias e as horas seguem aprovados.
+
 Pedido do Vinicius em 27/12/2026, 9h27. Horários de Brasília. Situação na última leitura das listas: nenhuma troca feita, nenhuma arte antiga arquivada.
 
 ## Como trocar sem repetir e sem deixar buraco

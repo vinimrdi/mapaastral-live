@@ -1,9 +1,9 @@
 # Previsões de 2027, os 12 signos
 
-> **APROVADO. FALTA ANEXAR E AGENDAR.**
-> Vinicius aprovou as 24 legendas em 27/12/2026, 9h26, e trocou a arte para o modelo B (creme) às 9h27. A pausa das 8h29 acabou.
-> Em 27/12, 9h30, nenhuma das 12 estava na lista do Instagram nem na do TikTok. Só marcar como agendada a que aparecer na lista.
-> Começar por Áries no Instagram, hoje, 27/12, 23:30.
+> **PAUSA NA ARTE B DESDE 27/12/2026, 9h53.**
+> Ordem do Vinicius: não agendar nem trocar mais nada na arte B até ele aprovar o novo estudo tipográfico, todo creme.
+> Áries no Instagram, hoje às 23:30, já está agendada com a arte B. Não criar outra. Se o estudo for aprovado a tempo, ela troca pela nova. Se não, fica.
+> As legendas, os dias e as horas seguem aprovados.
 
 Agenda aprovada pelo Vinicius em 27/12/2026, 6h31. Horários de Brasília. Nada daqui está agendado até constar na lista de programados de cada rede.
 
