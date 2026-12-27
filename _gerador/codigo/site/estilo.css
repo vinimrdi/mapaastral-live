@@ -66,3 +66,5 @@ header [aria-current]{color:var(--osso);font-weight:600;text-decoration:underlin
 .ps{list-style:none;padding:0;counter-reset:p;display:grid;gap:16px}.ps li{counter-increment:p;position:relative;padding-left:44px}.ps li:before{content:counter(p);position:absolute;left:0;top:0;font:450 var(--t7)/1.2 "Titulo",Georgia,serif;color:var(--uru2)}.ps+p{margin-top:24px}
 blockquote{margin:16px 0;padding:16px 20px;background:var(--n1);border-radius:6px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}#via-e,#via-p{margin-top:28px}#via-e .q,#via-p .q{margin-top:12px}#meu{margin-top:20px;color:var(--osso)}#foi{margin-top:16px;max-width:32em;padding:16px 20px;background:var(--n1);border-radius:6px}#volta{margin-top:8px;white-space:normal}
 button.bt{border:0;font:inherit;font-weight:600;cursor:pointer}#fa .bt{font-weight:600}
+
+.of .rec{font-size:var(--t3);font-weight:600;color:var(--uru2,var(--uru));margin:0 0 6px}@media(min-width:900px){.of:not(.um){padding-top:calc(24px + 1.9em)}}
