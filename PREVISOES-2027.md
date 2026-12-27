@@ -2,7 +2,7 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé. Dias e horas aprovados às 6h31. Horários de Brasília.
 
-**Situação lida nas duas listas em 27/12/2026, 10h57:** Instagram, 6 de 12 na lista. TikTok, 6 de 12. As que faltam estão marcadas abaixo.
+**Concluído. Lido nas duas listas em 27/12/2026, 11h50:** Instagram, 12 de 12. TikTok, 12 de 12. Sem repetidos. Não enviar de novo.
 
 ## Como publicar
 
@@ -11,7 +11,6 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 - **TikTok:** https://www.tiktok.com/tiktokstudio/upload, aba Photos, "When to post", Schedule. Conferir antes: depois de agendado não dá para trocar a imagem.
 - Antes de cada envio, olhar a lista, para não sair em dobro.
 - O link da bio do Instagram precisa ser https://mapaastral.live/ig/.
-- Pacote com imagens e legendas em ordem: https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/anexar-b2.zip
 
 ## Instagram, em ordem
 
@@ -23,12 +22,12 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 | 4 | seg 28/12 | 23:30 | Câncer | **na lista, arte nova** |
 | 5 | ter 29/12 | 10:00 | Peixes | **na lista, arte nova** |
 | 6 | ter 29/12 | 14:30 | Libra | **na lista, arte nova** |
-| 7 | ter 29/12 | 23:30 | Gêmeos | falta anexar |
-| 8 | qua 30/12 | 10:00 | Sagitário | falta anexar |
-| 9 | qua 30/12 | 14:30 | Virgem | falta anexar |
-| 10 | qua 30/12 | 23:30 | Aquário | falta anexar |
-| 11 | qui 31/12 | 07:45 | Capricórnio | falta anexar |
-| 12 | qui 31/12 | 23:30 | Leão | falta anexar |
+| 7 | ter 29/12 | 23:30 | Gêmeos | **na lista, arte nova** |
+| 8 | qua 30/12 | 10:00 | Sagitário | **na lista, arte nova** |
+| 9 | qua 30/12 | 14:30 | Virgem | **na lista, arte nova** |
+| 10 | qua 30/12 | 23:30 | Aquário | **na lista, arte nova** |
+| 11 | qui 31/12 | 07:45 | Capricórnio | **na lista, arte nova** |
+| 12 | qui 31/12 | 23:30 | Leão | **na lista, arte nova** |
 
 ## TikTok, em ordem
 
@@ -39,12 +38,12 @@ Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa le
 | 3 | seg 28/12 | 17:30 | Peixes | **na lista, arte nova** |
 | 4 | seg 28/12 | 19:00 | Câncer | **na lista, arte nova** |
 | 5 | ter 29/12 | 16:00 | Libra | **na lista, arte nova** |
-| 6 | ter 29/12 | 17:30 | Sagitário | falta anexar |
-| 7 | ter 29/12 | 19:00 | Capricórnio | falta anexar |
-| 8 | ter 29/12 | 20:30 | Gêmeos | falta anexar |
-| 9 | qua 30/12 | 16:00 | Virgem | falta anexar |
-| 10 | qua 30/12 | 17:30 | Leão | falta anexar |
-| 11 | qua 30/12 | 19:00 | Aquário | falta anexar |
+| 6 | ter 29/12 | 17:30 | Sagitário | **na lista, arte nova** |
+| 7 | ter 29/12 | 19:00 | Capricórnio | **na lista, arte nova** |
+| 8 | ter 29/12 | 20:30 | Gêmeos | **na lista, arte nova** |
+| 9 | qua 30/12 | 16:00 | Virgem | **na lista, arte nova** |
+| 10 | qua 30/12 | 17:30 | Leão | **na lista, arte nova** |
+| 11 | qua 30/12 | 19:00 | Aquário | **na lista, arte nova** |
 | 12 | qua 30/12 | 20:30 | Áries | **na lista, arte nova** |
 
 ## Títulos das artes

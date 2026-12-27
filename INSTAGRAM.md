@@ -1,6 +1,6 @@
 # Agenda do Instagram e do TikTok
 
-> **Situação lida nas duas listas em 27/12, 10h57:** Instagram com 20 itens, TikTok com 43, sem repetidos. Os Reels a partir de Ascendente em Peixes têm vídeo, capa e legenda novos, já ligados abaixo. Os que estão nas listas ainda são os antigos: para trocar, seguir o [TROCA-B.md](TROCA-B.md).
+> **Situação lida nas duas listas em 27/12, 11h50:** Instagram com 26 itens, TikTok com 49, sem repetidos. Já na arte nova: as 12 previsões e o Reel Ascendente em Peixes, nas duas redes. Não enviar esses de novo. Os outros Reels e os posts de signo que estão nas listas ainda são os antigos: para trocar, seguir o [TROCA-B.md](TROCA-B.md).
 
 **O agendamento é feito nos agendadores nativos: Instagram ou Meta Business Suite, e TikTok Studio. Sem Buffer. Antes de agendar uma peça, confira a lista de programados, para não sair duas vezes.**
 
@@ -65,6 +65,8 @@ Faça o seu mapa grátis pelo link da bio. São três perguntas.
 ```
 
 ## 27/12, Ascendente em Peixes
+
+**Feito: já está na lista com o vídeo novo. Não enviar de novo.**
 
 [Vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-27-ascendente-peixes.mp4) · [Capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2026-12-27-ascendente-peixes-capa.jpg) · Som: Virada de agua
 

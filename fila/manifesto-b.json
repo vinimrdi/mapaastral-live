@@ -1,79 +1,79 @@
 {
  "atualizado": "2026-12-27",
  "regra": "A arte antiga só vai para o arquivo quando a nova aparecer na lista de programados.",
- "arquivadas": 6,
+ "arquivadas": 26,
  "pecas": [
   {
    "uso": "previsão 2027",
    "signo": "Áries",
    "nova": "fila/previsoes-2027-b2/aries.jpg",
-   "situacao": "Instagram: na lista; TikTok: na lista"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Touro",
    "nova": "fila/previsoes-2027-b2/touro.jpg",
-   "situacao": "Instagram: na lista; TikTok: na lista"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Gêmeos",
    "nova": "fila/previsoes-2027-b2/gemeos.jpg",
-   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Câncer",
    "nova": "fila/previsoes-2027-b2/cancer.jpg",
-   "situacao": "Instagram: na lista; TikTok: na lista"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Leão",
    "nova": "fila/previsoes-2027-b2/leao.jpg",
-   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Virgem",
    "nova": "fila/previsoes-2027-b2/virgem.jpg",
-   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Libra",
    "nova": "fila/previsoes-2027-b2/libra.jpg",
-   "situacao": "Instagram: na lista; TikTok: na lista"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Escorpião",
    "nova": "fila/previsoes-2027-b2/escorpiao.jpg",
-   "situacao": "Instagram: na lista; TikTok: na lista"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Sagitário",
    "nova": "fila/previsoes-2027-b2/sagitario.jpg",
-   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Capricórnio",
    "nova": "fila/previsoes-2027-b2/capricornio.jpg",
-   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Aquário",
    "nova": "fila/previsoes-2027-b2/aquario.jpg",
-   "situacao": "Instagram: falta anexar; TikTok: falta anexar"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "previsão 2027",
    "signo": "Peixes",
    "nova": "fila/previsoes-2027-b2/peixes.jpg",
-   "situacao": "Instagram: na lista; TikTok: na lista"
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "post do signo",
@@ -211,8 +211,8 @@
    "uso": "Reel",
    "peca": "Ascendente em Peixes",
    "nova": "fila/reels-b2/2026-12-27-ascendente-peixes.mp4",
-   "antiga": "fila/2026-12-27-ascendente-peixes.mp4",
-   "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
+   "antiga": "fila/arquivo/2026-12-27-ascendente-peixes.mp4",
+   "situacao": "na lista nas duas redes, arte nova"
   },
   {
    "uso": "Reel",
@@ -376,5 +376,5 @@
    "situacao": "nova pronta, falta anexar; antiga mantida até a troca"
   }
  ],
- "arquivo": "fila/arquivo/previsoes-2027-b/: Áries, Touro, Escorpião, Câncer, Peixes e Libra, com a arte nova confirmada nas duas listas em 27/12/2026, 10h57"
+ "arquivo": "fila/arquivo/: previsoes-2027/ (12, escura), previsoes-2027-b/ (12, creme com barra) e o vídeo e a capa antigos de Ascendente em Peixes. Novas confirmadas nas duas listas em 27/12/2026, 11h50"
 }
