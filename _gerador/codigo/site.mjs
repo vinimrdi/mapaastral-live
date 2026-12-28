@@ -2,7 +2,7 @@
 // dist/site e o que sobe para o dominio. dist/publicas e a copia que abre dentro do prototipo.
 import fs from 'fs';
 import { assinatura } from './src/marca.js';
-import { HOST, MARCA, DESCRICAO, PERFIS, EMPRESA, ASSINA, MUDOU, LUNAR, AVISO } from './site/dados.mjs';
+import { HOST, MARCA, DESCRICAO, PERFIS, EMPRESA, ASSINA, MUDOU, LUNAR, AVISO, CONEXAO } from './site/dados.mjs';
 import { paginas, INICIO, DATAS } from './site/paginas.mjs';
 import { iso } from './site/ceu.mjs';
 import { P, rs } from './src/precos.js';
@@ -27,17 +27,17 @@ const cabeca = ({ titulo, descricao, slug, img, alt, fora }) => `<title>${esc(ti
 <meta name="theme-color" content="#051B18">`;
 const icones = r => `<link rel="icon" href="${r}favicon.ico" sizes="32x32"><link rel="icon" href="${r}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${r}icone-180.png">`;
 
-// Contagem das paginas: a mesma do painel (src/main.js), uma vez por dia em cada aparelho. So origem e a palavra "pagina".
-const CONTA = `<script>(function(){var n=navigator,k="mapaastral-contagem",c,h="",d,o;if(location.hostname!=="mapaastral.live"||n.webdriver||n.globalPrivacyControl||n.doNotTrack==="1")return;d=new Date().toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"});try{c=JSON.parse(localStorage.getItem(k))}catch(e){}if(!c||!Array.isArray(c.p)){try{h=new URL(document.referrer).hostname}catch(e){}o=!h||h===location.hostname?"direto":/(^|\\.)instagram\\.com$/.test(h)?"ig":/(^|\\.)tiktok\\.com$/.test(h)?"tt":/(^|\\.)(google\\.[a-z.]+|bing\\.com|duckduckgo\\.com|chatgpt\\.com|perplexity\\.ai)$/.test(h)?"seo":/(^|\\.)(whatsapp\\.com|wa\\.me)$/.test(h)?"wa":"outro";c={d:d,p:[],o:o}}if(c.d!==d){c.d=d;c.p=[]}if(c.p.indexOf("pagina")>=0)return;c.p.push("pagina");try{localStorage.setItem(k,JSON.stringify(c))}catch(e){}n.sendBeacon("https://contagem.mapaastral-live.workers.dev/v",c.o+" pagina")})()</script>`;
+// Contagem das paginas: a mesma do painel (src/main.js), uma vez por dia em cada aparelho. So origem e a palavra "pagina", ou o passo proprio da pagina.
+const CONTA = passo => `<script>(function(){var n=navigator,k="mapaastral-contagem",c,h="",d,o;if(location.hostname!=="mapaastral.live"||n.webdriver||n.globalPrivacyControl||n.doNotTrack==="1")return;d=new Date().toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"});try{c=JSON.parse(localStorage.getItem(k))}catch(e){}if(!c||!Array.isArray(c.p)){try{h=new URL(document.referrer).hostname}catch(e){}o=!h||h===location.hostname?"direto":/(^|\\.)instagram\\.com$/.test(h)?"ig":/(^|\\.)tiktok\\.com$/.test(h)?"tt":/(^|\\.)(google\\.[a-z.]+|bing\\.com|duckduckgo\\.com|chatgpt\\.com|perplexity\\.ai)$/.test(h)?"seo":/(^|\\.)(whatsapp\\.com|wa\\.me)$/.test(h)?"wa":"outro";c={d:d,p:[],o:o}}if(c.d!==d){c.d=d;c.p=[]}["pagina"${passo ? `,"${passo}"` : ''}].forEach(function(q){if(c.p.indexOf(q)>=0)return;c.p.push(q);try{localStorage.setItem(k,JSON.stringify(c))}catch(e){}n.sendBeacon("https://contagem.mapaastral-live.workers.dev/v",c.o+" "+q)})})()</script>`;
 
 /* ---------- pagina ---------- */
 function pagina(p, L, dentro) {
   const r = dentro ? '' : '/', u = dentro ? s => s + '.html' : s => `/${s}/`, casa = dentro ? '#inicio' : '/', faz = dentro ? '#fazer' : '/?de=seo#fazer', mudou = p.mudou || MUDOU[p.slug];
   const alt = `Logo do ${MARCA} e a frase: ${p.og.replace(/\u00a0/g, ' ')}`;
-  const schema = ld([ORG, SITE, { '@type': p.tipo || 'WebPage', '@id': url(p.slug) + '#pagina', url: url(p.slug), name: p.titulo, headline: p.h1, description: p.descricao, inLanguage: 'pt-BR', dateModified: mudou, isPartOf: { '@id': SITE['@id'] }, publisher: { '@id': ORG['@id'] }, primaryImageOfPage: { '@type': 'ImageObject', url: `${HOST}/og/${p.img || p.slug}.jpg`, width: 1200, height: 630 }, breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${HOST}/` }, { '@type': 'ListItem', position: 2, name: p.nome, item: url(p.slug) }] } }]);
+  const schema = ld([ORG, SITE, { '@type': p.tipo || 'WebPage', '@id': url(p.slug) + '#pagina', url: url(p.slug), name: p.titulo, headline: p.h1, description: p.descricao, inLanguage: 'pt-BR', dateModified: mudou, isPartOf: { '@id': SITE['@id'] }, publisher: { '@id': ORG['@id'] }, primaryImageOfPage: { '@type': 'ImageObject', url: `${HOST}/og/${p.img || p.slug}.jpg`, width: 1200, height: 630 }, breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${HOST}/` }, { '@type': 'ListItem', position: 2, name: p.nome, item: url(p.slug) }] }, ...(p.sobre && { mainEntity: { '@id': p.sobre['@id'] } }) }, ...(p.sobre ? [{ ...p.sobre, provider: { '@id': ORG['@id'] } }] : [])]);
   // Topo: so o que ajuda a decidir. Rodape: tudo, com contato e quem responde.
   const liga = X => X.map(([s, n]) => `<a href="${s === 'obrigado' ? '/obrigado/' : u(s)}"${s === p.slug ? ' aria-current="page"' : ''}>${n}</a>`).join('');
-  const LER = [['mapa-astral', 'Mapa astral'], ['ascendente', 'Ascendente'], ['lua-hoje', 'Lua hoje'], ['calendario-astrologico-pessoal', 'Calendário'], ['metodo', 'Método']], MAIS = [['sinastria', 'Sinastria'], ['mapa-astral-diario', 'Trânsitos de hoje'], ['proxima-lua', 'Próxima Lua'], [LUNAR, 'Calendário lunar']], ASS = [['planos', 'Planos'], ['obrigado', 'Meu acesso']], SAI = [['cancelamento', 'Cancelamento']], REG = [['termos', 'Termos de uso'], ['privacidade', 'Privacidade']];
+  const LER = [['mapa-astral', 'Mapa astral'], ['ascendente', 'Ascendente'], ['lua-hoje', 'Lua hoje'], ['calendario-astrologico-pessoal', 'Calendário'], ['metodo', 'Método']], MAIS = [['sinastria', 'Sinastria'], ['mapa-astral-diario', 'Trânsitos de hoje'], ['proxima-lua', 'Próxima Lua'], [LUNAR, 'Calendário lunar'], ['muse', 'Seu céu no Muse']], ASS = [['planos', 'Planos'], ['obrigado', 'Meu acesso']], SAI = [['cancelamento', 'Cancelamento']], REG = [['termos', 'Termos de uso'], ['privacidade', 'Privacidade']];
   const grupo = (t, X, extra = '') => `<div><b>${t}</b>${liga(X)}${extra}</div>`, acao = p.acao ?? `<a class="bt" href="${faz}">${p.cta}</a>`;
   return `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -59,7 +59,7 @@ ${p.figura.startsWith('<table') ? `<div class="cartao">${p.figura}</div>` : p.fi
 </div>
 ${p.fim ? `<div class="fim"><div class="w"><h2>${p.fim[0]}</h2><p>${p.fim[1]}</p><a class="bt${p.slug === 'planos' ? ' s' : ''}" href="${faz}">${p.cta}</a></div></div>` : ''}</main>
 <footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', [...LER, ...MAIS], `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${ASSINA}. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
-${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA}<script>(function(){var m=document.querySelector(".mn"),s=m.firstElementChild;document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;s.focus()}});document.addEventListener("click",function(e){if(!m.contains(e.target))m.open=false})})()</script>${p.script || p.corpo.includes('class="cob"') ? `<script>${p.script || DATAS}</script>` : ''}
+${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA(p.passo)}<script>(function(){var m=document.querySelector(".mn"),s=m.firstElementChild;document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;s.focus()}});document.addEventListener("click",function(e){if(!m.contains(e.target))m.open=false})})()</script>${p.script || p.corpo.includes('class="cob"') ? `<script>${p.script || DATAS}</script>` : ''}
 </body>
 </html>
 `.replace(/\n{2,}/g, '\n');
@@ -126,6 +126,16 @@ fs.writeFileSync(`${S}/llms.txt`, `# ${MARCA}
 
 - [Início](${HOST}/): fazer o mapa astral grátis
 ${LS.filter(p => !p.fora).map(p => `- [${p.nome}](${url(p.slug)}): ${p.descricao}`).join('\n')}
+
+## Conexão com o Muse
+
+- O que é: servidor MCP somente leitura, para a pessoa ler o próprio céu dentro do Muse, o assistente da Meta. Está em teste, por convite. O mapaastral.live não tem parceria com a Meta.
+- Endereço: ${CONEXAO}
+- Entrada: OAuth com PKCE ou chave. A pessoa autoriza no mapaastral.live e desliga quando quiser, em Ajustes.
+- Ferramentas: ceu_do_dia, meu_ceu, meu_dia e minhas_datas. Nenhuma escreve ou muda dado.
+- Conectar é grátis. O dia pessoal fica aberto por 7 dias, com o tema, as áreas marcadas, a janela dourada e as 4 próximas datas-chave. A continuidade e a leitura completa fazem parte do plano.
+- Data, hora e cidade de nascimento não são enviadas.
+- Como conectar: ${url('muse')}
 
 ## Canais oficiais
 
