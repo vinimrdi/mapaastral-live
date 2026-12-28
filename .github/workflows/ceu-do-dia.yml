@@ -1,23 +1,35 @@
 name: Céu do dia
 on:
   schedule:
-    - cron: '7 3 * * *' # 00:07 em Brasília
-    # O GitHub atrasa ou pula horários. Os reforços só publicam se o dia ainda não virou no site.
-    - cron: '41 3 * * *' # 00:41
+    # O GitHub atrasa horários por horas. Por isso a tarefa é chamada antes da meia-noite de Brasília e espera o dia virar.
+    - cron: '11 22 * * *' # 19:11
+    - cron: '29 23 * * *' # 20:29
+    - cron: '47 0 * * *' # 21:47
+    # Reforços: só publicam se o dia ainda não virou no site.
+    - cron: '7 3 * * *' # 00:07
     - cron: '23 4 * * *' # 01:23
-    - cron: '53 5 * * *' # 02:53
     - cron: '37 8 * * *' # 05:37
   workflow_dispatch:
 permissions:
   contents: write
   pages: write
-concurrency: ceu-do-dia
+concurrency: ceu-do-dia-${{ github.event_name }}
 jobs:
   atualiza:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 330
     steps:
+      - name: Espera a meia-noite de Brasília
+        if: github.event_name == 'schedule'
+        run: |
+          h=$(TZ=America/Sao_Paulo date +%-H)
+          if [ "$h" -ge 19 ]; then
+            s=$(( $(TZ=America/Sao_Paulo date -d 'tomorrow 00:01' +%s) - $(date +%s) ))
+            echo "Faltam $s segundos."; sleep "$s"
+          fi
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
