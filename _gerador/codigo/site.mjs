@@ -2,7 +2,7 @@
 // dist/site e o que sobe para o dominio. dist/publicas e a copia que abre dentro do prototipo.
 import fs from 'fs';
 import { assinatura } from './src/marca.js';
-import { HOST, MARCA, DESCRICAO, PERFIS, EMPRESA, MUDOU, LUNAR, AVISO } from './site/dados.mjs';
+import { HOST, MARCA, DESCRICAO, PERFIS, EMPRESA, ASSINA, MUDOU, LUNAR, AVISO } from './site/dados.mjs';
 import { paginas, INICIO, DATAS } from './site/paginas.mjs';
 import { iso } from './site/ceu.mjs';
 import { P, rs } from './src/precos.js';
@@ -11,7 +11,7 @@ const data = /^\d{4}-\d\d-\d\d$/.test(process.argv[2] || '') ? process.argv[2] :
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), url = s => `${HOST}/${s ? s + '/' : ''}`;
 
 /* ---------- dados estruturados ---------- */
-const ORG = { '@type': 'Organization', '@id': `${HOST}/#marca`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, logo: { '@type': 'ImageObject', url: `${HOST}/icone-512.png`, width: 512, height: 512 }, sameAs: PERFIS, ...(EMPRESA.razao && { legalName: EMPRESA.razao }), ...(EMPRESA.cnpj && { taxID: EMPRESA.cnpj }), ...(EMPRESA.email && { email: EMPRESA.email }) };
+const ORG = { '@type': 'Organization', '@id': `${HOST}/#marca`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, logo: { '@type': 'ImageObject', url: `${HOST}/icone-512.png`, width: 512, height: 512 }, sameAs: PERFIS, ...(EMPRESA.razao && { legalName: EMPRESA.razao }), taxID: EMPRESA.cnpj, address: { '@type': 'PostalAddress', addressLocality: EMPRESA.cidade, addressRegion: EMPRESA.uf, addressCountry: EMPRESA.pais }, ...(EMPRESA.email && { email: EMPRESA.email }) };
 const SITE = { '@type': 'WebSite', '@id': `${HOST}/#site`, url: `${HOST}/`, name: MARCA, inLanguage: 'pt-BR', publisher: { '@id': ORG['@id'] } };
 const APP = { '@type': 'WebApplication', '@id': `${HOST}/#painel`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web', inLanguage: 'pt-BR', offers: [['Mapa astral, tema do dia e visão geral do calendário', 0, ''], ['Calendário do seu céu, por mês. 7 dias grátis no começo', P.mes, 'planos'], ['Calendário do seu céu, por ano. 7 dias grátis no começo', P.ano, 'planos'], ['Retrato inteiro, mapa em PDF e comparação completa com uma pessoa', P.avsin, 'planos']].map(([name, v, s]) => ({ '@type': 'Offer', name, price: v.toFixed(2), priceCurrency: 'BRL', url: url(s) })), publisher: { '@id': ORG['@id'] } };
 const ld = g => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>`;
@@ -58,7 +58,7 @@ ${schema}
 ${p.figura.startsWith('<table') ? `<div class="cartao">${p.figura}</div>` : p.figura}</div>${p.corpo.trim()}
 </div>
 ${p.fim ? `<div class="fim"><div class="w"><h2>${p.fim[0]}</h2><p>${p.fim[1]}</p><a class="bt${p.slug === 'planos' ? ' s' : ''}" href="${faz}">${p.cta}</a></div></div>` : ''}</main>
-<footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', [...LER, ...MAIS], `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${[EMPRESA.razao, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(', ')}. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
+<footer><div class="w"><nav aria-label="Rodapé">${grupo('Conhecer', [...LER, ...MAIS], `<a href="${casa}">Início</a>`)}${grupo('Sua assinatura', [...ASS, ...SAI])}${grupo('Ajuda e regras', REG, `<a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>`)}</nav><p>${ASSINA}. Página atualizada em <time datetime="${mudou}">${mudou.split('-').reverse().join('/')}</time>.</p></div></footer>
 ${dentro ? `<script>document.addEventListener("click",function(e){var a=e.target.closest("a"),h=a&&a.getAttribute("href");if(h==="#fazer"||h==="#inicio"){e.preventDefault();parent.postMessage({site:h.slice(1)},"*")}});parent.postMessage({site:"abriu",slug:"${p.slug}"},"*")</script>` : CONTA}<script>(function(){var m=document.querySelector(".mn"),s=m.firstElementChild;document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;s.focus()}});document.addEventListener("click",function(e){if(!m.contains(e.target))m.open=false})})()</script>${p.script || p.corpo.includes('class="cob"') ? `<script>${p.script || DATAS}</script>` : ''}
 </body>
 </html>
@@ -117,7 +117,7 @@ fs.writeFileSync(`${S}/llms.txt`, `# ${MARCA}
 - O mapa, uma parte do retrato, o tema do dia com a melhor janela, a visão geral do calendário e as 4 próximas datas-chave são grátis e não pedem conta.
 - Planos com 7 dias grátis: depois, ${rs(P.mes)} por mês, com a leitura completa de cada dia, todas as datas-chave, o retrato inteiro e a comparação completa, ou ${rs(P.ano)} por ano, que também inclui o mapa em PDF. Renovam sozinhos até a pessoa cancelar.
 - Compra única de ${rs(P.avsin)}, sem teste e sem renovação: retrato inteiro, mapa em PDF e comparação completa com uma pessoa.
-- Suporte: ${EMPRESA.email}. Quem vende: ${EMPRESA.razao}.
+- Suporte: ${EMPRESA.email}. Quem vende: ${ASSINA}.
 - Aceita quem não sabe a hora em que nasceu. Nesse caso, Ascendente e casas ficam em aberto. O site não estima a hora.
 - Cobre cidades do Brasil. O fuso e o horário de verão da época entram no cálculo.
 - Lia, usada nos exemplos, é uma pessoa inventada.

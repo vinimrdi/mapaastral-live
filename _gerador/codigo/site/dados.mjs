@@ -7,10 +7,12 @@ export const DESCRICAO = 'Mapa astral, leitura do dia e calendário pessoal em p
 // Perfis oficiais. So entra endereco que existe e e da marca.
 export const PERFIS = ['https://www.instagram.com/mapaastral.live/', 'https://www.tiktok.com/@mapaastral.live'];
 // Quem responde pelo site: aparece em /metodo/ e /privacidade/. Campo null ainda nao foi informado: nao inventar. So o que esta preenchido vai para a pagina.
-// CNPJ e cidade entram nas paginas quando preenchidos.
-export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Planner Inteligência Digital Ltda', cnpj: null, cidade: null, email: 'contato@mapaastral.live' };
+// Dados mandados por ele em 28/12/2026.
+export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Planner Inteligência Digital Ltda', cnpj: '63.228.958/0001-54', cidade: 'Niterói', uf: 'RJ', pais: 'BR', email: 'contato@mapaastral.live' };
+// A mesma linha em todo rodape, no aplicativo e no llms.txt. Sem rua nem telefone, por ordem do Vinicius.
+export const ASSINA = `${EMPRESA.razao}, CNPJ ${EMPRESA.cnpj}, ${EMPRESA.cidade}/${EMPRESA.uf}`;
 // Dia em que o texto de cada pagina mudou de verdade. Nao mexa se so o visual mudou.
-export const MUDOU = { inicio: '2026-12-27', 'mapa-astral': '2026-12-27', ascendente: '2026-12-27', sinastria: '2026-12-27', 'calendario-lunar-2027': '2026-12-28', 'calendario-astrologico-pessoal': '2026-12-28', metodo: '2026-12-28', privacidade: '2026-12-26', planos: '2026-12-28', termos: '2026-12-28', cancelamento: '2026-12-28', 'proxima-lua': '2026-12-28' };
+export const MUDOU = { inicio: '2026-12-27', 'mapa-astral': '2026-12-27', ascendente: '2026-12-27', sinastria: '2026-12-28', 'calendario-lunar-2027': '2026-12-28', 'calendario-astrologico-pessoal': '2026-12-28', metodo: '2026-12-28', privacidade: '2026-12-28', planos: '2026-12-28', termos: '2026-12-28', cancelamento: '2026-12-28', 'proxima-lua': '2026-12-28' };
 export const ANO = 2027;
 
 export const LUNAR = `calendario-lunar-${ANO}`;
