@@ -4,6 +4,8 @@ Aprovado por inteiro pelo Vinicius em 27/12/2026, 18h26. Cinco capas, 29 Stories
 
 **Situação em 27/12/2026: foto de perfil clara aplicada no Instagram e no TikTok (relato do Vinicius, 19h04). Nenhum Story publicado, nenhum destaque criado.** Só marcar como feito o que aparecer no perfil.
 
+**Tudo em um arquivo:** [baixar os 29 Stories, as 5 capas e o guia em PDF](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/destaques-29-stories.zip) (ZIP, 10 MB, pastas na ordem de publicação).
+
 ## Regras
 
 - Nenhum Story fica fora de destaque. Cada conjunto sai inteiro, e o destaque dele é criado logo em seguida, com os Stories ainda no ar.
