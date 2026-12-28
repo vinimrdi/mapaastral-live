@@ -6,6 +6,8 @@ Aprovado por inteiro pelo Vinicius em 27/12/2026, 18h26. Cinco capas, 29 Stories
 
 **Tudo em um arquivo:** [baixar os 29 Stories, as 5 capas e o guia em PDF](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/destaques-29-stories.zip) (ZIP, 10 MB, pastas na ordem de publicação).
 
+**Auditoria de 28/12/2026:** os 29 Stories foram comparados com o site no ar (versão 5.6). Oito mudaram: Planos 1, 2, 3, 4 e 6, Comece aqui 5, Seu mapa 5 e 6. Quem baixou o ZIP antes das 15h15 deve baixar de novo.
+
 ## Regras
 
 - Nenhum Story fica fora de destaque. Cada conjunto sai inteiro, e o destaque dele é criado logo em seguida, com os Stories ainda no ar.
@@ -36,18 +38,18 @@ Em cada dia:
 [Pacote do dia](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/5-planos.zip), 6 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/00-capa.jpg)
 
 1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/01.jpg) O mapa é grátis. O ano, você escolhe.
-   - Texto alternativo: Preços: R$ 0, mapa e leitura de hoje, sem prazo. R$ 29 por mês, com 7 dias grátis. R$ 179 por ano, com 7 dias grátis. R$ 39 uma vez, sem renovação.
+   - Texto alternativo: Preços: R$ 0, mapa e tema do dia, sem prazo. R$ 29 por mês, com 7 dias grátis. R$ 179 por ano, com 7 dias grátis. R$ 39 uma vez, sem renovação.
 2. [02.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/02.jpg) Por ano
-   - Texto alternativo: Plano por ano: R$ 179, depois de 7 dias grátis. Sai a R$ 14,92 por mês. Inclui a leitura de cada dia por 12 meses, a comparação com quem você quiser e o mapa em PDF.
+   - Texto alternativo: Plano por ano: R$ 179, depois de 7 dias grátis. Sai a R$ 14,92 por mês. Inclui a leitura de cada dia por 12 meses, o retrato inteiro, a comparação com quem você quiser e o mapa em PDF.
 3. [03.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/03.jpg) Por mês
-   - Texto alternativo: Plano por mês: R$ 29, depois de 7 dias grátis. Inclui a leitura de cada dia, por 12 meses à frente, e a comparação com quem você quiser. Não inclui o PDF.
+   - Texto alternativo: Plano por mês: R$ 29, depois de 7 dias grátis. Inclui a leitura de cada dia, por 12 meses à frente, o retrato inteiro e a comparação com quem você quiser. Não inclui o PDF.
 4. [04.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/04.jpg) Uma vez só
-   - Texto alternativo: Compra única: R$ 39, no Pix ou no cartão, sem renovação. Inclui o mapa em PDF e a leitura completa com uma pessoa. Não inclui a leitura dos dias.
+   - Texto alternativo: Compra única: R$ 39, no Pix ou no cartão, sem renovação. Inclui o retrato inteiro, o mapa em PDF e a leitura completa com uma pessoa. Não inclui a leitura dos dias.
 5. [05.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/05.jpg) Sete dias para conhecer
    - Texto alternativo: Hoje: R$ 0, com cartão cadastrado. Até o sétimo dia: R$ 0, e quem cancela antes da cobrança não paga nada. Depois: R$ 29 por mês ou R$ 179 por ano, com renovação no cartão.
 6. [06.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/06.jpg) Cancelar leva cerca de um minuto
    - **Figurinha.** Link: https://mapaastral.live/planos/, com o texto Ver os planos
-   - Texto alternativo: Para cancelar, abra Conta no site e toque em Cancelar assinatura. Sem multa. Você usa até o fim do período e tem 7 dias, depois da primeira cobrança, para pedir o valor de volta.
+   - Texto alternativo: Para cancelar, abra Ajustes no site e toque em Cancelar assinatura. Sem multa. Você usa até o fim do período e tem 7 dias, depois da primeira cobrança, para pedir o valor de volta.
 
 ### ter 29/12, 20:00: Amor
 
@@ -102,7 +104,7 @@ Em cada dia:
 5. [05.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/2-seu-mapa/05.jpg) O seu ano, dia a dia
    - Texto alternativo: Calendário de 14 a 31 de março de 2027 no mapa de exemplo da Lia, com cinco dias marcados por área.
 6. [06.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/2-seu-mapa/06.jpg) E hoje, o que o céu abre para você?
-   - **Figurinha.** Link: https://mapaastral.live, com o texto Ver a minha leitura
+   - **Figurinha.** Link: https://mapaastral.live, com o texto Ver o meu dia
    - Texto alternativo: Leitura de exemplo: janela dourada das 16h06 às 18h06, na área do trabalho.
 
 ### sex 1/1, 20:00: Comece aqui
@@ -120,7 +122,7 @@ Em cada dia:
    - Texto alternativo: Um círculo de vinte e quatro horas, com a hora do nascimento em aberto.
 5. [05.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/1-comece-aqui/05.jpg) O que já é seu, sem pagar
    - **Figurinha.** Link: https://mapaastral.live, com o texto Fazer meu mapa grátis
-   - Texto alternativo: O que é grátis: mapa em 3D e retrato, leitura de hoje, datas marcadas do ano e o primeiro contato com outro mapa.
+   - Texto alternativo: O que é grátis: mapa em 3D e parte do retrato, tema de hoje e janela dourada, as 4 próximas datas-chave e o primeiro contato com outro mapa.
 
 ## Quando trocar
 
