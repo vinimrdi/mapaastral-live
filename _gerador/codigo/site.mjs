@@ -136,6 +136,7 @@ ${LS.filter(p => !p.fora).map(p => `- [${p.nome}](${url(p.slug)}): ${p.descricao
 - Ferramentas: ceu_do_dia, meu_ceu, meu_dia e minhas_datas. Nenhuma escreve ou muda dado.
 - Conectar é grátis. O dia pessoal fica aberto por 7 dias, com o tema, as áreas marcadas, a janela dourada e as 4 próximas datas-chave. A continuidade e a leitura completa fazem parte do plano.
 - Data, hora e cidade de nascimento não são enviadas.
+- Todo pedido precisa do cabeçalho User-Agent com um nome próprio, como mapaastral-conector/1.0. Sem ele, a rede do servidor pode recusar com erro 403.
 - Como conectar: ${url('muse')}
 
 ## Canais oficiais
