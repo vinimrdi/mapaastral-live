@@ -20,7 +20,7 @@ No TikTok, usar "Add sound" antes de agendar; depois não dá para incluir. No I
 
 Ouvir a faixa inteira antes. Se tiver voz, trocar. O som não entra na legenda como promessa de cura ou saúde. Os Reels já prontos mantêm o som original.
 
-**TikTok recusou às 17h06** com "You can only schedule up to 30 posts", com 50 agendados na lista (24 vídeos e 26 fotos). A regra exata não está provada. Uma tentativa em 28/12, depois das 17h10, com o derivado de 2/1. Se recusar, a primeira vaga deve abrir em 1/1, depois das 18:00: primeiro as 5 legendas a refazer, com Touro 4/1 na frente, depois os derivados por data.
+**TikTok recusou às 17h06** com "You can only schedule up to 30 posts", com 50 agendados na lista (24 vídeos e 26 fotos). A regra exata não está provada. Uma tentativa em 28/12, depois das 17h10, com Touro 4/1 e a legenda certa. Se recusar, a primeira vaga deve abrir em 1/1, depois das 18:00: primeiro as 5 legendas a refazer, com Touro 4/1 na frente, depois os derivados por data.
 
 **Carrossel do ano no TikTok:** certo na lista às 16h41, uma vez só, 27/12, 21:00. Não enviar de novo.
 
