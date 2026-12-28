@@ -12,7 +12,7 @@ export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Pla
 // A mesma linha em todo rodape, no aplicativo e no llms.txt. Sem rua nem telefone, por ordem do Vinicius.
 export const ASSINA = `${EMPRESA.razao}, CNPJ ${EMPRESA.cnpj}, ${EMPRESA.cidade}/${EMPRESA.uf}`;
 // Dia em que o texto de cada pagina mudou de verdade. Nao mexa se so o visual mudou.
-export const MUDOU = { inicio: '2026-12-27', 'mapa-astral': '2026-12-27', ascendente: '2026-12-27', sinastria: '2026-12-28', 'calendario-lunar-2027': '2026-12-28', 'calendario-astrologico-pessoal': '2026-12-28', metodo: '2026-12-28', privacidade: '2026-12-28', planos: '2026-12-28', termos: '2026-12-28', cancelamento: '2026-12-28', 'proxima-lua': '2026-12-28' };
+export const MUDOU = { inicio: '2026-12-28', 'mapa-astral': '2026-12-28', ascendente: '2026-12-27', sinastria: '2026-12-28', 'calendario-lunar-2027': '2026-12-28', 'calendario-astrologico-pessoal': '2026-12-28', metodo: '2026-12-28', privacidade: '2026-12-28', planos: '2026-12-28', termos: '2026-12-28', cancelamento: '2026-12-28', 'proxima-lua': '2026-12-28' };
 export const ANO = 2027;
 
 export const LUNAR = `calendario-lunar-${ANO}`;

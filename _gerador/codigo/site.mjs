@@ -13,7 +13,7 @@ const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 /* ---------- dados estruturados ---------- */
 const ORG = { '@type': 'Organization', '@id': `${HOST}/#marca`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, logo: { '@type': 'ImageObject', url: `${HOST}/icone-512.png`, width: 512, height: 512 }, sameAs: PERFIS, ...(EMPRESA.razao && { legalName: EMPRESA.razao }), taxID: EMPRESA.cnpj, address: { '@type': 'PostalAddress', addressLocality: EMPRESA.cidade, addressRegion: EMPRESA.uf, addressCountry: EMPRESA.pais }, ...(EMPRESA.email && { email: EMPRESA.email }) };
 const SITE = { '@type': 'WebSite', '@id': `${HOST}/#site`, url: `${HOST}/`, name: MARCA, inLanguage: 'pt-BR', publisher: { '@id': ORG['@id'] } };
-const APP = { '@type': 'WebApplication', '@id': `${HOST}/#painel`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web', inLanguage: 'pt-BR', offers: [['Mapa astral, tema do dia e visão geral do calendário', 0, ''], ['Calendário do seu céu, por mês. 7 dias grátis no começo', P.mes, 'planos'], ['Calendário do seu céu, por ano. 7 dias grátis no começo', P.ano, 'planos'], ['Retrato inteiro, mapa em PDF e comparação completa com uma pessoa', P.avsin, 'planos']].map(([name, v, s]) => ({ '@type': 'Offer', name, price: v.toFixed(2), priceCurrency: 'BRL', url: url(s) })), publisher: { '@id': ORG['@id'] } };
+const APP = { '@type': 'WebApplication', '@id': `${HOST}/#painel`, name: MARCA, url: `${HOST}/`, description: DESCRICAO, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web', inLanguage: 'pt-BR', offers: [['Mapa astral, tema do dia e calendário do mês', 0, ''], ['Calendário do seu céu, por mês. 7 dias grátis no começo', P.mes, 'planos'], ['Calendário do seu céu, por ano. 7 dias grátis no começo', P.ano, 'planos'], ['Retrato inteiro, mapa em PDF e comparação completa com uma pessoa', P.avsin, 'planos']].map(([name, v, s]) => ({ '@type': 'Offer', name, price: v.toFixed(2), priceCurrency: 'BRL', url: url(s) })), publisher: { '@id': ORG['@id'] } };
 const ld = g => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>`;
 
 const cabeca = ({ titulo, descricao, slug, img, alt, fora }) => `<title>${esc(titulo)}</title>
@@ -114,7 +114,7 @@ fs.writeFileSync(`${S}/llms.txt`, `# ${MARCA}
 
 > ${DESCRICAO} Funciona no navegador, sem instalar.
 
-- O mapa, uma parte do retrato, o tema do dia com a melhor janela, a visão geral do calendário e as 4 próximas datas-chave são grátis e não pedem conta.
+- O mapa, uma parte do retrato, o tema do dia com a janela dourada, as marcas do mês no calendário e as 4 próximas datas-chave são grátis e não pedem conta.
 - Planos com 7 dias grátis: depois, ${rs(P.mes)} por mês, com a leitura completa de cada dia, todas as datas-chave, o retrato inteiro e a comparação completa, ou ${rs(P.ano)} por ano, que também inclui o mapa em PDF. Renovam sozinhos até a pessoa cancelar.
 - Compra única de ${rs(P.avsin)}, sem teste e sem renovação: retrato inteiro, mapa em PDF e comparação completa com uma pessoa.
 - Suporte: ${EMPRESA.email}. Quem vende: ${ASSINA}.
