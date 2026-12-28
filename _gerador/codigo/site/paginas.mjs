@@ -49,7 +49,7 @@ const planos = u => ({
   slug: 'planos', nome: 'Planos', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', acao: '',
   titulo: 'Planos e preços do mapaastral.live: 7 dias grátis',
   descricao: `Leia cada dia do seu calendário astrológico. 7 dias grátis, depois ${rs(PRECO.mes)} por mês ou ${rs(PRECO.ano)} por ano. Ou ${rs(PRECO.avsin)} uma vez, pelo retrato inteiro, o PDF e uma comparação.`,
-  h1: 'Seu céu, todos os dias, pelo ano inteiro.',
+  h1: 'Seu mapa astral diário, com a leitura de cada dia.',
   resposta: 'O mapa e o tema do dia são grátis. O plano abre a leitura completa de cada dia, o retrato inteiro e a comparação completa com outras pessoas.',
   figura: '',
   corpo: `
@@ -398,10 +398,10 @@ if(s){x.textContent="Conferindo a sua compra.";pede({s:s,tipo:p||"mes"}).then(fu
 // Ate a prova com um Muse de verdade, a pagina diz que esta em teste, por convite.
 const PERGUNTAS = `<h2>O que dá para perguntar</h2>${tabela(['Você pergunta', 'O Muse lê aqui'], [['Como está o meu dia?', 'O tema, as áreas marcadas e a janela dourada'], ['Qual é a minha Lua?', 'Sol, Lua e Ascendente, com uma frase'], ['Que datas vêm aí?', 'Suas próximas datas-chave, com o motivo'], ['Como está o céu hoje?', 'Fase e signo da Lua, e o que está retrógrado']])}`;
 const muse = u => ({
-  slug: 'muse', nome: 'Seu céu no Muse', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', passo: 'muse-pagina',
-  titulo: 'Seu céu no seu Muse: mapa astral no assistente da Meta',
+  slug: 'muse', nome: 'Seu mapa astral no Muse', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', passo: 'muse-pagina',
+  titulo: 'Seu mapa astral no Muse: conexão com o assistente da Meta',
   descricao: 'Conecte o seu mapa astral ao Muse e pergunte como está o seu dia. Conectar é grátis, sem enviar data, hora nem cidade de nascimento. Em teste, por convite.',
-  h1: 'Seu céu no seu Muse',
+  h1: 'Seu mapa astral no Muse',
   resposta: 'Pergunte ao Muse como está o seu dia. Ele responde com o seu mapa: o tema, a janela dourada e as próximas datas-chave.',
   cta: 'Fazer meu mapa grátis', selo: SELO, mini: 'O Muse é da Meta. O mapaastral.live não tem parceria com a Meta.',
   acao: `<div class="acs"><a class="bt" href="/#muse">Conectar o meu Muse</a><a class="bt s" href="mailto:${EMPRESA.email}?subject=${encodeURIComponent('Convite para testar no Muse')}">Pedir um convite</a></div>`,
@@ -444,4 +444,4 @@ const privacidade = u => ({
 });
 
 export const paginas = (u, data) => [mapaAstral(u), ascendente(u), luaHoje(u, data), calendario(u), calendarioLunar(u), sinastria(u), diario(u, data), proximaLua(u, data), metodo(u), planos(u), termos(u), cancelamento(u), privacidade(u), obrigado(u), muse(u)];
-export const INICIO = { titulo: 'Mapa astral grátis online, sem cadastro', descricao: 'Faça seu mapa astral grátis em três passos, sem cadastro e mesmo sem a hora de nascimento. Veja Sol, Lua e Ascendente em 3D e os dias marcados do seu ano.' };
+export const INICIO = { titulo: 'Seu mapa astral diário grátis, sem cadastro', descricao: 'Seu mapa astral diário reúne Sol, Lua e Ascendente e mostra, no calendário, os dias em que o céu toca o seu mapa. Faça em três passos, sem cadastro e mesmo sem a hora de nascimento. A partir de R$ 29/mês, com 7 dias grátis.' };
