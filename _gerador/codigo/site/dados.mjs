@@ -2,7 +2,7 @@
 export const HOST = 'https://mapaastral.live';
 export const MARCA = 'mapaastral.live';
 // Frase publica do produto. A mesma em toda pagina que a usa.
-export const FRASE = 'Seu céu, dia por dia, com o motivo de cada um.';
+export const FRASE = 'Seu mapa astral diário, com o motivo de cada leitura.';
 export const DESCRICAO = 'Mapa astral, leitura do dia e calendário pessoal em português do Brasil, feitos do mapa de cada pessoa.';
 // Perfis oficiais. So entra endereco que existe e e da marca.
 export const PERFIS = ['https://www.instagram.com/mapaastral.live/', 'https://www.tiktok.com/@mapaastral.live'];
