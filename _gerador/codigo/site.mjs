@@ -71,6 +71,7 @@ const LS = paginas(s => `/${s}/`, data), LD = paginas(s => s + '.html', data);
 for (const p of LS) { fs.mkdirSync(`${S}/${p.slug}`); fs.writeFileSync(`${S}/${p.slug}/index.html`, pagina(p, LS, false)); if (!p.img) fs.copyFileSync(`../marca/link-${p.slug}.jpg`, `${S}/og/${p.slug}.jpg`); }
 for (const p of LD) { fs.writeFileSync(`${D}/${p.slug}.html`, pagina(p, LD, true)); if (!p.img) fs.copyFileSync(`../marca/link-${p.slug}.jpg`, `${D}/og/${p.slug}.jpg`); }
 for (const d of [S, D]) {
+  fs.cpSync('site/sons', d + '/sons', { recursive: true }); // trilhas do Stories, prontas em AAC
   fs.copyFileSync('site/licencas.txt', d + '/licencas.txt'); fs.copyFileSync('site/estilo.css', d + '/estilo.css'); fs.copyFileSync('../marca/link-marca.jpg', d + '/og/inicio.jpg'); fs.copyFileSync('../marca/link-convite.jpg', d + '/og/convite.jpg');
   for (const f of ['titulo-livre', 'texto', 'dado']) fs.copyFileSync(`dados/fontes/${f}.woff2`, `${d}/fontes/${f}.woff2`);
   for (const f of ['favicon.ico', 'favicon.svg', 'icone-180.png', 'icone-192.png', 'icone-512.png', 'icone-android-512.png']) fs.copyFileSync('../marca/' + f, `${d}/${f}`);
