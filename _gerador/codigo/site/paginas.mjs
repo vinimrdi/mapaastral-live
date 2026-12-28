@@ -2,6 +2,7 @@
 import { SIG, AST } from '../src/glifos.js';
 import * as C from './ceu.mjs';
 import { ANO, LUNAR, EMPRESA, ASSINA, FRASE, MUDOU, CONEXAO, HOST } from './dados.mjs';
+import { conversa, faixaMuse, SELO } from './conversa.mjs';
 import { ORBE } from '../src/metodo/calendario.js';
 import { P as PRECO, rs, LINKS, PEDIDO, pedido } from '../src/precos.js';
 // So o que ja foi informado. O que falta fica de fora, sem lugar vazio na pagina.
@@ -53,6 +54,7 @@ const planos = u => ({
   figura: '',
   corpo: `
 <section id="ofertas" style="border:0;padding-top:0">${oferta(u)}</section>
+<section>${faixaMuse({ href: u('muse'), extra: 'Escolha o plano pelo que já está aberto: a conexão ainda depende de convite.' })}</section>
 <section><h2>O que vem em cada um</h2>${tabela(['O que você tem', 'Grátis', 'Por mês', 'Por ano', 'Uma vez só'], [
     ['Mapa astral em 3D', 'Sim', 'Sim', 'Sim', 'Sim'],
     ['Retrato', 'Uma parte', 'Inteiro', 'Inteiro', 'Inteiro'],
@@ -62,7 +64,6 @@ const planos = u => ({
     ['Comparação com outras pessoas', 'O primeiro contato', 'Sem limite', 'Sem limite', 'Uma pessoa'],
     ['Mapa em PDF', 'Não', 'Não', 'Sim', 'Sim'],
     ['Seu céu no Muse, em teste', 'O dia pessoal por 7 dias', 'Leitura completa', 'Leitura completa', 'O dia pessoal por 7 dias']])}</section>
-<section><div class="tx"><h2>Seu céu no seu Muse</h2><p>Conectar o mapa ao Muse, o assistente da Meta, é grátis. O dia pessoal fica aberto ali por 7 dias. Quem tem o plano por mês ou por ano continua, com a leitura completa. A conexão está em teste, por convite. <a href="${u('muse')}">Veja como funciona</a>.</p></div></section>
 <section><div class="tx"><h2>Perguntas comuns</h2><dl class="f"><div><dt>Como cancelo?</dt><dd>No aplicativo, abra Ajustes e toque em Cancelar assinatura. Se preferir, use a <a href="${u('cancelamento')}">página de cancelamento</a>, com o pedido já escrito. Você usa até o fim do teste ou do período pago. Depois, o que é grátis continua aberto.</dd></div><div><dt>E se eu me arrepender?</dt><dd>Você tem 7 dias para pedir tudo de volta: contados da primeira cobrança, nos planos, ou da compra, na compra única. O pedido pronto está na <a href="${u('cancelamento')}#devolucao">página de cancelamento</a>.</dd></div><div><dt>Como recebo o que comprei?</dt><dd>Volte para o site depois de pagar: o acesso abre sozinho, no ponto em que você parou. Se não abrir, <a href="/obrigado/">use o e-mail da compra</a>. Os dias, a comparação e o PDF ficam no próprio site. Nada chega pelo correio.</dd></div><div><dt>Funciona em outro aparelho?</dt><dd>Sim, em até cinco. Abra o acesso com o mesmo e-mail. O seu mapa fica guardado em cada aparelho, então faça o mapa de novo no aparelho novo.</dd></div></dl></div></section>`,
   cta: 'Fazer meu mapa grátis', mini: '',
   script: DATAS,
@@ -395,17 +396,20 @@ if(s){x.textContent="Conferindo a sua compra.";pede({s:s,tipo:p||"mes"}).then(fu
 /* ---------- muse ---------- */
 // "Muse" entra so como nome, em texto, para dizer com o que a conexao funciona. Sem logo, sem dizer ou sugerir parceria.
 // Ate a prova com um Muse de verdade, a pagina diz que esta em teste, por convite.
+const PERGUNTAS = `<h2>O que dá para perguntar</h2>${tabela(['Você pergunta', 'O Muse lê aqui'], [['Como está o meu dia?', 'O tema, as áreas marcadas e a janela dourada'], ['Qual é a minha Lua?', 'Sol, Lua e Ascendente, com uma frase'], ['Que datas vêm aí?', 'Suas próximas datas-chave, com o motivo'], ['Como está o céu hoje?', 'Fase e signo da Lua, e o que está retrógrado']])}`;
 const muse = u => ({
   slug: 'muse', nome: 'Seu céu no Muse', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', passo: 'muse-pagina',
   titulo: 'Seu céu no seu Muse: mapa astral no assistente da Meta',
   descricao: 'Conecte o seu mapa astral ao Muse e pergunte como está o seu dia. Conectar é grátis, sem enviar data, hora nem cidade de nascimento. Em teste, por convite.',
   h1: 'Seu céu no seu Muse',
   resposta: 'Pergunte ao Muse como está o seu dia. Ele responde com o seu mapa: o tema, a janela dourada e as próximas datas-chave.',
-  cta: 'Fazer meu mapa grátis', mini: 'A conexão está em teste, por convite. O Muse é da Meta. O mapaastral.live não tem parceria com a Meta.',
+  cta: 'Fazer meu mapa grátis', selo: SELO, mini: 'O Muse é da Meta. O mapaastral.live não tem parceria com a Meta.',
+  acao: `<div class="acs"><a class="bt" href="/?de=seo#fazer">Fazer meu mapa grátis</a><a class="bt s" href="mailto:${EMPRESA.email}?subject=${encodeURIComponent('Convite para testar no Muse')}">Pedir um convite</a></div>`,
   sobre: { '@type': 'WebAPI', '@id': `${HOST}/muse/#conexao`, name: 'Conexão do mapaastral.live com assistentes', description: 'Servidor MCP somente leitura. A pessoa autoriza no site e desliga quando quiser. Em teste, por convite.', documentation: `${HOST}/muse/`, url: CONEXAO, termsOfService: `${HOST}/termos/` },
-  figura: tabela(['Você pergunta', 'O Muse lê aqui'], [['Como está o meu dia?', 'O tema, as áreas marcadas e a janela dourada'], ['Qual é a minha Lua?', 'Sol, Lua e Ascendente, com uma frase'], ['Que datas vêm aí?', 'Suas próximas datas-chave, com o motivo'], ['Como está o céu hoje?', 'Fase e signo da Lua, e o que está retrógrado']], 'O que dá para perguntar', false),
+  figura: conversa,
   corpo: `
-<section><div class="lado"><div class="tx"><h2>Como conectar</h2><p>Você precisa de um convite e de uma conta no Muse.</p><ol class="ps" style="margin-top:24px"><li><a href="/?de=seo#fazer">Faça o seu mapa</a> no navegador em que você usa o Muse. São três perguntas.</li><li>No Muse, abra Configurações, depois Conectores, e escolha adicionar um conector personalizado.</li><li>Cole este endereço:<blockquote class="n" style="white-space:normal">${CONEXAO}</blockquote></li><li>O Muse abre o mapaastral.live. Leia o que vai ser compartilhado, escreva o convite e toque em Autorizar.</li><li>Volte ao Muse e pergunte: como está o meu dia?</li></ol></div><div class="tx"><h2>Se travar</h2><p>Faça pelo computador, em muse.ai. A Meta libera os conectores aos poucos, e no Android a tela pode pedir dados que você não tem.</p><p>Se o Muse pedir uma chave, crie uma em Ajustes, no mapaastral.live. Cole só no campo de credencial, nunca no meio da conversa.</p><p>Ainda não tem convite? Escreva para ${MAIL}. São poucas vagas nesta fase.</p></div></div></section>
+<section>${PERGUNTAS}</section>
+<section id="conectar"><div class="lado"><div class="tx"><h2>Como conectar</h2><p>Você precisa de um convite e de uma conta no Muse.</p><ol class="ps" style="margin-top:24px"><li><a href="/?de=seo#fazer">Faça o seu mapa</a> no navegador em que você usa o Muse. São três perguntas.</li><li>No Muse, abra Configurações, depois Conectores, e escolha adicionar um conector personalizado.</li><li>Cole este endereço:<blockquote class="n" style="white-space:normal">${CONEXAO}</blockquote></li><li>O Muse abre o mapaastral.live. Leia o que vai ser compartilhado, escreva o convite e toque em Autorizar.</li><li>Volte ao Muse e pergunte: como está o meu dia?</li></ol></div><div class="tx"><h2>Se travar</h2><p>Faça pelo computador, em muse.ai. A Meta libera os conectores aos poucos, e no Android a tela pode pedir dados que você não tem.</p><p>Se o Muse pedir uma chave, crie uma em Ajustes, no mapaastral.live. Cole só no campo de credencial, nunca no meio da conversa.</p><p>Ainda não tem convite? Escreva para ${MAIL}. São poucas vagas nesta fase.</p></div></div></section>
 <section><h2>Conectar é grátis. Continuar é do plano.</h2>${tabela(['No Muse', 'Nos 7 primeiros dias', 'Depois, sem plano', 'Com o plano'], [
     ['Céu geral do dia', 'Sim', 'Sim', 'Sim'],
     ['Sol, Lua e Ascendente', 'Sim', 'Sim', 'Sim'],
