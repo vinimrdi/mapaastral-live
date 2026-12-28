@@ -2,7 +2,7 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé.
 
-**Situação em 28/12/2026, 14h39:** Instagram com 32 na lista, sem repetidos e sem item novo. TikTok: a lista não foi lida, porque a sessão no Chrome tinha caído; no perfil, os 5 posts de 27 e 28/12 estão no ar. Feito: as 12 previsões nas duas redes, os 24 Reels no TikTok e 21 no Instagram, e os 12 posts de signo no TikTok. Não enviar esses de novo.
+**Situação em 28/12/2026, 18h46:** Instagram com 32 na lista, sem repetidos. Todas as Luas de 2027 está no ar no Instagram, com a legenda do guia: não enviar de novo. Peixes 31/12, Touro 4/1 e Virgem 5/1 seguem na arte antiga. Destaques Planos e Amor criados. TikTok: a lista não foi lida, porque a sessão no Chrome está fora; no perfil, 7 posts no ar e os quatro de hoje até 17:30 saíram.
 
 **Luas cheias com nome:** publicadas em 27/12, 16h59, nas duas redes. Não enviar de novo. Legenda corrigida nas duas (lida às 17h37).
 
@@ -34,7 +34,7 @@ Ouvir a faixa inteira antes. Se tiver voz, trocar. O som não entra na legenda c
 
 **Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok não há mais trocas: só 5 legendas a refazer.
 
-**Posts novos, só no Instagram:** primeiro o carrossel Todas as Luas de 2027, logo depois de Peixes, para 28/12, 21:00 (se passar da hora, 29/12, 21:00). Em seguida, Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15. No TikTok, Todas as Luas e janeiro já estão na lista: não enviar de novo. Nenhum deles substitui nada. Os derivados das Luas entram por data de saída, depois das trocas em caso de empate. Imagens e legendas em [LUAS-2027.md](LUAS-2027.md). 
+**Posts novos, só no Instagram:** Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15, logo depois de Peixes. Todas as Luas de 2027 já está no ar nas duas redes.
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
