@@ -158,6 +158,6 @@ for (const [d, para, img, t, x, c] of [['ceu', '/?de=card', 'inicio', ...T0], ['
 fs.writeFileSync(`${S}/404.html`, ponte('/', 'inicio', 'Página não encontrada', 'Volte para o início e faça o seu mapa.').replace(/<script>[\s\S]*?<\/noscript>/, '').replace('<p><a', '<h1>Esta página não existe.</h1><p><a').replace('</p></body>', '</p><p><a href="/planos/">Planos e preços</a></p><p><a href="/obrigado/">Meu acesso</a></p><p><a href="/cancelamento/">Cancelamento</a></p></body>'));
 
 // Cabecalho da pagina inicial: vai no HTML que o servidor entrega em /, nao so no JavaScript.
-fs.writeFileSync('dist/cabecalho-inicio.html', `${cabeca({ ...INICIO, slug: '', img: 'inicio', alt: `Logo do ${MARCA} e a frase: Seu mapa astral diário.` })}\n${icones('/')}\n${ld([ORG, SITE, APP])}\n`);
+fs.writeFileSync('dist/cabecalho-inicio.html', `${cabeca({ ...INICIO, slug: '', img: 'inicio', alt: `Logo do ${MARCA} e a frase: Descubra o seu céu.` })}\n${icones('/')}\n${ld([ORG, SITE, APP])}\n`);
 fs.writeFileSync('src/busca.json', JSON.stringify([{ slug: '', nome: 'Início', titulo: INICIO.titulo, descricao: INICIO.descricao, img: 'inicio' }, ...LS.filter(p => !p.fora).map(p => ({ slug: p.slug, nome: p.nome, titulo: p.titulo, descricao: p.descricao, img: p.img || p.slug }))]));
 console.log(`${LS.length} páginas para ${data}. ${fs.readdirSync(S).length} itens em ${S}`); const falta = Object.keys(EMPRESA).filter(k => !EMPRESA[k]); if (falta.length) console.log(`AVISO: falta informar em site/dados.mjs: ${falta.join(', ')}.`);

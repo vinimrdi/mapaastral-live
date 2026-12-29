@@ -444,4 +444,4 @@ const privacidade = u => ({
 });
 
 export const paginas = (u, data) => [mapaAstral(u), ascendente(u), luaHoje(u, data), calendario(u), calendarioLunar(u), sinastria(u), diario(u, data), proximaLua(u, data), metodo(u), planos(u), termos(u), cancelamento(u), privacidade(u), obrigado(u), muse(u)];
-export const INICIO = { titulo: 'Seu mapa astral diário', descricao: 'Seu mapa astral diário reúne Sol, Lua e Ascendente e mostra, no calendário, os dias em que o céu toca o seu mapa. Sem cadastro. Sem cartão. A partir de R$ 29 por mês, com 7 dias grátis.' };
+export const INICIO = { titulo: 'Seu mapa astral diário grátis, sem cadastro', descricao: 'Seu mapa astral diário reúne Sol, Lua e Ascendente e mostra, no calendário, os dias em que o céu toca o seu mapa. Faça em três passos, sem cadastro e mesmo sem a hora de nascimento. A partir de R$ 29/mês, com 7 dias grátis.' };
