@@ -402,7 +402,7 @@ const muse = u => ({
   titulo: 'Seu mapa astral no Muse: conexão com o assistente da Meta',
   descricao: 'Conecte o seu mapa astral ao Muse e pergunte como está o seu dia. Conectar é grátis, sem enviar data, hora nem cidade de nascimento. Em teste, por convite.',
   h1: 'Seu mapa astral no Muse',
-  resposta: 'Pergunte ao Muse como está o seu dia. Ele responde com o seu mapa: o tema, a janela dourada e as próximas datas-chave.',
+  resposta: 'Pergunte ao Muse como está o seu dia. Ele responde com o seu mapa astral diário: o tema, a janela dourada e as próximas datas-chave.',
   cta: 'Fazer meu mapa grátis', selo: SELO, mini: 'O Muse é da Meta. O mapaastral.live não tem parceria com a Meta.',
   acao: `<div class="acs"><a class="bt" href="/#muse">Conectar o meu Muse</a><a class="bt s" href="mailto:${EMPRESA.email}?subject=${encodeURIComponent('Convite para testar no Muse')}">Pedir um convite</a></div>`,
   sobre: { '@type': 'WebAPI', '@id': `${HOST}/muse/#conexao`, name: 'Conexão do mapaastral.live com assistentes', description: 'Servidor MCP somente leitura. A pessoa autoriza no site e desliga quando quiser. Em teste, por convite.', documentation: `${HOST}/muse/`, url: CONEXAO, termsOfService: `${HOST}/termos/` },
