@@ -7,6 +7,7 @@
 - Arte aprovada pelo Vini em 2/1/2027, 2h08: Capricórnio como padrão e os outros 11 no mesmo padrão.
 - **Imagens trocadas em 2/1/2027, à tarde**, a pedido do Vini (11h04): pessoas mais variadas nos 11 que ainda não saíram. Cena, texto e legenda iguais. Quem baixou antes deve baixar de novo.
 - **Homens redesenhados em 2/1/2027, 12h30**, a pedido do Vini: Sagitário (1, 2, 3, 4, 5 e 7), Áries 7, Gêmeos 3, Libra 5, Câncer 5, Virgem 4, Aquário 3 e 7, Escorpião 3. Texto e legenda iguais. Baixe de novo esses oito antes de anexar.
+- **Cenas novas em 2/1/2027, à tarde** (fase de histórias, pedido do Vini): 31 imagens dos 11 signos mudaram de cena e enquadramento. Capas, slide dos três objetos, textos e legendas iguais. Vale para os 11: baixe de novo antes de anexar.
 - Sete imagens por carrossel, 1080 x 1350, na ordem 01 a 07.
 - Antes de cada envio, ler a lista da rede. Se o signo já estiver lá, não enviar de novo. Só marcar como agendado o que aparecer na lista.
 - Instagram: 23:30 fica 4h30 depois da peça das 19:00. Parar na primeira recusa.
