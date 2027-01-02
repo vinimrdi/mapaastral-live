@@ -1,5 +1,5 @@
 // Texto das paginas publicas. Cada pagina responde a busca no primeiro paragrafo e nunca pede dado de nascimento.
-import { SIG, AST } from '../src/glifos.js';
+import { SIG, AST, UI, svg } from '../src/glifos.js';
 import * as C from './ceu.mjs';
 import { ANO, LUNAR, EMPRESA, ASSINA, FRASE, MUDOU, CONEXAO, HOST } from './dados.mjs';
 import { conversa, faixaMuse, SELO } from './conversa.mjs';
@@ -27,6 +27,7 @@ function roda(P, asc, titulo) {
   if (asc != null) s += `<path d="M10 320H68" stroke="#FF6B3D" stroke-width="4"/>`;
   return `<svg viewBox="0 0 640 640" role="img" aria-label="${esc(titulo)}">${s}</svg>`;
 }
+const ICA = { Trabalho: 'trabalho', Dinheiro: 'dinheiro', Amor: 'amor', Corpo: 'corpo', Conversa: 'conversa', Descanso: 'descanso' }, ica = d => d ? `<span class="ica">${svg(d, 20)}</span>` : '';
 const tabela = (cab, linhas, legenda, pilha = true) => `<table${pilha ? ' class="pilha"' : ''}>${legenda ? `<caption>${legenda}</caption>` : ''}<thead><tr>${cab.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${linhas.map(l => `<tr>${l.map((x, i) => i ? `<td data-l="${cab[i].replace('?', '')}">${x}</td>` : `<th scope="row">${x}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
 const sg = t => `<i class="sg ${t}" aria-hidden="true"></i>`;
 
@@ -148,7 +149,7 @@ const mapaAstral = u => ({
   figura: `<figure>${roda(C.liaMapa, C.LIA.asc, 'Mapa astral de Lia, pessoa inventada, com Sol em Peixes, Lua em Áries e Ascendente em Áries')}<figcaption>Mapa de Lia, pessoa que inventamos para o exemplo. O traço laranja marca o Ascendente.</figcaption></figure>`,
   corpo: `
 <section><div class="lado"><div class="tx"><h2>Como ler um mapa astral</h2><p>Comece por três pontos: Sol, Lua e Ascendente. Depois olhe os planetas, um de cada vez. O planeta diz o assunto, o signo diz o jeito e a casa diz a parte da vida.</p><p>No mapa de Lia, o Sol está em ${signo(C.LIA.astros.Sol)} e a Lua em ${signo(C.LIA.astros.Lua)}. Peixes é o signo da imaginação, e Áries, o da reação rápida. Lia tem os dois. Quase todo mapa junta signos assim, e o do Sol é só uma parte.</p></div>
-<div>${tabela(['Ponto', 'Signo e grau', 'Casa'], [...C.liaMapa.map(p => [p.n, `${signo(p.l)}, <span class="n">${grau(p.l)}°</span>`, p.casa]), ['Ascendente', `${signo(C.LIA.asc)}, <span class="n">${grau(C.LIA.asc)}°</span>`, 1]], 'O mapa de Lia, linha por linha', false)}</div></div></section>
+<div>${tabela(['Ponto', 'Signo e grau', 'Casa'], [...C.liaMapa.map(p => [ica(AST[p.n]) + p.n, `${signo(p.l)}, <span class="n">${grau(p.l)}°</span>`, p.casa]), [ica(UI.nasce) + 'Ascendente', `${signo(C.LIA.asc)}, <span class="n">${grau(C.LIA.asc)}°</span>`, 1]], 'O mapa de Lia, linha por linha', false)}</div></div></section>
 <section><h2>O que cada parte mostra</h2>${tabela(['Parte', 'O que é no céu', 'O que mostra na astrologia', 'Precisa da hora?'], [
     ['Sol', 'A posição do Sol. É o que todo mundo chama de signo.', 'Identidade e direção.', 'Quase nunca'],
     ['Lua', 'A posição da Lua, que troca de signo a cada dois ou três dias.', 'Emoção e o que dá segurança.', 'Às vezes'],
@@ -336,7 +337,7 @@ const calendario = u => {
     figura: `<figure><h2>Março de ${ANO}, no mapa de Lia</h2><ol class="mes">${['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'].map(s => `<li class="s" aria-hidden="true">${s}</li>`).join('')}${'<li class="s" aria-hidden="true"></li>'.repeat(vazio)}${M.map((d, i) => `<li>${i + 1}${d.marcas[0] ? sg(d.marcas[0].t) : ''}</li>`).join('')}</ol><div class="leg"><span>${sg('favor')}A favor</span><span>${sg('foco')}Em foco</span><span>${sg('cuidado')}Com cuidado</span></div><figcaption>Lia é uma pessoa inventada. No mapa dela, março tem ${nv} dias marcados. Os outros ficam sem marca. Se o dia tem duas áreas, o quadro mostra a mais forte.</figcaption></figure>`,
     corpo: `
 <section><div class="lado"><div class="tx"><h2>O que cada dia diz</h2><p>Um dia marcado traz a área, uma ação curta e o motivo. “A favor” é quando a tradição vê facilidade. “Com cuidado” pede calma e revisão. “Em foco” é quando o assunto ganha destaque, sem facilidade nem dificuldade.</p><p>A marca ajuda você a escolher onde pôr atenção.</p></div><div>${tabela(['Dia', 'Área e tom'], marc.map(d => [`<span class="n">${d.data.slice(8)}/${MM}</span>`, dizMarca(d)]), `Os dias marcados de Lia em ${nomeMes} de ${ANO}`, false)}</div></div></section>
-<section><h2>Quando um dia ganha marca</h2><div class="tx"><p>Marcamos o dia quando um planeta chega a menos de 1 grau de um ponto do seu mapa e a área recebe força suficiente. A tabela mostra que pontos cada área usa. A última coluna só entra se você souber a hora em que nasceu.</p></div>${tabela(['Área', 'Planeta que conta sempre', 'Com a hora, conta também'], AREA.map(([a, p, c]) => a === 'Descanso' ? [a, 'Nenhum', `A Lua e o planeta que rege a sua casa ${c}`] : [a, p, `O planeta que rege a sua casa ${c}`]))}<p class="q" style="margin-top:16px">${FRA.TRADICAO}, então o limite é escolha nossa. O cálculo está no <a href="${u('metodo')}">método</a>.</p></section>
+<section><h2>Quando um dia ganha marca</h2><div class="tx"><p>Marcamos o dia quando um planeta chega a menos de 1 grau de um ponto do seu mapa e a área recebe força suficiente. A tabela mostra que pontos cada área usa. A última coluna só entra se você souber a hora em que nasceu.</p></div>${tabela(['Área', 'Planeta que conta sempre', 'Com a hora, conta também'], AREA.map(([a, p, c]) => a === 'Descanso' ? [ica(UI[ICA[a]]) + a, 'Nenhum', `A Lua e o planeta que rege a sua casa ${c}`] : [ica(UI[ICA[a]]) + a, p, `O planeta que rege a sua casa ${c}`]))}<p class="q" style="margin-top:16px">${FRA.TRADICAO}, então o limite é escolha nossa. O cálculo está no <a href="${u('metodo')}">método</a>.</p></section>
 <section><h2>O céu de ${ANO}, igual para todo mundo</h2><div class="tx"><p>As Luas, os eclipses e os planetas retrógrados caem no mesmo dia para todos. Cada data toca um ponto diferente em cada mapa. ${ANO} tem ${L.length} Luas novas e cheias e ${ecl.length} eclipses.</p></div>${tabela(['Data', 'Hora', 'Lua'], L.map(l => [`<time datetime="${C.iso(l.d)}">${diaMes(l.d)}</time>`, `<span class="n">${hora(l.d)}</span>`, `${l.nome} em ${l.signo}${l.eclipse ? `<br><b>${l.eclipse}</b>` : ''}`]), `Luas novas e cheias de ${ANO}`, false)}
 <p class="q" style="margin-top:16px">Quer também os quartos crescentes e minguantes? Abra o <a href="${u(LUNAR)}">calendário lunar ${ANO}</a>.</p>
 <div class="tx" style="margin-top:48px"><h3>Mercúrio retrógrado em ${ANO}: as datas</h3><p>${dizMerc}</p></div>

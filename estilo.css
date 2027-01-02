@@ -103,3 +103,10 @@ b,strong{font-weight:500}thead th,header .lk,.mn summary,.mn nav .faz,.of .rec,#
 @media(min-width:1040px){header nav.largo{gap:clamp(10px,1.4vw,20px)}header nav.largo a{white-space:nowrap}}
 .ln{display:block;background:none;border:0;padding:12px 0;min-height:44px;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}.ln[hidden]{display:none}
 #nc-r{display:block}
+
+/* versao 6.9: rodape sem coluna comprida; no computador, perguntas lado a lado. Icone de area antes do nome, igual ao painel. */
+@media(max-width:599px){footer nav{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 16px}}@media(max-width:389px){footer nav>div:last-child{grid-column:1/-1}}
+@media(min-width:600px) and (max-width:899px){footer nav{grid-template-columns:1fr 1fr}}
+footer nav>div:first-child{grid-column:1/-1;columns:2;column-gap:24px}footer nav>div:first-child b{column-span:all}footer nav a{break-inside:avoid}
+th .ica{display:inline-block;width:20px;height:20px;margin-right:12px;vertical-align:-5px;color:var(--apoio)}
+@media(min-width:900px){footer nav{grid-template-columns:2fr 1fr 1fr;gap:32px 64px}footer nav>div:first-child{grid-column:auto;column-gap:64px}.tx:has(dl.f),dl.f.tx{max-width:none}dl.f{grid-template-columns:1fr 1fr;gap:0 64px}dl.f>div{padding:20px 0}}
