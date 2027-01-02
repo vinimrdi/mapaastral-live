@@ -10,6 +10,8 @@ Aprovado por inteiro pelo Vinicius em 27/12/2026, 18h26. Cinco capas, 29 Stories
 
 **Troca de 1/1/2027:** Comece aqui 1 agora diz "Seu mapa astral diário", por decisão do Vinicius. Os outros 28 não mudaram. Quem tem o ZIP antigo deve baixar de novo antes de publicar Comece aqui.
 
+**Troca de 2/1/2027, à tarde:** Amor 1 e Amor 4, sem "dois" para falar de pessoas. Os outros 27 Stories e as 5 capas são os mesmos arquivos. Pacotes: [completo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/destaques-29-stories-v4.zip) e [só Amor](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor-v4.zip).
+
 ## Regras
 
 - Nenhum Story fica fora de destaque. Cada conjunto sai inteiro, e o destaque dele é criado logo em seguida, com os Stories ainda no ar.
@@ -57,7 +59,7 @@ Em cada conjunto:
 
 [Pacote](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/4-amor.zip), 5 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/00-capa.jpg)
 
-1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/01.jpg) E o céu de vocês dois?
+1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/01.jpg) E o céu de vocês?
    - Texto alternativo: Dois círculos que se cruzam, com um ponto em cada um.
 2. [02.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/02.jpg) Signo combina? A pergunta é maior
    - Texto alternativo: Dois mapas de exemplo, com Sol, Lua, Mercúrio, Vênus, Marte e Ascendente. Cinco linhas mostram onde eles se tocam.
@@ -65,7 +67,7 @@ Em cada conjunto:
    - **Figurinha.** Pergunta: Como você gosta de receber carinho?
    - Texto alternativo: Os símbolos de Vênus e de Marte, lado a lado.
 4. [04.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/04.jpg) Chame alguém pelo nome
-   - Texto alternativo: Quatro passos: fazer o seu mapa, enviar o convite no WhatsApp, a pessoa faz o mapa dela, e vocês comparam os dois.
+   - Texto alternativo: Quatro passos: fazer o seu mapa, enviar o convite no WhatsApp, a pessoa faz o mapa dela, e vocês comparam os mapas.
 5. [05.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/05.jpg) O primeiro contato é por nossa conta
    - **Figurinha.** Link: https://mapaastral.live/sinastria/, com o texto Comparar os dois mapas
    - Texto alternativo: Grátis: um contato entre os dois mapas. R$ 39, uma vez: leitura completa com uma pessoa. R$ 29 por mês, depois de 3 dias grátis: todas as pessoas que você quiser. A partir de 18 anos.
