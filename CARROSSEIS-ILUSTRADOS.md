@@ -29,6 +29,64 @@
 | 11 | sex 22/01 | [Leão](#leao) | 23:30 | 20:30 | cheia em Leão, às 9h17 | N52 |
 | 12 | sáb 23/01 | [Escorpião](#escorpiao) | 23:30 | 20:30 | minguante gibosa | N56 |
 
+<a id="doze-signos"></a>
+
+## Os doze signos moram em você, sáb 02/01
+
+Aprovado pelo Vini em 2/1/2027, 6h58: publicar hoje nas duas redes. 13 imagens, na ordem 01 a 13. Publicar uma vez só em cada rede.
+
+Pacote: https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos.zip
+
+```
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/01.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/02.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/03.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/04.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/05.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/06.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/07.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/08.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/09.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/10.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/11.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/12.jpg
+https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos/13.jpg
+```
+
+Texto alternativo da capa: uma pessoa sentada segura uma luz, com doze objetos em roda: chama, vaso, avião de papel, concha, sol, espiga, balanço, pérola, balão, laranja, pipa e peixe.
+
+**Instagram**
+
+```
+🌘 Tem dia em que você acende a chama. Tem dia em que só quer a concha.
+
+Há séculos, as pessoas olham para cima e reconhecem nas estrelas o que sentem por dentro. Coragem, cuidado, desejo, silêncio. Cada signo guarda um nome para isso, e todos eles passam por você.
+
+♈♉♊♋♌♍♎♏♐♑♒♓
+
+Qual deles acordou com você hoje?
+
+Calcule o seu mapa astral gratuito no link da bio.
+
+#signos #mapaastral #astrologia
+```
+
+**TikTok. Som: forest meditation relax, sem voz**
+
+```
+🌘 Tem dia em que você acende a chama. Tem dia em que só quer a concha.
+
+Há séculos, as pessoas olham para cima e reconhecem nas estrelas o que sentem por dentro. Coragem, cuidado, desejo, silêncio. Cada signo guarda um nome para isso, e todos eles passam por você.
+
+♈♉♊♋♌♍♎♏♐♑♒♓
+
+Qual deles acordou com você hoje?
+
+Calcule o seu mapa astral gratuito em mapaastral.live.
+
+#signos #mapaastral #astrologia
+```
+
 <a id="capricornio"></a>
 
 ## Capricórnio, seg 04/01
