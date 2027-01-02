@@ -13,8 +13,8 @@ Pacote: https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/
 
 | Nº | Dia | Instagram | TikTok | Legenda | Situação Instagram | Situação TikTok |
 |---|---|---|---|---|---|---|
-| 1 | sex 01/01 | 07:30 | 08:00 | [A sua palavra abre o ano com precisão](SERIE-DIARIA.md#n1) | pulada | falta |
-| 2 | sex 01/01 | 23:30 | 20:30 | [O ano que começa já conhece o seu nome](SERIE-DIARIA.md#n2) | falta | falta |
+| 1 | sex 01/01 | 07:30 | 08:00 | [A sua palavra abre o ano com precisão](SERIE-DIARIA.md#n1) | pulada | pulada |
+| 2 | sex 01/01 | 23:30 | 20:30 | [O ano que começa já conhece o seu nome](SERIE-DIARIA.md#n2) | falta | no ar |
 | 3 | sáb 02/01 | 07:30 | 08:00 | [Você percebe o essencial antes da explicação](SERIE-DIARIA.md#n3) | falta | falta |
 | 4 | sáb 02/01 | 23:30 | 20:30 | [A sua intensidade é uma forma de cuidado](SERIE-DIARIA.md#n4) | falta | falta |
 | 5 | dom 03/01 | 07:30 | 08:00 | [O seu afeto encontra a palavra certa](SERIE-DIARIA.md#n5) | falta | falta |
