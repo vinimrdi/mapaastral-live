@@ -2,7 +2,7 @@
 
 **Situação em 2/1/2027: prontos. Nenhum agendado ainda.**
 
-**Capricórnio:** por ordem do Vini (2/1, 5h56), publicar agora nas duas redes. Não agendar para 4/1. A data de 4/1 só vale para a rede que recusar hoje.
+**Capricórnio: NO AR nas duas redes em 2/1/2027** (Instagram perto das 5h59, TikTok às 6h01), com a legenda certa. Não enviar de novo, nem em 4/1. Faltam os outros 11.
 
 - Arte aprovada pelo Vini em 2/1/2027, 2h08: Capricórnio como padrão e os outros 11 no mesmo padrão.
 - Sete imagens por carrossel, 1080 x 1350, na ordem 01 a 07.
@@ -16,7 +16,7 @@
 
 | Ordem | Dia | Signo | Instagram | TikTok | Lua | Lembrete que cede a vaga |
 |---|---|---|---|---|---|---|
-| 1 | seg 04/01 | [Capricórnio](#capricornio) | 23:30 | 20:30 | minguante | N9 |
+| 1 | sáb 02/01 | [Capricórnio](#capricornio) | no ar | no ar | minguante | N9 |
 | 2 | ter 05/01 | [Áries](#aries) | 23:30 | 20:30 | minguante | N11 |
 | 3 | qui 07/01 | [Peixes](#peixes) | 23:30 | 20:30 | nova, às 17h24 | N14 |
 | 4 | seg 11/01 | [Gêmeos](#gemeos) | 23:30 | 20:30 | crescente | N23 |
