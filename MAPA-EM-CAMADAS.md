@@ -4,7 +4,7 @@
 
 | Dia | Instagram | TikTok | Imagem | Situação Instagram | Situação TikTok |
 |---|---|---|---|---|---|
-| dom 03/01 | 12:15 | 15:00 | [baixar](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/mapa-em-camadas/2027-01-03-mapa-astral.jpg) | falta | falta |
+| dom 03/01 | 12:15 | 15:00 | [baixar](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/mapa-em-camadas/2027-01-03-mapa-astral.jpg) | na lista | falta |
 
 - Imagem única, 1080 x 1350, a mesma nas duas redes.
 - Entra na vaga da peça 6 da [série diária](SERIE-DIARIA-ENVIO.md), que não deve ser enviada.
