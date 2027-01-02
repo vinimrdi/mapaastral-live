@@ -22,7 +22,7 @@ export const FRA = {
   SO_BRASIL: 'Por enquanto, só cidades do Brasil.',
   // Planos e compra
   PLANO: 'Seu mapa astral diário, com a leitura de cada dia.',
-  AVULSO: 'O retrato inteiro, o mapa em PDF e a comparação completa com uma pessoa.',
+  AVULSO: 'Os melhores dias do seu ano, o retrato inteiro, o mapa em PDF e a comparação completa com uma pessoa.',
   JA_COMPREI: 'Já comprei, abrir o meu acesso',
   CONFIRMANDO: 'enquanto confirmamos a compra com a Stripe',
   PIX_ESPERA: 'O pagamento ainda não foi confirmado. O Pix pode levar alguns minutos.',

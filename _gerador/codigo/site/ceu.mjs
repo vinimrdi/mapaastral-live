@@ -3,7 +3,8 @@ import * as A from 'astronomy-engine';
 import { readFileSync } from 'fs';
 import { longitude, angulos, nascimento, calendario, luaDoDia, casaDe, sinastria, nomeFase, SIGNOS, AREAS } from '../src/metodo/calendario.js';
 import { exata, FASES_LUA, TROCAS_LUA } from '../src/metodo/luas.js';
-import { lerDia, lerLivre, distribui, NOME_AREA } from '../src/metodo/leituras.js';
+import { lerDia, porqueFavor, lerLivre, distribui, NOME_AREA } from '../src/metodo/leituras.js';
+import { maisFortes, razao } from '../src/melhores.js';
 import { LUA_SIGNO } from '../src/metodo/textos.js';
 
 export const TZ = 'America/Sao_Paulo';
@@ -77,6 +78,11 @@ export const liaMapa = PLANETAS.map(n => ({ n, l: LIA.astros[n], casa: casaDe(LI
 export function liaMes(ano, mes) { // mes de 1 a 12
   const c = distribui(calendario(LIA, `${ano}-01-01`, 365), 'exemplo'), p = `${ano}-${String(mes).padStart(2, '0')}`;
   return c.dias.filter(d => d.data.startsWith(p)).map(d => ({ data: d.data, marcas: AREAS.filter(a => d.areas[a]).map(a => ({ id: a, ...lerDia(d, a), t: d.areas[a].tom, total: d.areas[a].total })).sort((x, y) => y.total - x.total) }));
+}
+// Melhores dias de Lia: os dias a favor de cada assunto no ano, com o motivo. A mesma escolha do aplicativo.
+export function liaMelhores(ano, n) {
+  const D = distribui(calendario(LIA, `${ano}-01-01`, 365), 'exemplo').dias;
+  return AREAS.map(a => { const L = D.filter(d => d.areas[a]?.tom === 'favor').map(d => { const x = lerDia(d, a); return { data: d.data, m: d.areas[a].total, forte: x.forte, porque: razao(porqueFavor(d, a)) }; }), F = maisFortes(L, n); return { id: a, nome: NOME_AREA[a], total: L.length, dias: F, topo: F.length ? F.reduce((x, y) => y.m > x.m ? y : x).data : '' }; });
 }
 export function liaDia(data) {
   const ano = +data.slice(0, 4), d = liaMes(ano, +data.slice(5, 7)).find(x => x.data === data), lu = luaDoDia(LIA, data);

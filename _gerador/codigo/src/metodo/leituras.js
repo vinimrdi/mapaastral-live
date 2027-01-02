@@ -27,6 +27,8 @@ export function porque(c, area) {
   return `${passa}${mesmo ? '' : ' ' + quando} (${c.aspecto}). ${razao[0].toUpperCase() + razao.slice(1)}.`;
 }
 export const lerDia = (dia, area) => { const a = dia.areas[area]; if (!a) return null; const [titulo, uso] = VARIACOES[area][a.tom][a.variacao ?? 0]; return { area: NOME_AREA[area], tom: NOME_TOM[a.tom], forte: a.nivel === 2, titulo, uso, porque: a.contatos.slice(0, 2).map(c => porque(c, area)) }; };
+// Dia a favor: o motivo e o contato que ajuda, o mais forte deles, mesmo quando outro contato do dia pesa mais.
+export const porqueFavor = (dia, area) => { const c = dia.areas[area]?.contatos.filter(x => x.tom === 'favor').sort((a, b) => b.valor - a.valor)[0]; return c ? porque(c, area) : ''; };
 // Dia sem marca. lua = luaDoDia(m, data, fuso). Dias seguidos nunca têm o mesmo texto.
 export function lerLivre(data, lua) {
   const { signo, casa } = lua.meioDia, k = (Date.parse(data) / 864e5) % 3;
