@@ -23,7 +23,8 @@ export const FRA = {
   RETRATO: n => n ? `${n}, você se reconhece aqui?` : 'Você se reconhece aqui?',
   SO_BRASIL: 'Por enquanto, só cidades do Brasil.',
   // Planos e compra
-  PLANO: 'Seu mapa astral diário, com a leitura de cada dia.',
+  PLANO: 'Escolha como ler o seu mapa astral.',
+  ABRE: 'O plano abre a leitura completa de todos os dias.',
   AVULSO: 'Os melhores dias do seu ano, o retrato inteiro, o mapa em PDF e a comparação completa com uma pessoa.',
   JA_COMPREI: 'Já comprei, abrir o meu acesso',
   CONFIRMANDO: 'enquanto confirmamos a compra com a Stripe',

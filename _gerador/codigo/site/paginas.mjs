@@ -7,6 +7,7 @@ import { ORBE } from '../src/metodo/calendario.js';
 import { P as PRECO, rs, LINKS, PEDIDO, pedido } from '../src/precos.js';
 import { FRA, DIAS, ordem } from '../src/frases.js';
 import { KQ, PRAZOS, QUERO } from '../src/melhores.js';
+import { ESCOLHA, opcoes, listaAbre, tabCompara } from '../src/planos.js';
 // So o que ja foi informado. O que falta fica de fora, sem lugar vazio na pagina.
 const QUEM = `${ASSINA}.${EMPRESA.email ? ` <a href="mailto:${EMPRESA.email}">${EMPRESA.email}</a>.` : ''}`;
 
@@ -42,35 +43,49 @@ const oferta = (u, nivel = 'h2') => `<p style="margin:0 0 32px;max-width:60ch"><
 const precos = u => `<section id="precos"><div class="tx"><h2>Quanto custa</h2><p>O mapa, uma parte do retrato, o tema do dia com a janela dourada, as marcas do mês no calendário e as 4 próximas datas-chave são grátis, sem prazo. O plano abre a leitura completa de cada dia, todas as datas-chave, o retrato inteiro e a comparação completa com outras pessoas.</p><p style="margin-bottom:16px"><b>${FRA.TITULO} no seu Muse:</b> conectar é grátis, com o dia pessoal por ${DIAS.muse} dias. Nos planos por mês e por ano, vem a leitura completa. <a href="${u('muse')}">Ver como funciona</a>.</p></div>${oferta(u, 'h3')}</section>`;
 
 // Troca "7 dias depois" pela data, no relogio de quem le. Sem JavaScript, a frase continua certa.
-export const DATAS = `(function(){var d=new Date(),m="janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(" ");d.setDate(d.getDate()+${DIAS.teste});var t="Começando hoje, a primeira cobrança é em "+d.getDate()+(d.getDate()===1?"º":"")+" de "+m[d.getMonth()]+" de "+d.getFullYear()+".";document.querySelectorAll(".cob").forEach(function(e){e.textContent=t});
+export const DATAS = `(function(){var d=new Date(),m="janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(" ");d.setDate(d.getDate()+${DIAS.teste});var t="Começando hoje, a primeira cobrança é em "+d.getDate()+(d.getDate()===1?"º":"")+" de "+m[d.getMonth()]+" de "+d.getFullYear()+".";document.querySelectorAll(".cob").forEach(function(e){e.textContent=t});document.querySelectorAll("[data-dias]").forEach(function(e){var x=new Date();x.setDate(x.getDate()+ +e.dataset.dias);e.textContent=x.getDate()+(x.getDate()===1?"º":"")+" de "+m[x.getMonth()]});
 var R="mapaastral-pedido",foi=0;function ref(){try{var g=JSON.parse(localStorage.getItem(R));if(g&&/^[a-f0-9]{32}$/.test(g.r)&&Date.now()-g.em<1728e5)return g.r;var b=crypto.getRandomValues(new Uint8Array(16)),r="";for(var i=0;i<16;i++)r+=("0"+b[i].toString(16)).slice(-2);localStorage.setItem(R,JSON.stringify({r:r,em:Date.now()}));return r}catch(e){return""}}
 document.querySelectorAll('a[href^="https://buy.stripe.com/"]').forEach(function(a){a.addEventListener("click",function(){var r=ref();if(r&&a.href.indexOf("client_reference_id")<0)a.href+="&client_reference_id="+r;foi=1;if(window.contaPasso)contaPasso("quer-"+a.dataset.ck)})});
 document.addEventListener("visibilitychange",function(){if(document.hidden||!foi)return;var r=ref();if(!r)return;fetch("https://acesso.mapaastral-live.workers.dev/liberar",{method:"POST",body:JSON.stringify({r:r,ver:1})}).then(function(w){if(w.ok)location.href="/obrigado/"}).catch(function(){})})})()`;
 
 /* ---------- planos ---------- */
+// Uma escolha, uma conta e um botao. A troca entre as escolhas e so CSS; sem JavaScript, falta a data, e no lugar dela fica o numero do dia. A barra presa do celular aparece com JavaScript.
+const emData = (n, t) => `<span data-dias="${n}">${t}</span>`;
+const passo = (ok, b, x, v = '') => `<li${ok ? ' class="ok"' : ''}><i></i><div><b>${b}</b><span>${x}</span></div>${v ? `<b class="vlr">${v}</b>` : ''}</li>`;
+const contaPlano = k => { const v = rs(PRECO[k]); return `<div class="conta" data-p="${k}"><h2>${ESCOLHA[k].n}, com ${DIAS.teste} dias grátis</h2><ul class="est" aria-label="Como funciona o teste">${passo(1, 'Hoje', 'Você põe o cartão e tudo abre.', rs(0))}${passo(0, emData(DIAS.teste - 1, 'Na véspera') + ': lembrete', 'O aviso aparece no site. Você também pode pôr na sua agenda.')}${passo(0, emData(DIAS.teste, `Depois de ${DIAS.teste} dias`), `Primeira cobrança. ${FRA.CANCELE_ANTES}`, v)}</ul><a class="bt" data-ck="${k}" href="${esc(LINKS[k])}" target="_blank" rel="noopener">Testar ${DIAS.teste} dias grátis</a><p class="q">Renova sozinho no cartão, por ${v} ao ${k === 'ano' ? 'ano' : 'mês'}. Cancele quando quiser.</p></div>`; };
+const contaAvulso = () => `<div class="conta" data-p="avulso"><h2>${ESCOLHA.avulso.n}</h2><ul class="est" aria-label="Como funciona a compra">${passo(1, 'Hoje', 'Você paga e tudo abre no site.', rs(PRECO.avsin))}${passo(0, 'Até ' + emData(DIAS.devolve, `${DIAS.devolve} dias depois`), 'Se desistir, devolvemos tudo.')}</ul><a class="bt" data-ck="avulso" href="${esc(LINKS.avulso)}" target="_blank" rel="noopener">Pagar ${rs(PRECO.avsin)} no Pix ou no cartão</a><p class="q">Paga uma vez e não renova.</p></div>`;
+const barra = () => `<div class="fixo" hidden>${['ano', 'mes', 'avulso'].map(k => `<div data-p="${k}"><span>${k === 'avulso' ? `<b>${rs(PRECO.avsin)}</b> uma vez` : `<b>${rs(0)} hoje</b> depois ${rs(PRECO[k])}/${k === 'ano' ? 'ano' : 'mês'}`}</span><a class="bt" data-ck="${k}" href="${esc(LINKS[k])}" target="_blank" rel="noopener">${k === 'avulso' ? 'Comprar' : `Testar ${DIAS.teste} dias grátis`}</a></div>`).join('')}</div>`;
+// A barra sai quando o botao principal aparece. No fim da pagina ela tambem sai, para nao cobrir o rodape.
+const BARRA = `(function(){var f=document.querySelector(".fixo"),p=document.querySelector(".pp-p"),r=document.querySelector(".fim"),v=new Map();if(!f||!window.IntersectionObserver)return;var o=new IntersectionObserver(function(l){l.forEach(function(e){v.set(e.target,e.isIntersecting||e.target===r&&e.boundingClientRect.top<0)});f.hidden=[].concat(Array.from(v.values())).some(Boolean)},{rootMargin:"0px 0px -76px"});document.querySelectorAll(".conta .bt").forEach(function(b){o.observe(b)});if(r)o.observe(r)})()`;
+// Um dia de verdade do calendario da Lia, com o mesmo texto e o mesmo motivo que o aplicativo mostra.
+const umDia = () => {
+  const data = `${ANO}-09-10`, x = C.liaMes(ANO, 9).find(d => d.data === data)?.marcas[0]; if (!x) throw new Error('planos: o dia de exemplo ficou sem marca');
+  const q = `${diaMes(C.meioDia(data))} de ${ANO}`, marca = `<p class="ln1">${ica(UI[x.id])}${x.area}, ${x.tom.toLowerCase()}</p>`;
+  return `<section><div class="tx"><h2>O mesmo dia, grátis e no plano</h2><p>Lia é uma pessoa inventada, com o mapa calculado como o seu. Veja um dia do calendário dela.</p></div><div class="dd"><div><h3>No grátis</h3><p class="dt">${q}</p>${marca}<p class="q">Em setembro, a marca aparece. A leitura fica fechada.</p></div><div class="um"><h3>No plano</h3><p class="tt">${x.titulo}</p><p>${x.uso}</p>${marca}<p class="ln1"><b>Por que este dia:</b> ${x.porque[0]}</p></div></div></section>`;
+};
 const planos = u => ({
   slug: 'planos', nome: 'Planos', og: 'Seu mapa astral\u00a0diário.', img: 'inicio', acao: '', passo: 'planos',
   titulo: `Planos e preços do mapaastral.live: ${DIAS.teste} dias grátis`,
   descricao: `Leia cada dia do seu calendário astrológico. ${DIAS.teste} dias grátis, depois ${rs(PRECO.mes)} por mês ou ${rs(PRECO.ano)} por ano. Ou ${rs(PRECO.avsin)} uma vez, no Pix ou no cartão, pelos melhores dias do ano, o retrato inteiro, o PDF e uma comparação.`,
   h1: FRA.PLANO,
-  resposta: 'O mapa e o tema do dia são grátis. O plano abre a leitura completa de cada dia, o retrato inteiro e a comparação completa com outras pessoas.',
+  resposta: `O mapa é grátis, sem prazo. ${FRA.ABRE}`,
   figura: '',
   corpo: `
-<section id="ofertas" style="border:0;padding-top:0">${oferta(u)}</section>
-<section>${faixaMuse({ href: u('muse'), extra: '' })}</section>
-<section><h2>O que vem em cada um</h2>${tabela(['O que você tem', 'Grátis', 'Por mês', 'Por ano', 'Uma vez só'], [
-    ['Mapa astral em 3D', 'Sim', 'Sim', 'Sim', 'Sim'],
-    ['Retrato', 'Uma parte', 'Inteiro', 'Inteiro', 'Inteiro'],
-    ['Leitura do dia', 'Tema e janela dourada', 'Completa, todo dia', 'Completa, todo dia', 'Tema e janela dourada'],
-    ['Datas-chave', 'As 4 próximas', 'Todas', 'Todas', 'Todas, no PDF'],
-    ['Calendário de 12 meses', 'O mês atual e a contagem dos outros', 'Cada dia, com o motivo', 'Cada dia, com o motivo', 'O mês atual e a contagem dos outros'],
-    [`<a href="${u('melhores-dias-do-ano')}">Melhores dias do ano</a>`, 'O próximo de cada assunto', 'Todos, com o motivo', 'Todos, com o motivo', 'Todos, com o motivo'],
-    ['Comparação com outras pessoas', 'O primeiro contato', 'Sem limite', 'Sem limite', 'Uma pessoa'],
-    ['Mapa em PDF', 'Não', 'Não', 'Sim', 'Sim'],
-    [FRA.TITULO+' no seu Muse', `O dia pessoal por ${DIAS.muse} dias`, 'Leitura completa', 'Leitura completa', `O dia pessoal por ${DIAS.muse} dias`]])}</section>
-<section><div class="tx"><h2>Perguntas comuns</h2><dl class="f"><div><dt>Como cancelo?</dt><dd>No aplicativo, abra Ajustes e toque em Cancelar assinatura. Se preferir, use a <a href="${u('cancelamento')}">página de cancelamento</a>, com o pedido já escrito. Você usa até o fim do teste ou do período pago. Depois, o que é grátis continua aberto.</dd></div><div><dt>E se eu me arrepender?</dt><dd>Você tem ${DIAS.devolve} dias para pedir tudo de volta: contados da primeira cobrança, nos planos, ou da compra, na compra única. O pedido pronto está na <a href="${u('cancelamento')}#devolucao">página de cancelamento</a>.</dd></div><div><dt>Como recebo o que comprei?</dt><dd>Volte para o site depois de pagar: o acesso abre sozinho, no ponto em que você parou. Se não abrir, <a href="/obrigado/">use o e-mail da compra</a>. Os dias, a comparação e o PDF ficam no próprio site. Nada chega pelo correio.</dd></div><div><dt>Funciona em outro aparelho?</dt><dd>Sim, em até cinco. Abra o acesso com o mesmo e-mail. O seu mapa fica guardado em cada aparelho, então faça o mapa de novo no aparelho novo.</dd></div></dl></div></section>`,
+<section id="ofertas"><div class="ppl"><div class="pp-e">${opcoes('plano', 'ano')}</div>
+<div class="pp-p">${contaPlano('ano')}${contaPlano('mes')}${contaAvulso()}<p class="q">Ao comprar, você aceita os <a href="${u('termos')}">termos de uso</a> e a <a href="${u('privacidade')}">política de privacidade</a>. O pagamento é na página da Stripe.</p><p class="pp-l"><a href="/obrigado/">${FRA.JA_COMPREI}</a></p></div>
+<div class="pp-a"><h2>O que abre</h2>${listaAbre(svg, UI, `<a href="${u('muse')}">Veja como funciona</a>.`)}</div>${barra()}</div></section>
+${umDia()}
+<section><h2>Compare com o grátis</h2>${tabCompara(svg, UI)}</section>
+<section><h2>Perguntas comuns</h2><div class="pq">${[
+    ['Por que pedem o cartão no teste?', `Para o plano continuar sem interrupção depois dos ${DIAS.teste} dias. Hoje você paga ${rs(0)}. Se cancelar antes da primeira cobrança, não paga nada.`],
+    ['Qual escolher?', `Para ler todo dia, o plano por ano sai mais barato: ${rs(PRECO.ano)}, contra ${rs(PRECO.mes * 12)} em 12 meses do plano por mês. Se você quer só as melhores datas, o retrato e o PDF, escolha a compra única.`],
+    ['Como cancelo?', `No aplicativo, abra Ajustes e toque em Cancelar assinatura. Ou use a <a href="${u('cancelamento')}">página de cancelamento</a>, com o pedido já escrito. Você usa até o fim do teste ou do período pago.`],
+    ['E se eu me arrepender?', `Você tem ${DIAS.devolve} dias para pedir tudo de volta: contados da primeira cobrança, nos planos, ou da compra, na compra única. O pedido pronto está na <a href="${u('cancelamento')}#devolucao">página de cancelamento</a>.`],
+    ['Como recebo o que comprei?', `Volte para o site depois de pagar: o acesso abre sozinho. Se não abrir, <a href="/obrigado/">use o e-mail da compra</a>. Tudo fica no próprio site.`],
+    ['Funciona em outro aparelho?', 'Sim, em até cinco. Em Ajustes, toque em Guardar na minha conta. O mapa e o plano abrem juntos onde você entrar.'],
+  ].map(([p, r]) => `<details><summary>${p}</summary><p>${r}</p></details>`).join('')}</div></section>`,
   cta: FRA.FAZER+' grátis', mini: '',
-  script: DATAS,
+  script: DATAS + ';' + BARRA,
   fim: ['Ainda não fez o seu mapa?', 'Comece por ele. São '+FRA.PASSOS+', é grátis e não pede cartão.'],
 });
 
