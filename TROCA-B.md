@@ -32,9 +32,9 @@ Ouvir a faixa inteira antes. Se tiver voz, trocar. O som não entra na legenda c
 
 **Link:** sempre mapaastral.live, sem nada depois, em toda legenda nova. O que já está na lista com /tt ou /ig abre o mapa do mesmo jeito e não precisa ser refeito.
 
-**Próximo no Instagram:** Luas de janeiro, 2/1, 12:15. Depois Touro, 4/1, Virgem, 5/1, e os outros posts de signo por data. Touro e Virgem agora são posts novos: não há antigo para excluir. Peixes venceu em 31/12: pular.
+**Próximo no Instagram:** Luas de janeiro, 2/1, 14:45. Depois Touro, 4/1, Virgem, 5/1, e os outros posts de signo por data. Touro e Virgem agora são posts novos: não há antigo para excluir. Peixes venceu em 31/12: pular.
 
-**Luas de janeiro, só no Instagram:** carrossel de oito imagens, passou de 1/1 e agora vai em 2/1, 12:15. O post Calendário de janeiro, do mesmo horário, é a página 2 deste carrossel: pular no Instagram. Todas as Luas de 2027 já está no ar nas duas redes.
+**Luas de janeiro, só no Instagram:** carrossel de oito imagens, passou de 1/1 e agora vai em 2/1, 14:45, depois de "Os doze signos moram em você" (10:30). O post Calendário de janeiro, do mesmo horário, é a página 2 deste carrossel: pular no Instagram. Todas as Luas de 2027 já está no ar nas duas redes.
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
