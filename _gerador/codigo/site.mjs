@@ -157,6 +157,8 @@ const ponte = (para, img, titulo, texto, conv) => `<!DOCTYPE html>
 `;
 const T0 = [FRA.TITULO+'.', 'Mapa astral grátis em '+FRA.PASSOS+'. Sem criar conta.'];
 for (const [d, para, img, t, x, c] of [['ceu', '/?de=card', 'inicio', ...T0], ['ig', '/?de=ig', 'inicio', ...T0], ['tt', '/?de=tt', 'inicio', ...T0], ['zap', '/?de=wa', 'inicio', ...T0], ['c', '/?de=wa', 'convite', FRA.CONVITE, 'Três passos. O mapa fica com você.', true]]) { fs.mkdirSync(`${S}/${d}`); fs.writeFileSync(`${S}/${d}/index.html`, ponte(para, img, t, x, c)); }
+// Quem digita /precos chega em Planos.
+fs.mkdirSync(`${S}/precos`); fs.writeFileSync(`${S}/precos/index.html`, ponte('/planos/', 'inicio', `Planos e preços do ${MARCA}`, 'Mapa astral grátis e planos para ler cada dia.').replace('</title>', `</title><link rel="canonical" href="${url('planos')}">`).replace(`Abrir o ${MARCA}`, 'Ver planos e preços'));
 fs.writeFileSync(`${S}/404.html`, ponte('/', 'inicio', 'Página não encontrada', 'Volte para o início e faça o seu mapa.').replace(/<script>[\s\S]*?<\/noscript>/, '').replace('<p><a', '<h1>Esta página não existe.</h1><p><a').replace('</p></body>', '</p><p><a href="/planos/">Planos e preços</a></p><p><a href="/obrigado/">Meu acesso</a></p><p><a href="/cancelamento/">Cancelamento</a></p></body>'));
 
 // Cabecalho da pagina inicial: vai no HTML que o servidor entrega em /, nao so no JavaScript.
