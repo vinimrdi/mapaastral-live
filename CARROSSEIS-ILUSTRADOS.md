@@ -33,7 +33,7 @@
 
 ## Os doze signos moram em você, sáb 02/01
 
-Aprovado pelo Vini em 2/1/2027, 6h58: publicar hoje nas duas redes. 13 imagens, na ordem 01 a 13. Publicar uma vez só em cada rede.
+**NO AR nas duas redes em 2/1/2027** (TikTok às 7h16, Instagram perto das 10h29), com a legenda certa. Não enviar de novo. 13 imagens, na ordem 01 a 13.
 
 Pacote: https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/doze-signos.zip
 
