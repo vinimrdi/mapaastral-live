@@ -46,7 +46,7 @@ document.addEventListener("visibilitychange",function(){if(document.hidden||!foi
 
 /* ---------- planos ---------- */
 const planos = u => ({
-  slug: 'planos', nome: 'Planos', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', acao: '',
+  slug: 'planos', nome: 'Planos', og: 'Seu mapa astral\u00a0diário.', img: 'inicio', acao: '',
   titulo: 'Planos e preços do mapaastral.live: 7 dias grátis',
   descricao: `Leia cada dia do seu calendário astrológico. 7 dias grátis, depois ${rs(PRECO.mes)} por mês ou ${rs(PRECO.ano)} por ano. Ou ${rs(PRECO.avsin)} uma vez, pelo retrato inteiro, o PDF e uma comparação.`,
   h1: 'Seu mapa astral diário, com a leitura de cada dia.',
@@ -73,7 +73,7 @@ const planos = u => ({
 /* ---------- termos ---------- */
 // So promete o que o site entrega hoje. Mudou a oferta em src/precos.js, revise aqui.
 const termos = u => ({
-  slug: 'termos', nome: 'Termos de uso', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', acao: '',
+  slug: 'termos', nome: 'Termos de uso', og: 'Seu mapa astral\u00a0diário.', img: 'inicio', acao: '',
   titulo: 'Termos de uso do mapaastral.live',
   descricao: 'O que é grátis, o que é pago, como funcionam os 7 dias grátis, a renovação, o cancelamento e a devolução no mapaastral.live.',
   h1: 'Termos de uso',
@@ -91,7 +91,7 @@ const termos = u => ({
 <section><div class="tx"><h2>9. Pagamento</h2><p>O pagamento é processado pela Stripe, na página dela. Nós não vemos nem guardamos o número do seu cartão. Fora do Brasil, a Stripe pode mostrar o valor convertido para a moeda do país.</p></div></section>
 <section><div class="tx"><h2>10. Idade e dados de outras pessoas</h2><p>A compra e a comparação entre duas pessoas são para maiores de 18 anos. Quem tem menos de 18 usa a parte grátis com alguém responsável. Só escreva os dados de nascimento de outra pessoa se ela souber e concordar.</p></div></section>
 <section><div class="tx"><h2>11. Seus dados</h2><p>Dia, hora e cidade de nascimento ficam no seu aparelho. Se você criar uma conta, guardamos uma cópia trancada, que só você abre. O Muse não recebe esses dados. Veja o que mais acontece na <a href="${u('privacidade')}">política de privacidade</a>.</p></div></section>
-<section><div class="tx"><h2>12. Conexão com o Muse</h2><p>Você pode deixar o Muse, o assistente da Meta, ler o seu céu. Conectar é grátis e o dia pessoal fica aberto por 7 dias. Depois, a continuidade e a leitura completa valem enquanto o plano por mês ou por ano estiver ativo. A compra única não inclui a continuidade.</p><p>A conexão está em teste, por convite, e pode mudar, parar ou ser encerrada. Se isso acontecer, o que você comprou no site continua igual. Ela é só para maiores de 18 anos. O Muse é um serviço da Meta, com os termos dela, e o mapaastral.live não tem parceria com a Meta.</p></div></section>
+<section><div class="tx"><h2>12. Conexão com o Muse</h2><p>Você pode deixar o Muse, o assistente da Meta, ler o seu mapa astral. Conectar é grátis e o dia pessoal fica aberto por 7 dias. Depois, a continuidade e a leitura completa valem enquanto o plano por mês ou por ano estiver ativo. A compra única não inclui a continuidade.</p><p>A conexão está em teste, por convite, e pode mudar, parar ou ser encerrada. Se isso acontecer, o que você comprou no site continua igual. Ela é só para maiores de 18 anos. O Muse é um serviço da Meta, com os termos dela, e o mapaastral.live não tem parceria com a Meta.</p></div></section>
 <section><div class="tx"><h2>13. Mudanças e contato</h2><p>Se estes termos mudarem, a data no fim da página muda junto. Uma mudança que afete quem já paga é avisada por e-mail antes. Valem as leis do Brasil, e você pode recorrer à Justiça da cidade onde mora.</p><p>Dúvida ou reclamação: ${MAIL}.</p></div></section>`,
   fim: ['Ficou alguma dúvida?', `Escreva para ${MAIL}. Se quiser, comece pelo mapa, que é grátis.`],
 });
@@ -100,7 +100,7 @@ const termos = u => ({
 // Sem armadilha: o botao de cancelar vem primeiro, nao ha oferta para ficar e nada pede motivo.
 // O caminho por e-mail e o padrao. Quando o servico de acesso devolve o link do portal (variavel PORTAL), a pagina troca sozinha.
 const cancelamento = u => ({
-  slug: 'cancelamento', nome: 'Cancelamento', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio',
+  slug: 'cancelamento', nome: 'Cancelamento', og: 'Seu mapa astral\u00a0diário.', img: 'inicio',
   titulo: 'Cancelar a assinatura do mapaastral.live',
   descricao: 'Como cancelar no teste grátis, no plano por mês ou por ano, até quando você usa e como pedir o dinheiro de volta em 7 dias. Sem multa e sem explicar o motivo.',
   h1: 'Cancelar é simples', resposta: 'Você cancela quando quiser, sem multa e sem explicar o motivo. Leva cerca de um minuto.', mini: '', cta: '', figura: '',
@@ -169,10 +169,10 @@ const diario = (u, data) => {
   const P = C.posicoes(C.meioDia(data)), l = C.lua(data), E = C.encontros(data), hoje = C.extenso(C.meioDia(data)), ex = C.liaDia(data), ret = P.filter(p => p.retro).map(p => p.n);
   const dizLua = l.troca ? `A Lua sai de ${l.de} e entra em ${l.para} às ${hora(l.troca)}` : `A Lua passa o dia em ${l.de}`;
   return {
-    slug: 'mapa-astral-diario', nome: 'Mapa astral diário', og: 'Seu\u00a0céu, dia\u00a0por\u00a0dia.', mudou: data, diaria: true,
+    slug: 'mapa-astral-diario', nome: 'Mapa astral diário', og: 'A\u00a0leitura de\u00a0cada\u00a0dia.', mudou: data, diaria: true,
     titulo: 'Trânsitos astrológicos de hoje e mapa astral diário',
     descricao: `Os trânsitos de ${diaMes(C.meioDia(data))}: em que signo está cada planeta, quem está retrógrado e como isso toca o seu mapa astral. Atualizado todo dia.`,
-    h1: 'Mapa astral diário: seu\u00a0céu, dia\u00a0por\u00a0dia',
+    h1: 'Mapa astral diário: a\u00a0leitura de\u00a0cada\u00a0dia',
     resposta: 'O mapa astral diário compara o céu de cada dia com o céu do dia em que você nasceu. Ele mostra quais planetas estão passando perto dos pontos do seu mapa. Na astrologia, essas passagens se chamam trânsitos.',
     cta: 'Ver o hoje do meu mapa', mini: 'Grátis e sem criar conta.',
     figura: `<figure>${roda(P, null, `Posição dos planetas em ${hoje}`)}<figcaption>O céu de ${hoje}, ao meio-dia. É o mesmo para todo mundo.</figcaption></figure>`,
@@ -197,7 +197,7 @@ const TEMA = {
 const proximaLua = (u, data) => {
   const ano = +data.slice(0, 4), T = [...C.lunacoes(ano), ...C.lunacoes(ano + 1)], i = T.findIndex(l => C.iso(l.d) >= data), L = T.slice(i, i + 7), l = L[0], nova = l.nome === 'Lua nova', [tema, perg] = TEMA[l.signo], quando = `${diaMes(l.d)} de ${C.iso(l.d).slice(0, 4)}`, antes = i ? C.iso(T[i - 1].d) : MUDOU['proxima-lua'], volta = L[1];
   return {
-    slug: 'proxima-lua', nome: 'Próxima Lua', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', mudou: antes > MUDOU['proxima-lua'] ? antes : MUDOU['proxima-lua'],
+    slug: 'proxima-lua', nome: 'Próxima Lua', og: 'Seu mapa astral\u00a0diário.', img: 'inicio', mudou: antes > MUDOU['proxima-lua'] ? antes : MUDOU['proxima-lua'],
     titulo: `Próxima Lua: ${l.nome} em ${l.signo}, ${diaMes(l.d)}`,
     descricao: `A próxima é a ${l.nome} em ${l.signo}, em ${quando}, às ${hora(l.d)}. Veja o tema, um ritual de cinco minutos e as datas das próximas Luas novas e cheias.`,
     h1: `Próxima Lua: ${nova ? 'nova' : 'cheia'} em\u00a0${l.signo}`,
@@ -227,7 +227,7 @@ const luaHoje = (u, data) => {
   const l = C.lua(data), f = C.faseDe(data), d = C.meioDia(data), dia = `${diaMes(d)} de ${data.slice(0, 4)}`, q = f.ultima.q, prox = f.vem[0], cr = cara(l);
   const onde = l.troca ? `sai de ${l.de} e entra em ${l.para} às ${hora(l.troca)}` : `passa o dia em ${l.de}`, exata = l.hoje ? `${NOMES[q]} é hoje, às ${hora(l.hoje.d)}` : null;
   return {
-    slug: 'lua-hoje', nome: 'Lua hoje', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', mudou: data, diaria: true,
+    slug: 'lua-hoje', nome: 'Lua hoje', og: 'Seu mapa astral\u00a0diário.', img: 'inicio', mudou: data, diaria: true,
     titulo: `Lua hoje, ${dia}: fase e signo`,
     descricao: `Lua ${cr}, com ${l.luz}% do disco iluminado, em ${l.troca ? `${l.de} e depois em ${l.para}` : l.de}. A próxima fase é ${QUARTO[prox.q]}, em ${diaMes(prox.d)}, às ${hora(prox.d)}. Atualizado todo dia.`,
     h1: `Lua hoje: ${cr}, em\u00a0${l.meio}`,
@@ -250,7 +250,7 @@ const calendarioLunar = u => {
   const F = C.fases(new Date(`${ANO}-01-01T00:00:00-03:00`), new Date(`${ANO + 1}-01-01T00:00:00-03:00`)), L = C.lunacoes(ANO), ecl = L.filter(l => l.eclipse), M = [...Array(12)].map((_, m) => F.filter(f => +C.iso(f.d).slice(5, 7) === m + 1)), mes = m => maiu(diaMes(C.meioDia(`${ANO}-${String(m + 1).padStart(2, '0')}-15`)).split(' de ')[1]);
   const conta = q => F.filter(f => f.q === q).length, dupla = M.findIndex(x => x.filter(f => f.q === 2).length > 1), lista = q => F.filter(f => f.q === q).map(f => diaMes(f.d)).join(', ').replace(/, ([^,]*)$/, ' e $1');
   return {
-    slug: LUNAR, nome: `Calendário lunar ${ANO}`, og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio',
+    slug: LUNAR, nome: `Calendário lunar ${ANO}`, og: 'Seu mapa astral\u00a0diário.', img: 'inicio',
     titulo: `Calendário lunar ${ANO}: fases da Lua no Brasil, mês a mês`,
     descricao: `Todas as fases da Lua de ${ANO}: Lua nova, crescente, cheia e minguante, com dia, hora e signo. Com os eclipses e pronto para imprimir.`,
     h1: `Calendário lunar ${ANO}`,
@@ -284,7 +284,7 @@ const ASC = {
 const selo = i => { const m = Math.PI - (i * 30 + 15) * Math.PI / 180, p = (a, r = 27) => `${(28 + r * Math.cos(a)).toFixed(2)} ${(28 + r * Math.sin(a)).toFixed(2)}`, d = Math.PI / 12; return `<svg class="selo" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M${p(m + d + .1)}A27 27 0 1 1 ${p(m - d - .1)}" stroke="#BDB6A4"/><path d="M${p(m - d)}A27 27 0 0 1 ${p(m + d)}" stroke="currentColor" stroke-width="2"/><g transform="translate(18 18) scale(.8333)" stroke="currentColor" stroke-width="1.6"><path d="${SIG[i]}"/></g></svg>`; };
 const semAc = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const ascendente = u => ({
-  slug: 'ascendente', nome: 'Ascendente', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio',
+  slug: 'ascendente', nome: 'Ascendente', og: 'Seu mapa astral\u00a0diário.', img: 'inicio',
   titulo: 'Calcular Ascendente grátis, sem cadastro: descubra o seu',
   descricao: 'Descubra o seu signo Ascendente grátis, com data, hora e cidade. Sem cadastro. Veja a tabela por hora de nascimento e o que significa o Ascendente em cada signo.',
   h1: 'Descubra o seu Ascendente',
@@ -305,7 +305,7 @@ const ascendente = u => ({
 const LADO = { Sol: n => `o Sol de ${n}`, Lua: n => `a Lua de ${n}`, Mercúrio: n => `Mercúrio de ${n}`, Vênus: n => `Vênus de ${n}`, Marte: n => `Marte de ${n}`, Ascendente: n => `o Ascendente de ${n}` };
 const TOM = { junto: 'Os dois têm algo muito parecido aqui.', flui: 'Um lado ajuda o outro sem esforço.', aperta: 'Os ritmos são diferentes. Vale combinar antes.' };
 const sinastria = u => ({
-  slug: 'sinastria', nome: 'Sinastria', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio',
+  slug: 'sinastria', nome: 'Sinastria', og: 'Seu mapa astral\u00a0diário.', img: 'inicio',
   titulo: 'Sinastria amorosa grátis: compare dois mapas astrais',
   descricao: 'O que é sinastria e como comparar o seu mapa astral com o de outra pessoa. Veja um exemplo com os contatos explicados e comece grátis, sem cadastro.',
   h1: 'Sinastria: dois mapas, lado a lado',
@@ -316,7 +316,7 @@ const sinastria = u => ({
 <section><h2>O que olhar na sinastria amorosa</h2>${tabela(['Pontos', 'Assunto', 'Uma boa pergunta para os dois'], [['Sol e Lua', 'O que move um e o que acalma o outro', 'O que faz você se sentir em casa?'], ['Vênus e Marte', 'O jeito de gostar e o jeito de agir', 'Como você gosta de receber carinho?'], ['Mercúrio e Mercúrio', 'A conversa', 'Você prefere falar na hora ou pensar antes?'], ['Lua e Lua', 'O ritmo das emoções', 'Quando o dia pesa, você quer companhia ou silêncio?'], ['Ascendentes', 'A primeira impressão', 'O que você achou de mim no começo?']])}</section>
 <section><div class="tx"><h2>Como fazer a sua</h2><ol class="ps"><li><b>Faça o seu mapa.</b> Dia, cidade e hora, se souber.</li><li><b>Ponha o outro mapa ao lado.</b> Em Nós, compare na hora com o dia e a cidade em que a pessoa nasceu, se ela concordar. Ou mande o convite pelo WhatsApp.</li><li><b>Veja onde os dois mapas se tocam.</b> O primeiro contato é grátis. A comparação completa entra nos <a href="${u('planos')}">planos</a>, a partir de ${rs(PRECO.mes)} por mês, com 7 dias grátis, ou por ${rs(PRECO.avsin)} uma vez só, para uma pessoa.</li></ol></div></section>
 <section><div class="tx"><h2>Perguntas comuns</h2><dl class="f"><div><dt>Precisa da hora de nascimento dos dois?</dt><dd>Não. Sem a hora, a comparação usa o Sol, Mercúrio, Vênus e Marte. Com a hora, entram a Lua e o <a href="${u('ascendente')}">Ascendente</a>.</dd></div><div><dt>Que signos combinam?</dt><dd>Olhar só o signo do Sol diz pouco. Lia e Téo têm signos opostos e, mesmo assim, contatos que fluem entre Marte, Mercúrio e Vênus. A sinastria mostra o conjunto.</dd></div><div><dt>Vocês dão uma nota para o casal?</dt><dd>Não. Mostramos cada contato e o assunto dele, para vocês conversarem.</dd></div><div><dt>Os dados da outra pessoa ficam com vocês?</dt><dd>Não. Tudo é calculado no seu aparelho. Veja a <a href="${u('privacidade')}">política de privacidade</a>.</dd></div></dl></div></section>`,
-  fim: ['Compare o seu céu com o de alguém.', 'Comece pelo seu mapa. São três passos, é grátis e não pede cadastro.'],
+  fim: ['Compare o seu mapa com o de alguém.', 'Comece pelo seu mapa. São três passos, é grátis e não pede cadastro.'],
 });
 
 /* ---------- calendario ---------- */
@@ -368,7 +368,7 @@ const metodo = u => ({
 /* ---------- depois da compra ---------- */
 // A Stripe manda para ca com ?session_id= e ?plano=. Fora da busca. O script guarda o passe na mesma chave do aplicativo (src/acesso.js).
 const obrigado = u => ({
-  slug: 'obrigado', nome: 'Meu acesso', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', fora: true, mudou: MUDOU.planos,
+  slug: 'obrigado', nome: 'Meu acesso', og: 'Seu mapa astral\u00a0diário.', img: 'inicio', fora: true, mudou: MUDOU.planos,
   titulo: 'Abrir o meu acesso | mapaastral.live', descricao: 'Comprou no mapaastral.live? Abra o seu acesso com o e-mail da compra.',
   h1: 'Abra o seu acesso', resposta: 'Pagamento feito na Stripe? Escreva o e-mail que você usou lá.', mini: '', cta: '', figura: '',
   acao: `<div id="ab"><form id="fa" novalidate><label for="fa-e">E-mail da compra</label><input id="fa-e" name="e" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="voce@exemplo.com"><fieldset><legend>O que você comprou</legend><label><input type="radio" name="p" value="ano"> Por ano</label><label><input type="radio" name="p" value="mes"> Por mês</label><label><input type="radio" name="p" value="avulso"> Uma vez só</label></fieldset><p class="erro" id="fa-r" role="alert"></p><button class="bt" id="fa-b">Abrir o meu acesso</button></form>
@@ -398,7 +398,7 @@ if(s){x.textContent="Conferindo a sua compra.";pede({s:s,tipo:p||"mes"}).then(fu
 // Ate a prova com um Muse de verdade, a pagina diz que esta em teste, por convite.
 const PERGUNTAS = `<h2>O que dá para perguntar</h2>${tabela(['Você pergunta', 'O Muse lê aqui'], [['Como está o meu dia?', 'O tema, as áreas marcadas e a janela dourada'], ['Qual é a minha Lua?', 'Sol, Lua e Ascendente, com uma frase'], ['Que datas vêm aí?', 'Suas próximas datas-chave, com o motivo'], ['Como está o céu hoje?', 'Fase e signo da Lua, e o que está retrógrado']])}`;
 const muse = u => ({
-  slug: 'muse', nome: 'Seu mapa astral no Muse', og: 'Descubra o\u00a0seu\u00a0céu.', img: 'inicio', passo: 'muse-pagina',
+  slug: 'muse', nome: 'Seu mapa astral no Muse', og: 'Seu mapa astral\u00a0diário.', img: 'inicio', passo: 'muse-pagina',
   titulo: 'Seu mapa astral no Muse: conexão com o assistente da Meta',
   descricao: 'Conecte o seu mapa astral ao Muse e pergunte como está o seu dia. Conectar é grátis, sem enviar data, hora nem cidade de nascimento. Em teste, por convite.',
   h1: 'Seu mapa astral no Muse',
@@ -409,13 +409,13 @@ const muse = u => ({
   figura: conversa,
   corpo: `
 <section>${PERGUNTAS}</section>
-<section id="conectar"><div class="lado"><div class="tx"><h2>Como conectar</h2><p>Você precisa de um convite e de uma conta no Muse.</p><ol class="ps" style="margin-top:24px"><li><a href="/#muse">Toque em Conectar o meu Muse</a>, escreva o convite e autorize. Se ainda não tem mapa aqui, você faz antes, em três passos.</li><li>Copie a mensagem pronta e mande para o Muse.</li><li>Quando ele pedir a credencial, cole a chave. A tela avisa quando ele ler o seu céu.</li></ol></div><div class="tx"><h2>Se travar</h2><p><b>O Muse diz que a chave foi recusada, com erro 403.</b> Quase sempre a chave está certa. Faltou o Muse se identificar no pedido. Mande de novo a mensagem pronta, inteira: ela já pede isso.</p><p><b>Perdeu a chave.</b> No mapaastral.live, abra Ajustes e toque em Terminar a conexão. Você recebe outra, sem gastar convite.</p><p>Ainda não tem convite? Escreva para ${MAIL}. São poucas vagas nesta fase.</p></div></div></section>
+<section id="conectar"><div class="lado"><div class="tx"><h2>Como conectar</h2><p>Você precisa de um convite e de uma conta no Muse.</p><ol class="ps" style="margin-top:24px"><li><a href="/#muse">Toque em Conectar o meu Muse</a>, escreva o convite e autorize. Se ainda não tem mapa aqui, você faz antes, em três passos.</li><li>Copie a mensagem pronta e mande para o Muse.</li><li>Quando ele pedir a credencial, cole a chave. A tela avisa quando ele ler o seu mapa.</li></ol></div><div class="tx"><h2>Se travar</h2><p><b>O Muse diz que a chave foi recusada, com erro 403.</b> Quase sempre a chave está certa. Faltou o Muse se identificar no pedido. Mande de novo a mensagem pronta, inteira: ela já pede isso.</p><p><b>Perdeu a chave.</b> No mapaastral.live, abra Ajustes e toque em Terminar a conexão. Você recebe outra, sem gastar convite.</p><p>Ainda não tem convite? Escreva para ${MAIL}. São poucas vagas nesta fase.</p></div></div></section>
 <section><h2>Conectar é grátis. Continuar é do plano.</h2>${tabela(['No Muse', 'Nos 7 primeiros dias', 'Depois, sem plano', 'Com o plano'], [
     ['Céu geral do dia', 'Sim', 'Sim', 'Sim'],
     ['Sol, Lua e Ascendente', 'Sim', 'Sim', 'Sim'],
     ['Seu dia', 'Tema, áreas e janela dourada', 'Não', 'Também o que fazer, o motivo e os próximos dias'],
     ['Datas-chave', 'As 4 próximas', 'Não', 'Todas']])}<p style="margin-top:24px">No site, o que é grátis continua grátis, com ou sem o Muse. O plano custa ${rs(PRECO.mes)} por mês ou ${rs(PRECO.ano)} por ano, com 7 dias grátis no começo. <a href="${u('planos')}">Ver os planos</a>.</p></section>
-<section><div class="lado"><div class="tx"><h2>O que o Muse recebe</h2><p>As leituras do seu céu, quando você pergunta. Ele só lê: não muda nada no seu mapa, na sua agenda nem na sua assinatura.</p><p>O Muse não recebe data, hora nem cidade de nascimento. Com o signo e as datas, dá para estimar o dia em que você nasceu. Por isso, só conecte se quiser.</p><p><a href="${u('privacidade')}#muse">Ver a privacidade da conexão</a></p></div><div class="tx"><h2>Como desligar</h2><p>No mapaastral.live, abra Ajustes e toque em Desligar. A conexão para na hora, e apagamos o que estava no nosso serviço.</p><p>O que já apareceu nas suas conversas fica no Muse. Para apagar, use os controles de lá.</p></div></div></section>
+<section><div class="lado"><div class="tx"><h2>O que o Muse recebe</h2><p>As leituras do seu mapa, quando você pergunta. Ele só lê: não muda nada no seu mapa, na sua agenda nem na sua assinatura.</p><p>O Muse não recebe data, hora nem cidade de nascimento. Com o signo e as datas, dá para estimar o dia em que você nasceu. Por isso, só conecte se quiser.</p><p><a href="${u('privacidade')}#muse">Ver a privacidade da conexão</a></p></div><div class="tx"><h2>Como desligar</h2><p>No mapaastral.live, abra Ajustes e toque em Desligar. A conexão para na hora, e apagamos o que estava no nosso serviço.</p><p>O que já apareceu nas suas conversas fica no Muse. Para apagar, use os controles de lá.</p></div></div></section>
 <section><div class="tx"><h2>Perguntas comuns</h2><dl class="f"><div><dt>A Meta fez isto com vocês?</dt><dd>Não. O Muse aceita conectores de outros serviços, e este é nosso. A Meta não revisou nem indicou esta conexão.</dd></div><div><dt>O Muse calcula o meu mapa?</dt><dd>Não. O cálculo é feito aqui, no seu aparelho, com o <a href="${u('metodo')}">nosso método</a>. O Muse lê o resultado e conta para você. Se a resposta dele parecer diferente, vale a do site.</dd></div><div><dt>Por que ele diz que o dia não foi enviado?</dt><dd>As leituras se renovam quando você abre o mapaastral.live no aparelho em que conectou, ou em qualquer um da sua conta. Abra o site e pergunte de novo.</dd></div><div><dt>Preciso saber a hora em que nasci?</dt><dd>Não. Sem ela, Ascendente e casas ficam em aberto, como no site.</dd></div></dl></div></section>`,
   fim: ['Comece pelo seu mapa.', 'É grátis e não pede cadastro. A conexão vem depois, se você quiser.'],
 });
