@@ -4,8 +4,8 @@
 
 // Prazos, em dias. Cada um e uma regra diferente: mudar um nao muda os outros.
 export const DIAS = {
-  teste: 7,    // teste gratis dos planos por mes e por ano. Tem de ser igual ao da Stripe
-  muse: 7,     // dia pessoal gratis na conexao com o Muse
+  teste: 3,    // teste gratis dos planos por mes e por ano. Tem de ser igual ao da Stripe
+  muse: 3,     // dia pessoal gratis na conexao com o Muse
   devolve: 7,  // direito de desistir da compra, por lei. Nao acompanha o teste
 };
 const ORDEM = ['', 'primeiro', 'segundo', 'terceiro', 'quarto', 'quinto', 'sexto', 'sétimo'];

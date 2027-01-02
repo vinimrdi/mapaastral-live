@@ -13,7 +13,7 @@ export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Pla
 // A mesma linha em todo rodape, no aplicativo e no llms.txt. Sem rua nem telefone, por ordem do Vinicius.
 export const ASSINA = `${EMPRESA.razao}, CNPJ ${EMPRESA.cnpj}, ${EMPRESA.cidade}/${EMPRESA.uf}`;
 // Dia em que o texto de cada pagina mudou de verdade. Nao mexa se so o visual mudou.
-export const MUDOU = { muse: '2026-12-28', inicio: '2026-12-28', 'mapa-astral': '2026-12-28', ascendente: '2026-12-27', sinastria: '2026-12-28', 'calendario-lunar-2027': '2026-12-28', 'calendario-astrologico-pessoal': '2026-12-28', metodo: '2026-12-28', privacidade: '2026-12-28', planos: '2026-12-28', termos: '2026-12-28', cancelamento: '2026-12-28', 'proxima-lua': '2026-12-28' };
+export const MUDOU = { muse: '2027-01-02', inicio: '2027-01-02', 'mapa-astral': '2027-01-02', ascendente: '2026-12-27', sinastria: '2027-01-02', 'calendario-lunar-2027': '2026-12-28', 'calendario-astrologico-pessoal': '2027-01-02', metodo: '2027-01-02', privacidade: '2026-12-28', planos: '2027-01-02', termos: '2027-01-02', cancelamento: '2027-01-02', 'proxima-lua': '2026-12-28' };
 // Servico somente leitura que liga o mapa a assistentes. Codigo em conexao/. Mudou a chave LIGADO de teste para sim: revise /muse/, planos, inicio e llms.txt.
 export const CONEXAO = 'https://conexao.mapaastral-live.workers.dev/mcp';
 export const ANO = 2027;
