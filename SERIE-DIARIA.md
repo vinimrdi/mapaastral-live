@@ -1,5 +1,7 @@
 # Série de mensagens diárias, janeiro de 2027
 
+**Para agendar, use [AGENDAR-JANEIRO.md](AGENDAR-JANEIRO.md).** Desde 2/1/2027, 15h30, os pacotes trazem só as peças que ainda podem sair, com as legendas.
+
 85 imagens de 1080 x 1350, uma por post, as mesmas nas duas redes. **As 85 foram aprovadas pelo Vinicius em 27/12/2026, 19h19.** Pedido dele no mesmo dia. Situação de cada uma e endereço para liberar imagem por imagem: [SERIE-DIARIA-ENVIO.md](SERIE-DIARIA-ENVIO.md). Só vale como agendado o que aparece na lista da rede.
 
 ![Folha de contato](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/folha-de-contato.jpg)
@@ -50,10 +52,10 @@ Se faltar vaga em qualquer rede, a preferência é: mensagem do dia, conversa co
 
 ## Pacotes
 
-- [01 a 03/01, 7 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-01-a-03-01.zip)
-- [04 a 10/01, 14 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-04-a-10-01.zip)
-- [11 a 17/01, 15 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-11-a-17-01.zip)
-- [18 a 24/01, 23 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-18-a-24-01.zip)
+- [01 a 03/01, 3 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-01-a-03-01.zip)
+- [04 a 10/01, 10 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-04-a-10-01.zip)
+- [11 a 17/01, 9 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-11-a-17-01.zip)
+- [18 a 24/01, 18 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-18-a-24-01.zip)
 - [25 a 31/01, 26 imagens](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/serie-25-a-31-01.zip)
 
 ## Mapa de janeiro

@@ -1,5 +1,7 @@
 # Trocas para a arte final
 
+**Lista atual, de 2/1/2027, 15h: [AGENDAR-JANEIRO.md](AGENDAR-JANEIRO.md).** Ela vale sobre as situações mais antigas desta página.
+
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé.
 
 **Situação em 01/01/2027, 22h10:** Instagram com 20 posts no ar: as 12 previsões, 6 Reels e os 2 carrosséis das Luas. Na lista, 15 Reels, de 2 a 16/1, às 19:00, sem repetidos. Os posts antigos de Peixes (31/12), Touro (4/1) e Virgem (5/1) saíram da lista sem ir ao ar, e os novos não entraram. Luas de janeiro não entrou. Destaques no perfil: Seu mapa, Luas, Amor e Planos; falta Comece aqui. **TikTok, lido em 02/01/2027, 2h24, na conta certa:** 29 agendados, de 2/1, 17:00, a 20/1, 22:00, sem repetidos, e 23 no ar. As 5 legendas a corrigir continuam as antigas. Com 29 na lista, cabe uma peça se o teto for 30: usar para Touro 4/1. Trocar uma por vez, criar, ver as duas, excluir a antiga, e a vaga volta a abrir.
