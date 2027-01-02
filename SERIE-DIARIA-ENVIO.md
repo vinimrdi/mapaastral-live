@@ -6,6 +6,7 @@ Aprovada inteira pelo Vinicius em 27/12/2026, 19h19. A mesma ordem vale para as 
 - Cada imagem tem endereço próprio, para liberar uma a uma no navegador. O nome do arquivo começa pelo número da peça.
 - Situação: **falta**, **na lista** (só depois de ver na lista da rede), **no ar** ou **pulada** (venceu sem entrar).
 - No Instagram, parar na primeira recusa.
+- **Mudança de 2/1/2027, aprovada pelo Vini:** as peças 18, 25 e 43 (avisos de trânsito) saem de manhã no mesmo dia, no lugar das peças 17, 24 e 40, que não devem ser enviadas. A noite de 9, 12 e 19/1 é dos [carrosséis sobre datas](CARROSSEIS-DE-DATAS.md).
 - **cede a vaga**: em 2/1/2027, estes 12 lembretes deram lugar aos [carrosséis ilustrados](CARROSSEIS-ILUSTRADOS.md). Não enviar. A peça 6 deu lugar ao post [Seu mapa astral é o céu da hora em que você nasceu](MAPA-EM-CAMADAS.md). Não enviar.
 
 ## Lote 1: 01 a 03/01
@@ -48,8 +49,8 @@ Pacote: https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/
 | 14 | qui 07/01 | 23:30 | 20:30 | [O começo cabe em uma única linha](SERIE-DIARIA.md#n14) | cede a vaga | cede a vaga |
 | 15 | sex 08/01 | 07:30 | 08:00 | [A delicadeza abre a sua noite](SERIE-DIARIA.md#n15) | falta | falta |
 | 16 | sex 08/01 | 23:30 | 20:30 | [Vênus em Sagitário, 7 de janeiro a 3 de fevereiro](SERIE-DIARIA.md#n16) | falta | falta |
-| 17 | sáb 09/01 | 07:30 | 08:00 | [Uma conversa inédita movimenta o seu sábado](SERIE-DIARIA.md#n17) | falta | falta |
-| 18 | sáb 09/01 | 23:30 | 20:30 | [Marte retrógrado, 10 de janeiro a 1º de abril](SERIE-DIARIA.md#n18) | falta | falta |
+| 17 | sáb 09/01 | 07:30 | 08:00 | [Uma conversa inédita movimenta o seu sábado](SERIE-DIARIA.md#n17) | cede a vaga | cede a vaga |
+| 18 | sáb 09/01 | 07:30 | 08:00 | [Marte retrógrado, 10 de janeiro a 1º de abril](SERIE-DIARIA.md#n18) | falta | falta |
 | 19 | dom 10/01 | 07:30 | 08:00 | [O seu ritmo desacelera, e a técnica se apura](SERIE-DIARIA.md#n19) | falta | falta |
 | 20 | dom 10/01 | 12:15 | 15:00 | [Escorpião: Marte, seu regente tradicional, reaproxima amizades antigas](SERIE-DIARIA.md#n20) | falta | falta |
 | 21 | dom 10/01 | 23:30 | 20:30 | [A sua semana, 11 a 17 de janeiro](SERIE-DIARIA.md#n21) | falta | falta |
@@ -81,8 +82,8 @@ Pacote: https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/
 |---|---|---|---|---|---|---|
 | 22 | seg 11/01 | 07:30 | 08:00 | [O seu afeto se aprofunda em escolha](SERIE-DIARIA.md#n22) | falta | falta |
 | 23 | seg 11/01 | 23:30 | 20:30 | [A sua gentileza acalma quem chega](SERIE-DIARIA.md#n23) | cede a vaga | cede a vaga |
-| 24 | ter 12/01 | 07:30 | 08:00 | [A sua intuição trabalha junto com o método](SERIE-DIARIA.md#n24) | falta | falta |
-| 25 | ter 12/01 | 23:30 | 20:30 | [Mercúrio em Aquário, 13 a 31 de janeiro](SERIE-DIARIA.md#n25) | falta | falta |
+| 24 | ter 12/01 | 07:30 | 08:00 | [A sua intuição trabalha junto com o método](SERIE-DIARIA.md#n24) | cede a vaga | cede a vaga |
+| 25 | ter 12/01 | 07:30 | 08:00 | [Mercúrio em Aquário, 13 a 31 de janeiro](SERIE-DIARIA.md#n25) | falta | falta |
 | 26 | qua 13/01 | 07:30 | 08:00 | [As suas ideias alcançam o futuro](SERIE-DIARIA.md#n26) | falta | falta |
 | 27 | qua 13/01 | 23:30 | 20:30 | [Diga a ideia em voz alta. Ela já tem corpo](SERIE-DIARIA.md#n27) | cede a vaga | cede a vaga |
 | 28 | qui 14/01 | 07:30 | 08:00 | [A resposta chega por um caminho novo](SERIE-DIARIA.md#n28) | falta | falta |
@@ -124,10 +125,10 @@ Pacote: https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/
 | 37 | seg 18/01 | 07:30 | 08:00 | [A sua curiosidade encontra um método](SERIE-DIARIA.md#n37) | falta | falta |
 | 38 | seg 18/01 | 12:15 | 15:00 | [Gêmeos: Mercúrio, seu regente, dá estrutura ao que você aprende](SERIE-DIARIA.md#n38) | falta | falta |
 | 39 | seg 18/01 | 23:30 | 20:30 | [Uma boa pergunta abre a porta inteira](SERIE-DIARIA.md#n39) | cede a vaga | cede a vaga |
-| 40 | ter 19/01 | 07:30 | 08:00 | [Você encerra um ciclo com clareza](SERIE-DIARIA.md#n40) | falta | falta |
+| 40 | ter 19/01 | 07:30 | 08:00 | [Você encerra um ciclo com clareza](SERIE-DIARIA.md#n40) | cede a vaga | cede a vaga |
 | 41 | ter 19/01 | 12:15 | 12:15 | [Sagitário: Um encontro amplia o seu mapa de possibilidades](SERIE-DIARIA.md#n41) | falta | falta |
 | 42 | ter 19/01 | 19:00 | 19:00 | [Capricórnio, 2027 em seis palavras](SERIE-DIARIA.md#n42) | falta | falta |
-| 43 | ter 19/01 | 23:30 | 20:30 | [A temporada de Aquário, 20 de janeiro a 18 de fevereiro](SERIE-DIARIA.md#n43) | falta | falta |
+| 43 | ter 19/01 | 07:30 | 08:00 | [A temporada de Aquário, 20 de janeiro a 18 de fevereiro](SERIE-DIARIA.md#n43) | falta | falta |
 | 44 | qua 20/01 | 07:30 | 08:00 | [O futuro entra na sua conversa](SERIE-DIARIA.md#n44) | falta | falta |
 | 45 | qua 20/01 | 12:15 | 12:15 | [Aquário: O Sol entra no seu signo e ilumina a sua direção](SERIE-DIARIA.md#n45) | falta | falta |
 | 46 | qua 20/01 | 23:30 | 20:30 | [Você é o lar de alguém](SERIE-DIARIA.md#n46) | cede a vaga | cede a vaga |

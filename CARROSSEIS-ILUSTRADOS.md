@@ -9,6 +9,7 @@
 - **Homens redesenhados em 2/1/2027, 12h30**, a pedido do Vini: Sagitário (1, 2, 3, 4, 5 e 7), Áries 7, Gêmeos 3, Libra 5, Câncer 5, Virgem 4, Aquário 3 e 7, Escorpião 3. Texto e legenda iguais. Baixe de novo esses oito antes de anexar.
 - **Cenas novas em 2/1/2027, à tarde** (fase de histórias, pedido do Vini): 31 imagens dos 11 signos mudaram de cena e enquadramento. Capas, slide dos três objetos, textos e legendas iguais. Vale para os 11: baixe de novo antes de anexar.
 - Sete imagens por carrossel, 1080 x 1350, na ordem 01 a 07.
+- **Ajuste final em 2/1/2027, 13h**, a pedido do Vini: capa de Escorpião nova, cenas 2, 3, 5 e 7 de Peixes novas e passagem de cor mais suave nas cenas de água de Escorpião, Peixes, Câncer e Aquário. Gêmeos 3 também mudou. O resto está aprovado por ele (12h48).
 - Antes de cada envio, ler a lista da rede. Se o signo já estiver lá, não enviar de novo. Só marcar como agendado o que aparecer na lista.
 - Instagram: 23:30 fica 4h30 depois da peça das 19:00. Parar na primeira recusa.
 - TikTok: 20:30 fica a 1h30 ou mais de qualquer item da lista lida em 2/1, 2h24. Com 29 agendados e o aviso de limite de 30, cada carrossel entra quando abrir vaga.
@@ -656,7 +657,7 @@ https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis
 https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/07.jpg
 ```
 
-Texto alternativo: Escorpião. Ilustração em tons pastel, sete quadros: um mergulho encontra a pérola e volta à superfície.
+Texto alternativo: Escorpião. Ilustração em tons pastel, sete quadros: uma pérola de luz sai da água e passa a brilhar por dentro.
 
 **Instagram, sáb 23/01, 23:30**
 

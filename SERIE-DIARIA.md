@@ -70,17 +70,17 @@ Se faltar vaga em qualquer rede, a preferência é: mensagem do dia, conversa co
 | qua 06/01 | 07:30 **N12** · 12:15 F · 19:00 A · 23:30 **N13** | 08:00 **N12** · 12:15 A · 20:30 **N13** · 22:00 A |
 | qui 07/01 | 09:00 F · 12:15 F · 19:00 A · 23:30 **N14** | 09:00 F · 12:15 A · 20:30 **N14** · 22:00 A |
 | sex 08/01 | 07:30 **N15** · 12:15 F · 19:00 A · 23:30 **N16** | 08:00 **N15** · 12:15 A · 18:00 A · 20:30 **N16** |
-| sáb 09/01 | 07:30 **N17** · 12:15 F · 19:00 A · 23:30 **N18** | 08:00 **N17** · 12:15 A · 17:00 A · 20:30 **N18** |
+| sáb 09/01 | 07:30 **N18** · 12:15 F · 19:00 A · 23:30 **Datas** | 08:00 **N18** · 12:15 A · 17:00 A · 20:30 **Datas** |
 | dom 10/01 | 07:30 **N19** · 12:15 **N20** · 19:00 A · 23:30 **N21** | 08:00 **N19** · 13:00 A · 15:00 **N20** · 20:30 **N21** |
 | seg 11/01 | 07:30 **N22** · 12:15 F · 19:00 A · 23:30 **N23** | 08:00 **N22** · 12:15 A · 19:00 A · 20:30 **N23** |
-| ter 12/01 | 07:30 **N24** · 12:15 F · 19:00 A · 23:30 **N25** | 08:00 **N24** · 12:15 A · 20:30 **N25** · 22:00 A |
+| ter 12/01 | 07:30 **N25** · 12:15 F · 19:00 A · 23:30 **Datas** | 08:00 **N25** · 12:15 A · 20:30 **Datas** · 22:00 A |
 | qua 13/01 | 07:30 **N26** · 12:15 F · 19:00 A · 23:30 **N27** | 08:00 **N26** · 12:15 A · 20:30 **N27** · 22:00 A |
 | qui 14/01 | 07:30 **N28** · 12:15 F · 19:00 A · 23:30 **N29** | 08:00 **N28** · 12:15 A · 20:30 **N29** · 22:00 A |
 | sex 15/01 | 09:00 F · 12:15 F · 19:00 A · 23:30 **N30** | 09:00 F · 12:15 A · 18:00 A · 20:30 **N30** |
 | sáb 16/01 | 07:30 **N31** · 12:15 **N32** · 19:00 A · 23:30 **N33** | 08:00 **N31** · 12:15 **N32** · 17:00 A · 20:30 **N33** |
 | dom 17/01 | 07:30 **N34** · 12:15 **N35** · 19:00 F · 23:30 **N36** | 08:00 **N34** · 13:00 A · 15:00 **N35** · 20:30 **N36** |
 | seg 18/01 | 07:30 **N37** · 12:15 **N38** · 19:00 F · 23:30 **N39** | 08:00 **N37** · 13:00 A · 15:00 **N38** · 20:30 **N39** |
-| ter 19/01 | 07:30 **N40** · 12:15 **N41** · 19:00 **N42** · 23:30 **N43** | 08:00 **N40** · 12:15 **N41** · 19:00 **N42** · 20:30 **N43** |
+| ter 19/01 | 07:30 **N43** · 12:15 **N41** · 19:00 **N42** · 23:30 **Datas** | 08:00 **N43** · 12:15 **N41** · 19:00 **N42** · 20:30 **Datas** |
 | qua 20/01 | 07:30 **N44** · 12:15 **N45** · 19:00 F · 23:30 **N46** | 08:00 **N44** · 12:15 **N45** · 20:30 **N46** · 22:00 A |
 | qui 21/01 | 07:30 **N47** · 12:15 F · 19:00 **N48** · 23:30 **N49** | 08:00 **N47** · 12:15 F · 19:00 **N48** · 20:30 **N49** |
 | sex 22/01 | 07:30 **N50** · 12:15 F · 19:00 **N51** · 23:30 **N52** | 08:00 **N50** · 12:15 F · 19:00 **N51** · 20:30 **N52** |
@@ -122,14 +122,14 @@ Se faltar vaga em qualquer rede, a preferência é: mensagem do dia, conversa co
 | 15 | sex 08/01 | 07:30 | 08:00 | Mensagem do dia | [A delicadeza abre a sua noite](#n15) | [15-08-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/15-08-01-0730-mensagem-do-dia.jpg) |
 | 16 | sex 08/01 | 23:30 | 20:30 | Agenda | [Vênus em Sagitário, 7 de janeiro a 3 de fevereiro](#n16) | [16-08-01-2330-agenda-venus-em-sagitario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/16-08-01-2330-agenda-venus-em-sagitario.jpg) |
 | 17 | sáb 09/01 | 07:30 | 08:00 | Mensagem do dia | [Uma conversa inédita movimenta o seu sábado](#n17) | [17-09-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/17-09-01-0730-mensagem-do-dia.jpg) |
-| 18 | sáb 09/01 | 23:30 | 20:30 | Agenda | [Marte retrógrado, 10 de janeiro a 1º de abril](#n18) | [18-09-01-2330-agenda-marte-retrogrado.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/18-09-01-2330-agenda-marte-retrogrado.jpg) |
+| 18 | sáb 09/01 | 07:30 | 08:00 | Agenda | [Marte retrógrado, 10 de janeiro a 1º de abril](#n18) | [18-09-01-2330-agenda-marte-retrogrado.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/18-09-01-2330-agenda-marte-retrogrado.jpg) |
 | 19 | dom 10/01 | 07:30 | 08:00 | Mensagem do dia | [O seu ritmo desacelera, e a técnica se apura](#n19) | [19-10-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/19-10-01-0730-mensagem-do-dia.jpg) |
 | 20 | dom 10/01 | 12:15 | 15:00 | Conversa com um signo | [Escorpião: Marte, seu regente tradicional, reaproxima amizades antigas](#n20) | [20-10-01-1215-conversa-escorpiao.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/20-10-01-1215-conversa-escorpiao.jpg) |
 | 21 | dom 10/01 | 23:30 | 20:30 | Agenda | [A sua semana, 11 a 17 de janeiro](#n21) | [21-10-01-2330-agenda-semana.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/21-10-01-2330-agenda-semana.jpg) |
 | 22 | seg 11/01 | 07:30 | 08:00 | Mensagem do dia | [O seu afeto se aprofunda em escolha](#n22) | [22-11-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/22-11-01-0730-mensagem-do-dia.jpg) |
 | 23 | seg 11/01 | 23:30 | 20:30 | Lembrete da noite | [A sua gentileza acalma quem chega](#n23) | [23-11-01-2330-lembrete.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/23-11-01-2330-lembrete.jpg) |
 | 24 | ter 12/01 | 07:30 | 08:00 | Mensagem do dia | [A sua intuição trabalha junto com o método](#n24) | [24-12-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/24-12-01-0730-mensagem-do-dia.jpg) |
-| 25 | ter 12/01 | 23:30 | 20:30 | Agenda | [Mercúrio em Aquário, 13 a 31 de janeiro](#n25) | [25-12-01-2330-agenda-mercurio-em-aquario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/25-12-01-2330-agenda-mercurio-em-aquario.jpg) |
+| 25 | ter 12/01 | 07:30 | 08:00 | Agenda | [Mercúrio em Aquário, 13 a 31 de janeiro](#n25) | [25-12-01-2330-agenda-mercurio-em-aquario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/25-12-01-2330-agenda-mercurio-em-aquario.jpg) |
 | 26 | qua 13/01 | 07:30 | 08:00 | Mensagem do dia | [As suas ideias alcançam o futuro](#n26) | [26-13-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/26-13-01-0730-mensagem-do-dia.jpg) |
 | 27 | qua 13/01 | 23:30 | 20:30 | Lembrete da noite | [Diga a ideia em voz alta. Ela já tem corpo](#n27) | [27-13-01-2330-lembrete.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/27-13-01-2330-lembrete.jpg) |
 | 28 | qui 14/01 | 07:30 | 08:00 | Mensagem do dia | [A resposta chega por um caminho novo](#n28) | [28-14-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/28-14-01-0730-mensagem-do-dia.jpg) |
@@ -147,7 +147,7 @@ Se faltar vaga em qualquer rede, a preferência é: mensagem do dia, conversa co
 | 40 | ter 19/01 | 07:30 | 08:00 | Mensagem do dia | [Você encerra um ciclo com clareza](#n40) | [40-19-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/40-19-01-0730-mensagem-do-dia.jpg) |
 | 41 | ter 19/01 | 12:15 | 12:15 | Conversa com um signo | [Sagitário: Um encontro amplia o seu mapa de possibilidades](#n41) | [41-19-01-1215-conversa-sagitario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/41-19-01-1215-conversa-sagitario.jpg) |
 | 42 | ter 19/01 | 19:00 | 19:00 | 2027 em seis palavras | [Capricórnio, 2027 em seis palavras](#n42) | [42-19-01-1900-2027-em-palavras-capricornio.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/42-19-01-1900-2027-em-palavras-capricornio.jpg) |
-| 43 | ter 19/01 | 23:30 | 20:30 | Agenda | [A temporada de Aquário, 20 de janeiro a 18 de fevereiro](#n43) | [43-19-01-2330-agenda-a-temporada-de-aquario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/43-19-01-2330-agenda-a-temporada-de-aquario.jpg) |
+| 43 | ter 19/01 | 07:30 | 08:00 | Agenda | [A temporada de Aquário, 20 de janeiro a 18 de fevereiro](#n43) | [43-19-01-2330-agenda-a-temporada-de-aquario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/43-19-01-2330-agenda-a-temporada-de-aquario.jpg) |
 | 44 | qua 20/01 | 07:30 | 08:00 | Mensagem do dia | [O futuro entra na sua conversa](#n44) | [44-20-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/44-20-01-0730-mensagem-do-dia.jpg) |
 | 45 | qua 20/01 | 12:15 | 12:15 | Conversa com um signo | [Aquário: O Sol entra no seu signo e ilumina a sua direção](#n45) | [45-20-01-1215-conversa-aquario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/45-20-01-1215-conversa-aquario.jpg) |
 | 46 | qua 20/01 | 23:30 | 20:30 | Lembrete da noite | [Você é o lar de alguém](#n46) | [46-20-01-2330-lembrete.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/46-20-01-2330-lembrete.jpg) |
@@ -780,6 +780,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 <a id="n17"></a>
 ### 17. sáb 09/01: Uma conversa inédita movimenta o seu sábado
 
+**Cede a vaga (2/1/2027). Não enviar.**
+
 [17-09-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/17-09-01-0730-mensagem-do-dia.jpg)
 
 - Instagram 07:30. antes: 08/01 23:30, nº 16 desta série; depois: 09/01 12:15, post de signo, falta entrar
@@ -818,8 +820,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 [18-09-01-2330-agenda-marte-retrogrado.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/18-09-01-2330-agenda-marte-retrogrado.jpg)
 
-- Instagram 23:30. antes: 09/01 19:00, na lista; depois: 10/01 07:30, nº 19 desta série
-- TikTok 20:30. antes: 09/01 17:00, na lista; depois: 10/01 08:00, nº 19 desta série
+- Instagram 07:30 e TikTok 08:00, no mesmo dia (mudança de 2/1/2027). A noite é do [carrossel sobre datas](CARROSSEIS-DE-DATAS.md)
 
 Instagram
 
@@ -1032,6 +1033,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 <a id="n24"></a>
 ### 24. ter 12/01: A sua intuição trabalha junto com o método
 
+**Cede a vaga (2/1/2027). Não enviar.**
+
 [24-12-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/24-12-01-0730-mensagem-do-dia.jpg)
 
 - Instagram 07:30. antes: 11/01 23:30, nº 23 desta série; depois: 12/01 12:15, post de signo, falta entrar
@@ -1070,8 +1073,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 [25-12-01-2330-agenda-mercurio-em-aquario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/25-12-01-2330-agenda-mercurio-em-aquario.jpg)
 
-- Instagram 23:30. antes: 12/01 19:00, na lista; depois: 13/01 07:30, nº 26 desta série
-- TikTok 20:30. antes: 12/01 12:15, na lista; depois: 12/01 22:00, na lista
+- Instagram 07:30 e TikTok 08:00, no mesmo dia (mudança de 2/1/2027). A noite é do [carrossel sobre datas](CARROSSEIS-DE-DATAS.md)
 
 Instagram
 
@@ -1608,6 +1610,8 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 <a id="n40"></a>
 ### 40. ter 19/01: Você encerra um ciclo com clareza
 
+**Cede a vaga (2/1/2027). Não enviar.**
+
 [40-19-01-0730-mensagem-do-dia.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/40-19-01-0730-mensagem-do-dia.jpg)
 
 - Instagram 07:30. antes: 18/01 23:30, nº 39 desta série; depois: 19/01 12:15, nº 41 desta série
@@ -1722,8 +1726,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 
 [43-19-01-2330-agenda-a-temporada-de-aquario.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/43-19-01-2330-agenda-a-temporada-de-aquario.jpg)
 
-- Instagram 23:30. antes: 19/01 19:00, nº 42 desta série; depois: 20/01 07:30, nº 44 desta série
-- TikTok 20:30. antes: 19/01 19:00, nº 42 desta série; depois: 20/01 08:00, nº 44 desta série
+- Instagram 07:30 e TikTok 08:00, no mesmo dia (mudança de 2/1/2027). A noite é do [carrossel sobre datas](CARROSSEIS-DE-DATAS.md)
 
 Instagram
 
