@@ -2,6 +2,8 @@
 
 **Situação em 2/1/2027: prontos. Nenhum agendado ainda.**
 
+**Capricórnio:** por ordem do Vini (2/1, 5h56), publicar agora nas duas redes. Não agendar para 4/1. A data de 4/1 só vale para a rede que recusar hoje.
+
 - Arte aprovada pelo Vini em 2/1/2027, 2h08: Capricórnio como padrão e os outros 11 no mesmo padrão.
 - Sete imagens por carrossel, 1080 x 1350, na ordem 01 a 07.
 - Antes de cada envio, ler a lista da rede. Se o signo já estiver lá, não enviar de novo. Só marcar como agendado o que aparecer na lista.
