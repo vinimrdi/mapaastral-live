@@ -19,6 +19,8 @@ export const FRA = {
   FAZER: 'Fazer meu mapa',
   PASSOS: 'três passos',
   CHAMAR: 'Como quer que a gente te chame?',
+  // Titulo do retrato. O nome nao diz o genero: depois dele, so "voce" e verbo, nunca "esse", "essa" nem artigo.
+  RETRATO: n => n ? `${n}, você se reconhece aqui?` : 'Você se reconhece aqui?',
   SO_BRASIL: 'Por enquanto, só cidades do Brasil.',
   // Planos e compra
   PLANO: 'Seu mapa astral diário, com a leitura de cada dia.',
