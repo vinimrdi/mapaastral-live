@@ -2,7 +2,7 @@
 
 Arte e linguagem definidas pelo Vinicius em 27/12/2026, 10h15: nome em serifa leve, símbolo pequeno acima do nome, papel creme com degradê na cor do elemento, sem barra no pé.
 
-**Situação em 28/12/2026, 18h46:** Instagram com 32 na lista, sem repetidos. Todas as Luas de 2027 está no ar no Instagram, com a legenda do guia: não enviar de novo. Peixes 31/12, Touro 4/1 e Virgem 5/1 seguem na arte antiga. Destaques Planos e Amor criados. TikTok: a lista não foi lida, porque a sessão no Chrome está fora; no perfil, 7 posts no ar e os quatro de hoje até 17:30 saíram.
+**Situação em 01/01/2027, 22h10:** Instagram com 20 posts no ar: as 12 previsões, 6 Reels e os 2 carrosséis das Luas. Na lista, 15 Reels, de 2 a 16/1, às 19:00, sem repetidos. Os posts antigos de Peixes (31/12), Touro (4/1) e Virgem (5/1) saíram da lista sem ir ao ar, e os novos não entraram. Luas de janeiro não entrou. Destaques no perfil: Seu mapa, Luas, Amor e Planos; falta Comece aqui. TikTok não lido: o Chrome está em outra conta. Antes de anexar lá, confirmar que a conta aberta é @mapaastral.live.
 
 **Luas cheias com nome:** publicadas em 27/12, 16h59, nas duas redes. Não enviar de novo. Legenda corrigida nas duas (lida às 17h37).
 
@@ -32,9 +32,9 @@ Ouvir a faixa inteira antes. Se tiver voz, trocar. O som não entra na legenda c
 
 **Link:** sempre mapaastral.live, sem nada depois, em toda legenda nova. O que já está na lista com /tt ou /ig abre o mapa do mesmo jeito e não precisa ser refeito.
 
-**Próximo:** Peixes, post de signo, 31/12, 12:15, só no Instagram. Trocar até 11:15. Se não entrar, a versão antiga sai no horário: não excluir. Depois Touro, 4/1, e Virgem, 5/1, no Instagram. No TikTok não há mais trocas: só 5 legendas a refazer.
+**Próximo no Instagram:** Luas de janeiro, 2/1, 12:15. Depois Touro, 4/1, Virgem, 5/1, e os outros posts de signo por data. Touro e Virgem agora são posts novos: não há antigo para excluir. Peixes venceu em 31/12: pular.
 
-**Posts novos, só no Instagram:** Luas de janeiro, carrossel de oito imagens, 1/1/2027, 12:15, logo depois de Peixes. Todas as Luas de 2027 já está no ar nas duas redes.
+**Luas de janeiro, só no Instagram:** carrossel de oito imagens, passou de 1/1 e agora vai em 2/1, 12:15. O post Calendário de janeiro, do mesmo horário, é a página 2 deste carrossel: pular no Instagram. Todas as Luas de 2027 já está no ar nas duas redes.
 
 **Legendas para copiar:** [os 12 posts de signo](LEGENDAS-SIGNOS.md), [os Reels que faltam](LEGENDAS-REELS.md)
 
