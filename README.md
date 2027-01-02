@@ -11,6 +11,7 @@ Conta oficial no TikTok: [@mapaastral.live](https://www.tiktok.com/@mapaastral.l
 - [INSTAGRAM.md](INSTAGRAM.md): a agenda inteira, com links e legendas, caso seja preciso publicar à mão.
 - [LUAS-2027.md](LUAS-2027.md): carrossel mensal das Luas, com imagens, legendas e datas.
 - [SERIE-DIARIA.md](SERIE-DIARIA.md): série de mensagens diárias de janeiro, 85 imagens com data, hora e legenda por rede. Entra depois de tudo o que já foi aprovado.
+- [CARROSSEIS-ILUSTRADOS.md](CARROSSEIS-ILUSTRADOS.md): 12 carrosséis ilustrados, um por signo, de 4 a 23/1, com imagens, legenda e som.
 - [DESTAQUES.md](DESTAQUES.md): os cinco destaques do Instagram e a foto de perfil clara, com arquivos, ordem e figurinhas.
 - [TIKTOK.md](TIKTOK.md): a agenda do TikTok, com links, legendas e horários.
 - `agenda.mjs`: robô do Buffer, DESLIGADO. O Vinicius pediu agendamento nativo em 26/12/2026.
