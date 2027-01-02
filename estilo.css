@@ -101,3 +101,5 @@ b,strong{font-weight:500}thead th,header .lk,.mn summary,.mn nav .faz,.of .rec,#
 .abre .selo-t{margin-bottom:20px}.fxm+*{margin-top:0}.acs{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.abre .acs .bt{margin-top:0}.fxm :focus-visible{outline-color:#F1EADB}#conectar{scroll-margin-top:24px}
 @media(min-width:900px){.fxm{grid-template-columns:1fr 1fr;gap:64px;padding:56px}}
 @media(min-width:1040px){header nav.largo{gap:clamp(10px,1.4vw,20px)}header nav.largo a{white-space:nowrap}}
+.ln{display:block;background:none;border:0;padding:12px 0;min-height:44px;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}.ln[hidden]{display:none}
+#nc-r{display:block}

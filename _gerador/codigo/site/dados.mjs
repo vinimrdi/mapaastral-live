@@ -1,14 +1,15 @@
+import { FRA } from '../src/frases.js';
 // Fatos da marca usados nas paginas publicas, no schema e no llms.txt. Fonte unica: mude aqui, nunca na pagina.
 export const HOST = 'https://mapaastral.live';
 export const MARCA = 'mapaastral.live';
 // Frase publica do produto. A mesma em toda pagina que a usa.
-export const FRASE = 'Seu mapa astral diário, com o motivo de cada leitura.';
+export const FRASE = FRA.TITULO+', com o motivo de cada leitura.';
 export const DESCRICAO = 'Mapa astral, leitura do dia e calendário pessoal em português do Brasil, feitos do mapa de cada pessoa.';
 // Perfis oficiais. So entra endereco que existe e e da marca.
 export const PERFIS = ['https://www.instagram.com/mapaastral.live/', 'https://www.tiktok.com/@mapaastral.live'];
 // Quem responde pelo site: aparece em /metodo/ e /privacidade/. Campo null ainda nao foi informado: nao inventar. So o que esta preenchido vai para a pagina.
 // Dados mandados por ele em 28/12/2026.
-export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Planner Inteligência Digital Ltda', cnpj: '63.228.958/0001-54', cidade: 'Niterói', uf: 'RJ', pais: 'BR', email: 'contato@mapaastral.live' };
+export const EMPRESA = { nome: 'Planner Inteligência Digital Ltda', razao: 'Planner Inteligência Digital Ltda', cnpj: '63.228.958/0001-54', cidade: 'Niterói', uf: 'RJ', pais: 'BR', email: FRA.CORREIO };
 // A mesma linha em todo rodape, no aplicativo e no llms.txt. Sem rua nem telefone, por ordem do Vinicius.
 export const ASSINA = `${EMPRESA.razao}, CNPJ ${EMPRESA.cnpj}, ${EMPRESA.cidade}/${EMPRESA.uf}`;
 // Dia em que o texto de cada pagina mudou de verdade. Nao mexa se so o visual mudou.
