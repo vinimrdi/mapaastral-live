@@ -5,6 +5,7 @@
 **Capricórnio: NO AR nas duas redes em 2/1/2027** (Instagram perto das 5h59, TikTok às 6h01), com a legenda certa. Não enviar de novo, nem em 4/1. Faltam os outros 11.
 
 - Arte aprovada pelo Vini em 2/1/2027, 2h08: Capricórnio como padrão e os outros 11 no mesmo padrão.
+- **Imagens trocadas em 2/1/2027, à tarde**, a pedido do Vini (11h04): pessoas mais variadas nos 11 que ainda não saíram. Cena, texto e legenda iguais. Quem baixou antes deve baixar de novo.
 - Sete imagens por carrossel, 1080 x 1350, na ordem 01 a 07.
 - Antes de cada envio, ler a lista da rede. Se o signo já estiver lá, não enviar de novo. Só marcar como agendado o que aparecer na lista.
 - Instagram: 23:30 fica 4h30 depois da peça das 19:00. Parar na primeira recusa.
