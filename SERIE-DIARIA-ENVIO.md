@@ -6,7 +6,7 @@ Aprovada inteira pelo Vinicius em 27/12/2026, 19h19. A mesma ordem vale para as 
 - Cada imagem tem endereço próprio, para liberar uma a uma no navegador. O nome do arquivo começa pelo número da peça.
 - Situação: **falta**, **na lista** (só depois de ver na lista da rede), **no ar** ou **pulada** (venceu sem entrar).
 - No Instagram, parar na primeira recusa.
-- **cede a vaga**: em 2/1/2027, estes 12 lembretes deram lugar aos [carrosséis ilustrados](CARROSSEIS-ILUSTRADOS.md). Não enviar.
+- **cede a vaga**: em 2/1/2027, estes 12 lembretes deram lugar aos [carrosséis ilustrados](CARROSSEIS-ILUSTRADOS.md). Não enviar. A peça 6 deu lugar ao post [Seu mapa astral é o céu da hora em que você nasceu](MAPA-EM-CAMADAS.md). Não enviar.
 
 ## Lote 1: 01 a 03/01
 
@@ -19,7 +19,7 @@ Pacote: https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/serie-diaria/
 | 3 | sáb 02/01 | 07:30 | 08:00 | [Você percebe o essencial antes da explicação](SERIE-DIARIA.md#n3) | falta | falta |
 | 4 | sáb 02/01 | 23:30 | 20:30 | [A sua intensidade é uma forma de cuidado](SERIE-DIARIA.md#n4) | falta | falta |
 | 5 | dom 03/01 | 07:30 | 08:00 | [O seu afeto encontra a palavra certa](SERIE-DIARIA.md#n5) | falta | falta |
-| 6 | dom 03/01 | 12:15 | 15:00 | [Janeiro de 2027 em palavras](SERIE-DIARIA.md#n6) | falta | falta |
+| 6 | dom 03/01 | 12:15 | 15:00 | [Janeiro de 2027 em palavras](SERIE-DIARIA.md#n6) | cede a vaga | cede a vaga |
 | 7 | dom 03/01 | 23:30 | 20:30 | [A sua semana, 4 a 10 de janeiro](SERIE-DIARIA.md#n7) | falta | falta |
 
 Imagens, em ordem de envio:
@@ -30,7 +30,6 @@ https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diar
 https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/03-02-01-0730-mensagem-do-dia.jpg
 https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/04-02-01-2330-lembrete.jpg
 https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/05-03-01-0730-mensagem-do-dia.jpg
-https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/06-03-01-1215-janeiro-em-palavras.jpg
 https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/07-03-01-2330-agenda-semana.jpg
 ```
 
