@@ -2,18 +2,20 @@
 
 Aprovado por inteiro pelo Vinicius em 27/12/2026, 18h26. Cinco capas, 29 Stories e a foto de perfil clara.
 
-**Situação em 27/12/2026: foto de perfil clara aplicada no Instagram e no TikTok (relato do Vinicius, 19h04). Nenhum Story publicado, nenhum destaque criado.** Só marcar como feito o que aparecer no perfil.
+**Situação lida em 28/12/2026: Planos e Amor criados no perfil. Faltam, nesta ordem, Luas 2027, Seu mapa e Comece aqui.** Só marcar como feito o que aparecer no perfil.
 
 **Tudo em um arquivo:** [baixar os 29 Stories, as 5 capas e o guia em PDF](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/destaques-29-stories.zip) (ZIP, 10 MB, pastas na ordem de publicação).
 
-**Auditoria de 28/12/2026:** os 29 Stories foram comparados com o site no ar (versão 5.6). Oito mudaram: Planos 1, 2, 3, 4 e 6, Comece aqui 5, Seu mapa 5 e 6. Quem baixou o ZIP antes das 15h15 deve baixar de novo.
+**Auditoria de 28/12/2026:** os 29 Stories foram comparados com o site no ar (versão 5.6). Oito mudaram: Planos 1, 2, 3, 4 e 6, Comece aqui 5, Seu mapa 5 e 6. 
+
+**Troca de 1/1/2027:** Comece aqui 1 agora diz "Seu mapa astral diário", por decisão do Vinicius. Os outros 28 não mudaram. Quem tem o ZIP antigo deve baixar de novo antes de publicar Comece aqui.
 
 ## Regras
 
 - Nenhum Story fica fora de destaque. Cada conjunto sai inteiro, e o destaque dele é criado logo em seguida, com os Stories ainda no ar.
 - O destaque criado por último costuma aparecer primeiro. Por isso a publicação vai de trás para a frente: Planos, Amor, Luas 2027, Seu mapa, Comece aqui. No fim, o perfil mostra: **Comece aqui, Seu mapa, Luas 2027, Amor, Planos**.
-- Depois do segundo destaque, olhar o perfil. Se Amor aparecer depois de Planos, parar e avisar antes de continuar.
-- Um conjunto por dia. A fila de posts do Instagram vem antes: em 28/12, a partir das 15:00, Peixes, carrossel do ano e Luas de janeiro ([TROCA-B.md](TROCA-B.md)). Se o Instagram recusar um envio, os destaques andam um dia, na mesma ordem.
+- Depois de criar Luas 2027, olhar o perfil. Se ele aparecer depois de Amor, parar e avisar antes de continuar.
+- Se o Instagram recusar um envio, tentar mais tarde, na mesma ordem.
 - Música calma, instrumental, sem voz. A mesma no conjunto inteiro.
 - As figurinhas entram pelo aplicativo, no espaço livre acima da marca, sem cobrir texto.
 
@@ -25,17 +27,17 @@ Aplicada e conferida nas duas redes em 27/12/2026. Não trocar de novo. Arquivo 
 
 O site do Instagram no computador não publica Stories com figurinha de link, enquete ou pergunta. Fazer no aplicativo.
 
-Em cada dia:
+Em cada conjunto:
 
-1. Baixar o pacote do dia e salvar as imagens na galeria. A `00-capa.jpg` não é publicada como Story.
+1. Baixar o pacote e salvar as imagens na galeria. A `00-capa.jpg` não é publicada como Story.
 2. Publicar do `01` ao último, na ordem dos números, com as figurinhas da lista.
-3. No perfil, tocar em Novo, marcar todos os Stories do dia, na mesma ordem, e escrever o nome do destaque como está no título.
+3. No perfil, tocar em Novo, marcar todos os Stories do conjunto, na mesma ordem, e escrever o nome do destaque como está no título.
 4. Em Editar capa, escolher `00-capa.jpg` da galeria e centralizar o símbolo no círculo.
 5. Abrir o destaque e conferir: quantidade, ordem e link do último Story.
 
-### seg 28/12, 20:00: Planos
+### Planos (1, já no perfil)
 
-[Pacote do dia](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/5-planos.zip), 6 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/00-capa.jpg)
+[Pacote](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/5-planos.zip), 6 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/00-capa.jpg)
 
 1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/5-planos/01.jpg) O mapa é grátis. O ano, você escolhe.
    - Texto alternativo: Preços: R$ 0, mapa e tema do dia, sem prazo. R$ 29 por mês, com 7 dias grátis. R$ 179 por ano, com 7 dias grátis. R$ 39 uma vez, sem renovação.
@@ -51,9 +53,9 @@ Em cada dia:
    - **Figurinha.** Link: https://mapaastral.live/planos/, com o texto Ver os planos
    - Texto alternativo: Para cancelar, abra Ajustes no site e toque em Cancelar assinatura. Sem multa. Você usa até o fim do período e tem 7 dias, depois da primeira cobrança, para pedir o valor de volta.
 
-### ter 29/12, 20:00: Amor
+### Amor (2, já no perfil)
 
-[Pacote do dia](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/4-amor.zip), 5 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/00-capa.jpg)
+[Pacote](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/4-amor.zip), 5 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/00-capa.jpg)
 
 1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/4-amor/01.jpg) E o céu de vocês dois?
    - Texto alternativo: Dois círculos que se cruzam, com um ponto em cada um.
@@ -68,9 +70,9 @@ Em cada dia:
    - **Figurinha.** Link: https://mapaastral.live/sinastria/, com o texto Comparar os dois mapas
    - Texto alternativo: Grátis: um contato entre os dois mapas. R$ 39, uma vez: leitura completa com uma pessoa. R$ 29 por mês, depois de 7 dias grátis: todas as pessoas que você quiser. A partir de 18 anos.
 
-### qua 30/12, 20:00: Luas 2027
+### Luas 2027 (3, o próximo)
 
-[Pacote do dia](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/3-luas-2027.zip), 7 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/3-luas-2027/00-capa.jpg)
+[Pacote](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/3-luas-2027.zip), 7 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/3-luas-2027/00-capa.jpg)
 
 1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/3-luas-2027/01.jpg) Todas as Luas de 2027
    - Texto alternativo: O ano de 2027 em um círculo, com as 49 fases da Lua no lugar de cada data.
@@ -88,9 +90,9 @@ Em cada dia:
    - **Figurinha.** Link: https://mapaastral.live, com o texto Ver as minhas datas
    - Texto alternativo: Uma Lua cheia chega perto de um ponto na roda do mapa.
 
-### qui 31/12, 11:00: Seu mapa
+### Seu mapa (4)
 
-[Pacote do dia](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/2-seu-mapa.zip), 6 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/2-seu-mapa/00-capa.jpg)
+[Pacote](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/2-seu-mapa.zip), 6 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/2-seu-mapa/00-capa.jpg)
 
 1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/2-seu-mapa/01.jpg) O seu signo só abre a conversa
    - Texto alternativo: Sol, Lua e Ascendente reunidos em um só círculo.
@@ -107,11 +109,11 @@ Em cada dia:
    - **Figurinha.** Link: https://mapaastral.live, com o texto Ver o meu dia
    - Texto alternativo: Leitura de exemplo: janela dourada das 16h06 às 18h06, na área do trabalho.
 
-### sex 1/1, 20:00: Comece aqui
+### Comece aqui (5)
 
-[Pacote do dia](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/1-comece-aqui.zip), 5 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/1-comece-aqui/00-capa.jpg)
+[Pacote](https://github.com/vinimrdi/mapaastral-live/raw/reels/fila/destaques/1-comece-aqui.zip), 5 Stories. Capa: [00-capa.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/1-comece-aqui/00-capa.jpg)
 
-1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/1-comece-aqui/01.jpg) O seu nascimento tem um céu próprio
+1. [01.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/1-comece-aqui/01.jpg) Seu mapa astral diário
    - Texto alternativo: O mapa em 3D do mapaastral.live, com os signos em volta e os planetas no centro.
 2. [02.jpg](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/destaques/1-comece-aqui/02.jpg) Mapa astral é o céu do seu primeiro minuto
    - Texto alternativo: Roda do zodíaco com o Sol em Peixes e a Lua e o Ascendente em Áries, no mapa de exemplo da Lia.
