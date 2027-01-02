@@ -134,7 +134,7 @@ ${LS.filter(p => !p.fora).map(p => `- [${p.nome}](${url(p.slug)}): ${p.descricao
 
 ## Conexão com o Muse
 
-- O que é: servidor MCP somente leitura, para a pessoa ler o próprio céu dentro do Muse, o assistente da Meta. Está em teste, por convite. ${FRA.SEM_META}.
+- O que é: servidor MCP somente leitura, para a pessoa ler o próprio céu dentro do Muse, o assistente da Meta. Aberto para qualquer pessoa com 18 anos ou mais. ${FRA.SEM_META}.
 - Endereço: ${CONEXAO}
 - Entrada: OAuth com PKCE ou chave. A pessoa autoriza no mapaastral.live e desliga quando quiser, em Ajustes.
 - Ferramentas: ceu_do_dia, meu_ceu, meu_dia e minhas_datas. Nenhuma escreve ou muda dado.

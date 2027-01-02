@@ -26,11 +26,11 @@
 - [Termos de uso](https://mapaastral.live/termos/): O que é grátis, o que é pago, como funcionam os 3 dias grátis, a renovação, o cancelamento e a devolução no mapaastral.live.
 - [Cancelamento](https://mapaastral.live/cancelamento/): Como cancelar no teste grátis, no plano por mês ou por ano, até quando você usa e como pedir o dinheiro de volta em 7 dias. Sem multa e sem explicar o motivo.
 - [Privacidade](https://mapaastral.live/privacidade/): O mapa é calculado no seu aparelho. Sem conta, nada do seu nascimento sai dele. Com conta, guardamos uma cópia que só você abre. Veja como e como apagar.
-- [Seu mapa astral no Muse](https://mapaastral.live/muse/): Conecte o seu mapa astral ao Muse e pergunte como está o seu dia. Conectar é grátis, sem enviar data, hora nem cidade de nascimento. Em teste, por convite.
+- [Seu mapa astral no Muse](https://mapaastral.live/muse/): Conecte o seu mapa astral ao Muse e pergunte como está o seu dia. Conectar é grátis, sem enviar data, hora nem cidade de nascimento.
 
 ## Conexão com o Muse
 
-- O que é: servidor MCP somente leitura, para a pessoa ler o próprio céu dentro do Muse, o assistente da Meta. Está em teste, por convite. O mapaastral.live não tem parceria com a Meta.
+- O que é: servidor MCP somente leitura, para a pessoa ler o próprio céu dentro do Muse, o assistente da Meta. Aberto para qualquer pessoa com 18 anos ou mais. O mapaastral.live não tem parceria com a Meta.
 - Endereço: https://conexao.mapaastral-live.workers.dev/mcp
 - Entrada: OAuth com PKCE ou chave. A pessoa autoriza no mapaastral.live e desliga quando quiser, em Ajustes.
 - Ferramentas: ceu_do_dia, meu_ceu, meu_dia e minhas_datas. Nenhuma escreve ou muda dado.
