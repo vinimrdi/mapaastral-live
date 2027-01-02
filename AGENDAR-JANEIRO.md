@@ -2,8 +2,10 @@
 
 Montada em 2/1/2027, às 15h, a partir das duas listas lidas nessa hora. Só entra aqui o que está aprovado e com arquivo final. Legendas para colar sem reescrever.
 
-- **Instagram:** 96 posts novos e 2 legendas a corrigir. Na lista agora: 16.
-- **TikTok:** 82 posts novos e 5 legendas a corrigir. Na lista agora: 30, o número do aviso de limite.
+**Mudou às 15h25:** entraram os carrosséis ilustrados de Peixes, 7/1, Gêmeos, 11/1, Câncer, 15/1, Aquário, 18/1, e Escorpião, 23/1, liberados pelo Vini às 15h19. Nada mais mudou.
+
+- **Instagram:** 101 posts novos e 2 legendas a corrigir. Na lista agora: 16.
+- **TikTok:** 87 posts novos e 5 legendas a corrigir. Na lista agora: 30, o número do aviso de limite.
 
 ## Antes de começar
 
@@ -21,6 +23,9 @@ Montada em 2/1/2027, às 15h, a partir das duas listas lidas nessa hora. Só ent
 - **Já no ar nas duas:** Capricórnio ilustrado, Os doze signos moram em você, Luas de janeiro, Todas as Luas de 2027, Luas cheias de 2027 e as 12 previsões dos signos.
 - **Só no TikTok já estão agendados:** os posts de signo de 4 a 15/1 e os Reels de 17, 18 e 20/1. Por isso, esses posts aparecem abaixo só com Instagram.
 - **Peças da série diária que deram a vaga:** 6, 9, 11, 14, 17, 23, 24, 27, 29, 30, 33, 39, 40, 46, 52, 56. Venceram: 1, 2 e 3. Os pacotes novos já saem sem elas. Apague qualquer pacote da série baixado antes de 2/1, 15h30.
+
+- **Signo que aparece duas vezes:** o post de signo das 12:15 e o carrossel ilustrado da noite são peças diferentes. Os dois saem. Não confunda com os Reels de Lua e Ascendente do mesmo signo.
+- **Pacotes ilustrados:** apague os baixados antes de 2/1, 12h56. As imagens mudaram.
 
 ## Corrigir a legenda
 
@@ -192,89 +197,94 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 | qua 6/1 | [Onde a Lua nova abre o seu ciclo](#p11) | 23:30 | 20:30 |
 | qui 7/1 | [Lua nova em Capricórnio](#p12) | 09:00 | 09:00 |
 | qui 7/1 | [Capricórnio](#p13) | 12:15 | já agendado |
-| sex 8/1 | [A delicadeza abre a sua noite](#p14) | 07:30 | 08:00 |
-| sex 8/1 | [Sagitário](#p15) | 12:15 | já agendado |
-| sex 8/1 | [Vênus em Sagitário, 7 de janeiro a 3 de fevereiro](#p16) | 23:30 | 20:30 |
-| sáb 9/1 | [Marte retrógrado, 10 de janeiro a 1º de abril](#p17) | 07:30 | 08:00 |
-| sáb 9/1 | [Gêmeos](#p18) | 12:15 | já agendado |
-| sáb 9/1 | [O mesmo dia, dois mapas](#p19) | 23:30 | 20:30 |
-| dom 10/1 | [O seu ritmo desacelera, e a técnica se apura](#p20) | 07:30 | 08:00 |
-| dom 10/1 | [Escorpião: Marte, seu regente tradicional, reaproxima amizades antigas](#p21) | 12:15 | 15:00 |
-| dom 10/1 | [A sua semana, 11 a 17 de janeiro](#p22) | 23:30 | 20:30 |
-| seg 11/1 | [O seu afeto se aprofunda em escolha](#p23) | 07:30 | 08:00 |
-| seg 11/1 | [Leão](#p24) | 12:15 | já agendado |
-| ter 12/1 | [Mercúrio em Aquário, 13 a 31 de janeiro](#p25) | 07:30 | 08:00 |
-| ter 12/1 | [Libra](#p26) | 12:15 | já agendado |
-| ter 12/1 | [Que dia você procura em 2027?](#p27) | 23:30 | 20:30 |
-| qua 13/1 | [As suas ideias alcançam o futuro](#p28) | 07:30 | 08:00 |
-| qua 13/1 | [Aquário](#p29) | 12:15 | já agendado |
-| qua 13/1 | [Touro, carrossel ilustrado](#p30) | 23:30 | 20:30 |
-| qui 14/1 | [A resposta chega por um caminho novo](#p31) | 07:30 | 08:00 |
-| qui 14/1 | [Escorpião](#p32) | 12:15 | já agendado |
-| qui 14/1 | [Libra, carrossel ilustrado](#p33) | 23:30 | 20:30 |
-| sex 15/1 | [Quarto crescente em Áries](#p34) | 09:00 | 09:00 |
-| sex 15/1 | [Áries](#p35) | 12:15 | já agendado |
-| sáb 16/1 | [O prazer tem lugar marcado na sua agenda](#p36) | 07:30 | 08:00 |
-| sáb 16/1 | [Touro: A Lua no seu signo devolve o dia ao seu ritmo](#p37) | 12:15 | 12:15 |
-| sáb 16/1 | [Sagitário, carrossel ilustrado](#p38) | 23:30 | 20:30 |
-| dom 17/1 | [O descanso amadurece uma boa decisão](#p39) | 07:30 | 08:00 |
-| dom 17/1 | [Capricórnio: A sua estação se completa com autoridade](#p40) | 12:15 | 15:00 |
-| dom 17/1 | [Ascendente em Áries](#p41) | 19:00 | já agendado |
-| dom 17/1 | [A sua semana, 18 a 24 de janeiro](#p42) | 23:30 | 20:30 |
-| seg 18/1 | [A sua curiosidade encontra um método](#p43) | 07:30 | 08:00 |
-| seg 18/1 | [Gêmeos: Mercúrio, seu regente, dá estrutura ao que você aprende](#p44) | 12:15 | 15:00 |
-| seg 18/1 | [Lua em Gêmeos](#p45) | 19:00 | já agendado |
-| ter 19/1 | [A temporada de Aquário, 20 de janeiro a 18 de fevereiro](#p46) | 07:30 | 08:00 |
-| ter 19/1 | [Sagitário: Um encontro amplia o seu mapa de possibilidades](#p47) | 12:15 | 12:15 |
-| ter 19/1 | [Capricórnio, 2027 em seis palavras](#p48) | 19:00 | 19:00 |
-| ter 19/1 | [Duas agendas, dois céus](#p49) | 23:30 | 20:30 |
-| qua 20/1 | [O futuro entra na sua conversa](#p50) | 07:30 | 08:00 |
-| qua 20/1 | [Aquário: O Sol entra no seu signo e ilumina a sua direção](#p51) | 12:15 | 12:15 |
-| qua 20/1 | [Lua em Câncer](#p52) | 19:00 | já agendado |
-| qua 20/1 | [Virgem, carrossel ilustrado](#p53) | 23:30 | 20:30 |
-| qui 21/1 | [A sua diferença torna-se a sua assinatura](#p54) | 07:30 | 08:00 |
-| qui 21/1 | [Lua cheia em Leão](#p55) | 12:15 | 12:15 |
-| qui 21/1 | [Aquário, 2027 em seis palavras](#p56) | 19:00 | 19:00 |
-| qui 21/1 | [Onde a Lua cheia ilumina você](#p57) | 23:30 | 20:30 |
-| sex 22/1 | [O que você criou encontra público](#p58) | 07:30 | 08:00 |
-| sex 22/1 | [Lua do Lobo](#p59) | 12:15 | 12:15 |
-| sex 22/1 | [Peixes, 2027 em seis palavras](#p60) | 19:00 | 19:00 |
-| sex 22/1 | [Leão, carrossel ilustrado](#p61) | 23:30 | 20:30 |
-| sáb 23/1 | [A palavra gentil conduz a sua noite](#p62) | 07:30 | 08:00 |
-| sáb 23/1 | [Leão: A Lua encontra Júpiter no seu signo, e a alegria toma a sala](#p63) | 12:15 | 12:15 |
-| sáb 23/1 | [Áries, 2027 em seis palavras](#p64) | 19:00 | 19:00 |
-| dom 24/1 | [Um pequeno ajuste melhora a sua semana](#p65) | 07:30 | 08:00 |
-| dom 24/1 | [As casas, com Ascendente em Áries](#p66) | 12:15 | 12:15 |
-| dom 24/1 | [Touro, 2027 em seis palavras](#p67) | 19:00 | 19:00 |
-| dom 24/1 | [A sua semana, 25 a 31 de janeiro](#p68) | 23:30 | 20:30 |
-| seg 25/1 | [Você reconhece a força que já possui](#p69) | 07:30 | 08:00 |
-| seg 25/1 | [Virgem: A Lua no seu signo dá leveza ao seu rigor](#p70) | 12:15 | 12:15 |
-| seg 25/1 | [Gêmeos, 2027 em seis palavras](#p71) | 19:00 | 19:00 |
-| seg 25/1 | [O cuidado mora no detalhe](#p72) | 23:30 | 20:30 |
-| ter 26/1 | [O equilíbrio volta às suas relações](#p73) | 07:30 | 08:00 |
-| ter 26/1 | [Libra: A Lua no seu signo harmoniza presença e afeto](#p74) | 12:15 | 12:15 |
-| ter 26/1 | [Câncer, 2027 em seis palavras](#p75) | 19:00 | 19:00 |
-| ter 26/1 | [A paz também é uma escolha elegante](#p76) | 23:30 | 20:30 |
-| qua 27/1 | [O seu pensamento pede um palco maior](#p77) | 07:30 | 08:00 |
-| qua 27/1 | [Áries: A sua ideia reúne um grupo inteiro](#p78) | 12:15 | 12:15 |
-| qua 27/1 | [Leão, 2027 em seis palavras](#p79) | 19:00 | 19:00 |
-| qua 27/1 | [Pense grande e descanse em paz](#p80) | 23:30 | 20:30 |
-| qui 28/1 | [A sua alegria encontra boa companhia](#p81) | 07:30 | 08:00 |
-| qui 28/1 | [Quarto minguante em Escorpião](#p82) | 12:15 | 12:15 |
-| qui 28/1 | [Virgem, 2027 em seis palavras](#p83) | 19:00 | 19:00 |
-| qui 28/1 | [O amor gosta da sua generosidade](#p84) | 23:30 | 20:30 |
-| sex 29/1 | [Você conclui com precisão o que importa](#p85) | 07:30 | 08:00 |
-| sex 29/1 | [Câncer: A Lua, sua regente, aprofunda o romance e a criação](#p86) | 12:15 | 12:15 |
-| sex 29/1 | [Libra, 2027 em seis palavras](#p87) | 19:00 | 19:00 |
-| sex 29/1 | [Concluir abre espaço](#p88) | 23:30 | 20:30 |
-| sáb 30/1 | [A sua constância aparece no resultado](#p89) | 07:30 | 08:00 |
-| sáb 30/1 | [Peixes: A sua imaginação recebe palavras sob medida](#p90) | 12:15 | 12:15 |
-| sáb 30/1 | [Escorpião, 2027 em seis palavras](#p91) | 19:00 | 19:00 |
-| sáb 30/1 | [O que você repete com cuidado permanece](#p92) | 23:30 | 20:30 |
-| dom 31/1 | [Janeiro termina, e o seu horizonte se amplia](#p93) | 07:30 | 08:00 |
-| dom 31/1 | [Resumo de janeiro](#p94) | 12:15 | 12:15 |
-| dom 31/1 | [Sagitário, 2027 em seis palavras](#p95) | 19:00 | 19:00 |
-| dom 31/1 | [A sua semana, 1º a 7 de fevereiro](#p96) | 23:30 | 20:30 |
+| qui 7/1 | [Peixes, carrossel ilustrado](#p14) | 23:30 | 20:30 |
+| sex 8/1 | [A delicadeza abre a sua noite](#p15) | 07:30 | 08:00 |
+| sex 8/1 | [Sagitário](#p16) | 12:15 | já agendado |
+| sex 8/1 | [Vênus em Sagitário, 7 de janeiro a 3 de fevereiro](#p17) | 23:30 | 20:30 |
+| sáb 9/1 | [Marte retrógrado, 10 de janeiro a 1º de abril](#p18) | 07:30 | 08:00 |
+| sáb 9/1 | [Gêmeos](#p19) | 12:15 | já agendado |
+| sáb 9/1 | [O mesmo dia, dois mapas](#p20) | 23:30 | 20:30 |
+| dom 10/1 | [O seu ritmo desacelera, e a técnica se apura](#p21) | 07:30 | 08:00 |
+| dom 10/1 | [Escorpião: Marte, seu regente tradicional, reaproxima amizades antigas](#p22) | 12:15 | 15:00 |
+| dom 10/1 | [A sua semana, 11 a 17 de janeiro](#p23) | 23:30 | 20:30 |
+| seg 11/1 | [O seu afeto se aprofunda em escolha](#p24) | 07:30 | 08:00 |
+| seg 11/1 | [Leão](#p25) | 12:15 | já agendado |
+| seg 11/1 | [Gêmeos, carrossel ilustrado](#p26) | 23:30 | 20:30 |
+| ter 12/1 | [Mercúrio em Aquário, 13 a 31 de janeiro](#p27) | 07:30 | 08:00 |
+| ter 12/1 | [Libra](#p28) | 12:15 | já agendado |
+| ter 12/1 | [Que dia você procura em 2027?](#p29) | 23:30 | 20:30 |
+| qua 13/1 | [As suas ideias alcançam o futuro](#p30) | 07:30 | 08:00 |
+| qua 13/1 | [Aquário](#p31) | 12:15 | já agendado |
+| qua 13/1 | [Touro, carrossel ilustrado](#p32) | 23:30 | 20:30 |
+| qui 14/1 | [A resposta chega por um caminho novo](#p33) | 07:30 | 08:00 |
+| qui 14/1 | [Escorpião](#p34) | 12:15 | já agendado |
+| qui 14/1 | [Libra, carrossel ilustrado](#p35) | 23:30 | 20:30 |
+| sex 15/1 | [Quarto crescente em Áries](#p36) | 09:00 | 09:00 |
+| sex 15/1 | [Áries](#p37) | 12:15 | já agendado |
+| sex 15/1 | [Câncer, carrossel ilustrado](#p38) | 23:30 | 20:30 |
+| sáb 16/1 | [O prazer tem lugar marcado na sua agenda](#p39) | 07:30 | 08:00 |
+| sáb 16/1 | [Touro: A Lua no seu signo devolve o dia ao seu ritmo](#p40) | 12:15 | 12:15 |
+| sáb 16/1 | [Sagitário, carrossel ilustrado](#p41) | 23:30 | 20:30 |
+| dom 17/1 | [O descanso amadurece uma boa decisão](#p42) | 07:30 | 08:00 |
+| dom 17/1 | [Capricórnio: A sua estação se completa com autoridade](#p43) | 12:15 | 15:00 |
+| dom 17/1 | [Ascendente em Áries](#p44) | 19:00 | já agendado |
+| dom 17/1 | [A sua semana, 18 a 24 de janeiro](#p45) | 23:30 | 20:30 |
+| seg 18/1 | [A sua curiosidade encontra um método](#p46) | 07:30 | 08:00 |
+| seg 18/1 | [Gêmeos: Mercúrio, seu regente, dá estrutura ao que você aprende](#p47) | 12:15 | 15:00 |
+| seg 18/1 | [Lua em Gêmeos](#p48) | 19:00 | já agendado |
+| seg 18/1 | [Aquário, carrossel ilustrado](#p49) | 23:30 | 20:30 |
+| ter 19/1 | [A temporada de Aquário, 20 de janeiro a 18 de fevereiro](#p50) | 07:30 | 08:00 |
+| ter 19/1 | [Sagitário: Um encontro amplia o seu mapa de possibilidades](#p51) | 12:15 | 12:15 |
+| ter 19/1 | [Capricórnio, 2027 em seis palavras](#p52) | 19:00 | 19:00 |
+| ter 19/1 | [Duas agendas, dois céus](#p53) | 23:30 | 20:30 |
+| qua 20/1 | [O futuro entra na sua conversa](#p54) | 07:30 | 08:00 |
+| qua 20/1 | [Aquário: O Sol entra no seu signo e ilumina a sua direção](#p55) | 12:15 | 12:15 |
+| qua 20/1 | [Lua em Câncer](#p56) | 19:00 | já agendado |
+| qua 20/1 | [Virgem, carrossel ilustrado](#p57) | 23:30 | 20:30 |
+| qui 21/1 | [A sua diferença torna-se a sua assinatura](#p58) | 07:30 | 08:00 |
+| qui 21/1 | [Lua cheia em Leão](#p59) | 12:15 | 12:15 |
+| qui 21/1 | [Aquário, 2027 em seis palavras](#p60) | 19:00 | 19:00 |
+| qui 21/1 | [Onde a Lua cheia ilumina você](#p61) | 23:30 | 20:30 |
+| sex 22/1 | [O que você criou encontra público](#p62) | 07:30 | 08:00 |
+| sex 22/1 | [Lua do Lobo](#p63) | 12:15 | 12:15 |
+| sex 22/1 | [Peixes, 2027 em seis palavras](#p64) | 19:00 | 19:00 |
+| sex 22/1 | [Leão, carrossel ilustrado](#p65) | 23:30 | 20:30 |
+| sáb 23/1 | [A palavra gentil conduz a sua noite](#p66) | 07:30 | 08:00 |
+| sáb 23/1 | [Leão: A Lua encontra Júpiter no seu signo, e a alegria toma a sala](#p67) | 12:15 | 12:15 |
+| sáb 23/1 | [Áries, 2027 em seis palavras](#p68) | 19:00 | 19:00 |
+| sáb 23/1 | [Escorpião, carrossel ilustrado](#p69) | 23:30 | 20:30 |
+| dom 24/1 | [Um pequeno ajuste melhora a sua semana](#p70) | 07:30 | 08:00 |
+| dom 24/1 | [As casas, com Ascendente em Áries](#p71) | 12:15 | 12:15 |
+| dom 24/1 | [Touro, 2027 em seis palavras](#p72) | 19:00 | 19:00 |
+| dom 24/1 | [A sua semana, 25 a 31 de janeiro](#p73) | 23:30 | 20:30 |
+| seg 25/1 | [Você reconhece a força que já possui](#p74) | 07:30 | 08:00 |
+| seg 25/1 | [Virgem: A Lua no seu signo dá leveza ao seu rigor](#p75) | 12:15 | 12:15 |
+| seg 25/1 | [Gêmeos, 2027 em seis palavras](#p76) | 19:00 | 19:00 |
+| seg 25/1 | [O cuidado mora no detalhe](#p77) | 23:30 | 20:30 |
+| ter 26/1 | [O equilíbrio volta às suas relações](#p78) | 07:30 | 08:00 |
+| ter 26/1 | [Libra: A Lua no seu signo harmoniza presença e afeto](#p79) | 12:15 | 12:15 |
+| ter 26/1 | [Câncer, 2027 em seis palavras](#p80) | 19:00 | 19:00 |
+| ter 26/1 | [A paz também é uma escolha elegante](#p81) | 23:30 | 20:30 |
+| qua 27/1 | [O seu pensamento pede um palco maior](#p82) | 07:30 | 08:00 |
+| qua 27/1 | [Áries: A sua ideia reúne um grupo inteiro](#p83) | 12:15 | 12:15 |
+| qua 27/1 | [Leão, 2027 em seis palavras](#p84) | 19:00 | 19:00 |
+| qua 27/1 | [Pense grande e descanse em paz](#p85) | 23:30 | 20:30 |
+| qui 28/1 | [A sua alegria encontra boa companhia](#p86) | 07:30 | 08:00 |
+| qui 28/1 | [Quarto minguante em Escorpião](#p87) | 12:15 | 12:15 |
+| qui 28/1 | [Virgem, 2027 em seis palavras](#p88) | 19:00 | 19:00 |
+| qui 28/1 | [O amor gosta da sua generosidade](#p89) | 23:30 | 20:30 |
+| sex 29/1 | [Você conclui com precisão o que importa](#p90) | 07:30 | 08:00 |
+| sex 29/1 | [Câncer: A Lua, sua regente, aprofunda o romance e a criação](#p91) | 12:15 | 12:15 |
+| sex 29/1 | [Libra, 2027 em seis palavras](#p92) | 19:00 | 19:00 |
+| sex 29/1 | [Concluir abre espaço](#p93) | 23:30 | 20:30 |
+| sáb 30/1 | [A sua constância aparece no resultado](#p94) | 07:30 | 08:00 |
+| sáb 30/1 | [Peixes: A sua imaginação recebe palavras sob medida](#p95) | 12:15 | 12:15 |
+| sáb 30/1 | [Escorpião, 2027 em seis palavras](#p96) | 19:00 | 19:00 |
+| sáb 30/1 | [O que você repete com cuidado permanece](#p97) | 23:30 | 20:30 |
+| dom 31/1 | [Janeiro termina, e o seu horizonte se amplia](#p98) | 07:30 | 08:00 |
+| dom 31/1 | [Resumo de janeiro](#p99) | 12:15 | 12:15 |
+| dom 31/1 | [Sagitário, 2027 em seis palavras](#p100) | 19:00 | 19:00 |
+| dom 31/1 | [A sua semana, 1º a 7 de fevereiro](#p101) | 23:30 | 20:30 |
 
 ## Peças novas, em ordem de data
 
@@ -681,6 +691,44 @@ Calcule o seu mapa astral gratuito no link da bio.
 **TikTok:** já está agendado. Não enviar.
 
 <a id="p14"></a>
+### qui 7/1: Peixes, carrossel ilustrado
+
+- Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes/07.jpg)
+- Pacote: https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/peixes.zip
+
+**Instagram, qui 7/1, 23:30**
+
+```
+♓🌑 Peixes sabe como foi o seu dia pelo jeito de você dizer alô.
+
+O último signo do zodíaco reúne um pouco de todos os anteriores. A tradição o confia a Júpiter e exalta nele Vênus, o que explica tanta compaixão e tanto ouvido para a beleza.
+
+Com a Lua em Peixes, a música cuida de você melhor que um conselho. Com o Ascendente em Peixes, desconhecidos contam segredos na fila do pão.
+
+Qual canção entende você sem pedir explicação?
+
+Calcule o seu mapa astral gratuito no link da bio.
+
+#peixes #mapaastral #astrologia
+```
+
+**TikTok, qui 7/1, 20:30. Som, sem voz: buscar `ocean waves meditation`**
+
+```
+♓🌑 Peixes sabe como foi o seu dia pelo jeito de você dizer alô.
+
+O último signo do zodíaco reúne um pouco de todos os anteriores. A tradição o confia a Júpiter e exalta nele Vênus, o que explica tanta compaixão e tanto ouvido para a beleza.
+
+Com a Lua em Peixes, a música cuida de você melhor que um conselho. Com o Ascendente em Peixes, desconhecidos contam segredos na fila do pão.
+
+Qual canção entende você sem pedir explicação?
+
+Calcule o seu mapa astral gratuito em mapaastral.live.
+
+#peixes #mapaastral #astrologia
+```
+
+<a id="p15"></a>
 ### sex 8/1: Série diária, peça 15: A delicadeza abre a sua noite
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/15-08-01-0730-mensagem-do-dia.jpg)
@@ -714,7 +762,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemcapricornio #mapaastral
 ```
 
-<a id="p15"></a>
+<a id="p16"></a>
 ### sex 8/1: Sagitário
 
 - Arquivos: carrossel de 5 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/sagitario-carrossel-5.jpg)
@@ -736,7 +784,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p16"></a>
+<a id="p17"></a>
 ### sex 8/1: Série diária, peça 16: Vênus em Sagitário, 7 de janeiro a 3 de fevereiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/16-08-01-2330-agenda-venus-em-sagitario.jpg)
@@ -770,7 +818,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #calendario2027 #mapaastral #astrologia
 ```
 
-<a id="p17"></a>
+<a id="p18"></a>
 ### sáb 9/1: Série diária, peça 18: Marte retrógrado, 10 de janeiro a 1º de abril
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/18-09-01-2330-agenda-marte-retrogrado.jpg)
@@ -804,7 +852,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #calendario2027 #mapaastral #astrologia
 ```
 
-<a id="p18"></a>
+<a id="p19"></a>
 ### sáb 9/1: Gêmeos
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/gemeos.jpg)
@@ -826,7 +874,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p19"></a>
+<a id="p20"></a>
 ### sáb 9/1: O mesmo dia, dois mapas
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-09-o-mesmo-dia/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-09-o-mesmo-dia/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-09-o-mesmo-dia/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-09-o-mesmo-dia/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-09-o-mesmo-dia/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-09-o-mesmo-dia/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-09-o-mesmo-dia/07.jpg)
@@ -860,7 +908,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #mapaastral #astrologia #autoconhecimento
 ```
 
-<a id="p20"></a>
+<a id="p21"></a>
 ### dom 10/1: Série diária, peça 19: O seu ritmo desacelera, e a técnica se apura
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/19-10-01-0730-mensagem-do-dia.jpg)
@@ -894,7 +942,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemaquario #mapaastral
 ```
 
-<a id="p21"></a>
+<a id="p22"></a>
 ### dom 10/1: Série diária, peça 20: Escorpião: Marte, seu regente tradicional, reaproxima amizades antigas
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/20-10-01-1215-conversa-escorpiao.jpg)
@@ -928,7 +976,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #escorpiao #mapaastral #astrologia
 ```
 
-<a id="p22"></a>
+<a id="p23"></a>
 ### dom 10/1: Série diária, peça 21: A sua semana, 11 a 17 de janeiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/21-10-01-2330-agenda-semana.jpg)
@@ -962,7 +1010,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #agendadasemana #mapaastral #astrologia
 ```
 
-<a id="p23"></a>
+<a id="p24"></a>
 ### seg 11/1: Série diária, peça 22: O seu afeto se aprofunda em escolha
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/22-11-01-0730-mensagem-do-dia.jpg)
@@ -996,7 +1044,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaempeixes #mapaastral
 ```
 
-<a id="p24"></a>
+<a id="p25"></a>
 ### seg 11/1: Leão
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/leao.jpg)
@@ -1018,7 +1066,45 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p25"></a>
+<a id="p26"></a>
+### seg 11/1: Gêmeos, carrossel ilustrado
+
+- Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos/07.jpg)
+- Pacote: https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/gemeos.zip
+
+**Instagram, seg 11/1, 23:30**
+
+```
+♊🌒 Gêmeos é a pessoa que manda o áudio de quatro minutos que vale cada segundo.
+
+Mercúrio, regente do signo, é o planeta mais rápido do céu e nunca se afasta muito do Sol. Em Gêmeos, ele ganha duas vozes, a de quem conta e a de quem escuta, e a conversa passa a ser um jeito de conhecer o mundo.
+
+Com a Lua em Gêmeos, falar organiza o coração. Com o Ascendente em Gêmeos, o primeiro encontro já termina com três recomendações de livro.
+
+Qual assunto faz você perder a hora?
+
+Calcule o seu mapa astral gratuito no link da bio.
+
+#gemeos #mapaastral #astrologia
+```
+
+**TikTok, seg 11/1, 20:30. Som, sem voz: buscar `wind chimes meditation`**
+
+```
+♊🌒 Gêmeos é a pessoa que manda o áudio de quatro minutos que vale cada segundo.
+
+Mercúrio, regente do signo, é o planeta mais rápido do céu e nunca se afasta muito do Sol. Em Gêmeos, ele ganha duas vozes, a de quem conta e a de quem escuta, e a conversa passa a ser um jeito de conhecer o mundo.
+
+Com a Lua em Gêmeos, falar organiza o coração. Com o Ascendente em Gêmeos, o primeiro encontro já termina com três recomendações de livro.
+
+Qual assunto faz você perder a hora?
+
+Calcule o seu mapa astral gratuito em mapaastral.live.
+
+#gemeos #mapaastral #astrologia
+```
+
+<a id="p27"></a>
 ### ter 12/1: Série diária, peça 25: Mercúrio em Aquário, 13 a 31 de janeiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/25-12-01-2330-agenda-mercurio-em-aquario.jpg)
@@ -1052,7 +1138,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #calendario2027 #mapaastral #astrologia
 ```
 
-<a id="p26"></a>
+<a id="p28"></a>
 ### ter 12/1: Libra
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/libra.jpg)
@@ -1074,7 +1160,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p27"></a>
+<a id="p29"></a>
 ### ter 12/1: Que dia você procura em 2027?
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-12-que-dia-voce-procura/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-12-que-dia-voce-procura/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-12-que-dia-voce-procura/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-12-que-dia-voce-procura/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-12-que-dia-voce-procura/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-12-que-dia-voce-procura/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-12-que-dia-voce-procura/07.jpg)
@@ -1108,7 +1194,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #mapaastral #astrologia #2027
 ```
 
-<a id="p28"></a>
+<a id="p30"></a>
 ### qua 13/1: Série diária, peça 26: As suas ideias alcançam o futuro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/26-13-01-0730-mensagem-do-dia.jpg)
@@ -1142,7 +1228,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaempeixes #mapaastral
 ```
 
-<a id="p29"></a>
+<a id="p31"></a>
 ### qua 13/1: Aquário
 
 - Arquivos: carrossel de 5 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aquario-carrossel-5.jpg)
@@ -1164,7 +1250,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p30"></a>
+<a id="p32"></a>
 ### qua 13/1: Touro, carrossel ilustrado
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/touro/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/touro/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/touro/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/touro/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/touro/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/touro/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/touro/07.jpg)
@@ -1202,7 +1288,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #touro #mapaastral #astrologia
 ```
 
-<a id="p31"></a>
+<a id="p33"></a>
 ### qui 14/1: Série diária, peça 28: A resposta chega por um caminho novo
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/28-14-01-0730-mensagem-do-dia.jpg)
@@ -1236,7 +1322,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemaries #mapaastral
 ```
 
-<a id="p32"></a>
+<a id="p34"></a>
 ### qui 14/1: Escorpião
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/escorpiao.jpg)
@@ -1258,7 +1344,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p33"></a>
+<a id="p35"></a>
 ### qui 14/1: Libra, carrossel ilustrado
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/libra/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/libra/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/libra/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/libra/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/libra/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/libra/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/libra/07.jpg)
@@ -1296,7 +1382,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #libra #mapaastral #astrologia
 ```
 
-<a id="p34"></a>
+<a id="p36"></a>
 ### sex 15/1: Quarto crescente em Áries
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/01-janeiro/04-quarto-crescente.jpg)
@@ -1334,7 +1420,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #quartocrescente #luaemaries #mapaastral
 ```
 
-<a id="p35"></a>
+<a id="p37"></a>
 ### sex 15/1: Áries
 
 - Arquivos: carrossel de 5 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-1.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-2.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-3.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-4.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/signos-b2/aries-carrossel-5.jpg)
@@ -1356,7 +1442,45 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p36"></a>
+<a id="p38"></a>
+### sex 15/1: Câncer, carrossel ilustrado
+
+- Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer/07.jpg)
+- Pacote: https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/cancer.zip
+
+**Instagram, sex 15/1, 23:30**
+
+```
+♋🌓 Câncer ainda sabe de cor o telefone da casa onde cresceu.
+
+A Lua, regente do signo, muda de forma todos os dias e volta sempre ao mesmo ciclo. Câncer entende esse vaivém. Há dias de porta aberta e dias de cortina fechada, e os dois cuidam de quem está dentro.
+
+Com a Lua em Câncer, ela está em casa, e a intuição fala alto. Com o Ascendente em Câncer, você pergunta se a pessoa já comeu antes de perguntar o nome.
+
+Qual receita carrega a história da sua família?
+
+Calcule o seu mapa astral gratuito no link da bio.
+
+#cancer #mapaastral #astrologia
+```
+
+**TikTok, sex 15/1, 20:30. Som, sem voz: buscar `ocean waves meditation`**
+
+```
+♋🌓 Câncer ainda sabe de cor o telefone da casa onde cresceu.
+
+A Lua, regente do signo, muda de forma todos os dias e volta sempre ao mesmo ciclo. Câncer entende esse vaivém. Há dias de porta aberta e dias de cortina fechada, e os dois cuidam de quem está dentro.
+
+Com a Lua em Câncer, ela está em casa, e a intuição fala alto. Com o Ascendente em Câncer, você pergunta se a pessoa já comeu antes de perguntar o nome.
+
+Qual receita carrega a história da sua família?
+
+Calcule o seu mapa astral gratuito em mapaastral.live.
+
+#cancer #mapaastral #astrologia
+```
+
+<a id="p39"></a>
 ### sáb 16/1: Série diária, peça 31: O prazer tem lugar marcado na sua agenda
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/31-16-01-0730-mensagem-do-dia.jpg)
@@ -1390,7 +1514,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemtouro #mapaastral
 ```
 
-<a id="p37"></a>
+<a id="p40"></a>
 ### sáb 16/1: Série diária, peça 32: Touro: A Lua no seu signo devolve o dia ao seu ritmo
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/32-16-01-1215-conversa-touro.jpg)
@@ -1424,7 +1548,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #touro #mapaastral #astrologia
 ```
 
-<a id="p38"></a>
+<a id="p41"></a>
 ### sáb 16/1: Sagitário, carrossel ilustrado
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/sagitario/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/sagitario/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/sagitario/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/sagitario/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/sagitario/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/sagitario/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/sagitario/07.jpg)
@@ -1462,7 +1586,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #sagitario #mapaastral #astrologia
 ```
 
-<a id="p39"></a>
+<a id="p42"></a>
 ### dom 17/1: Série diária, peça 34: O descanso amadurece uma boa decisão
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/34-17-01-0730-mensagem-do-dia.jpg)
@@ -1496,7 +1620,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemtouro #mapaastral
 ```
 
-<a id="p40"></a>
+<a id="p43"></a>
 ### dom 17/1: Série diária, peça 35: Capricórnio: A sua estação se completa com autoridade
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/35-17-01-1215-conversa-capricornio.jpg)
@@ -1530,7 +1654,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #capricornio #mapaastral #astrologia
 ```
 
-<a id="p41"></a>
+<a id="p44"></a>
 ### dom 17/1: Ascendente em Áries
 
 - Arquivos: [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries.mp4), [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-17-ascendente-aries-capa.jpg)
@@ -1554,7 +1678,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p42"></a>
+<a id="p45"></a>
 ### dom 17/1: Série diária, peça 36: A sua semana, 18 a 24 de janeiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/36-17-01-2330-agenda-semana.jpg)
@@ -1588,7 +1712,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #agendadasemana #mapaastral #astrologia
 ```
 
-<a id="p43"></a>
+<a id="p46"></a>
 ### seg 18/1: Série diária, peça 37: A sua curiosidade encontra um método
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/37-18-01-0730-mensagem-do-dia.jpg)
@@ -1622,7 +1746,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemgemeos #mapaastral
 ```
 
-<a id="p44"></a>
+<a id="p47"></a>
 ### seg 18/1: Série diária, peça 38: Gêmeos: Mercúrio, seu regente, dá estrutura ao que você aprende
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/38-18-01-1215-conversa-gemeos.jpg)
@@ -1656,7 +1780,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #gemeos #mapaastral #astrologia
 ```
 
-<a id="p45"></a>
+<a id="p48"></a>
 ### seg 18/1: Lua em Gêmeos
 
 - Arquivos: [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos.mp4), [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-18-lua-gemeos-capa.jpg)
@@ -1680,7 +1804,45 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p46"></a>
+<a id="p49"></a>
+### seg 18/1: Aquário, carrossel ilustrado
+
+- Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario/07.jpg)
+- Pacote: https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/aquario.zip
+
+**Instagram, seg 18/1, 23:30**
+
+```
+♒🌔 Aquário tem um amigo de cada mundo e a festa funciona.
+
+Muito antes de Urano ser descoberto, em 1781, os antigos já davam este signo a Saturno. As duas regências convivem bem: uma constrói a estrutura, a outra muda o desenho quando ele envelhece.
+
+Com a Lua em Aquário, amizade e amor moram perto. Com o Ascendente em Aquário, alguém sempre pergunta de onde você tirou aquela ideia.
+
+Qual ideia sua parecia estranha e hoje todo mundo usa?
+
+Calcule o seu mapa astral gratuito no link da bio.
+
+#aquario #mapaastral #astrologia
+```
+
+**TikTok, seg 18/1, 20:30. Som, sem voz: buscar `wind chimes meditation`**
+
+```
+♒🌔 Aquário tem um amigo de cada mundo e a festa funciona.
+
+Muito antes de Urano ser descoberto, em 1781, os antigos já davam este signo a Saturno. As duas regências convivem bem: uma constrói a estrutura, a outra muda o desenho quando ele envelhece.
+
+Com a Lua em Aquário, amizade e amor moram perto. Com o Ascendente em Aquário, alguém sempre pergunta de onde você tirou aquela ideia.
+
+Qual ideia sua parecia estranha e hoje todo mundo usa?
+
+Calcule o seu mapa astral gratuito em mapaastral.live.
+
+#aquario #mapaastral #astrologia
+```
+
+<a id="p50"></a>
 ### ter 19/1: Série diária, peça 43: A temporada de Aquário, 20 de janeiro a 18 de fevereiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/43-19-01-2330-agenda-a-temporada-de-aquario.jpg)
@@ -1714,7 +1876,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #calendario2027 #mapaastral #astrologia
 ```
 
-<a id="p47"></a>
+<a id="p51"></a>
 ### ter 19/1: Série diária, peça 41: Sagitário: Um encontro amplia o seu mapa de possibilidades
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/41-19-01-1215-conversa-sagitario.jpg)
@@ -1748,7 +1910,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #sagitario #mapaastral #astrologia
 ```
 
-<a id="p48"></a>
+<a id="p52"></a>
 ### ter 19/1: Série diária, peça 42: Capricórnio, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/42-19-01-1900-2027-em-palavras-capricornio.jpg)
@@ -1786,7 +1948,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #capricornio #mapaastral #horoscopo2027
 ```
 
-<a id="p49"></a>
+<a id="p53"></a>
 ### ter 19/1: Duas agendas, dois céus
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-19-duas-agendas/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-19-duas-agendas/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-19-duas-agendas/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-19-duas-agendas/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-19-duas-agendas/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-19-duas-agendas/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-de-datas/2027-01-19-duas-agendas/07.jpg)
@@ -1820,7 +1982,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #mapaastral #sinastria #astrologia
 ```
 
-<a id="p50"></a>
+<a id="p54"></a>
 ### qua 20/1: Série diária, peça 44: O futuro entra na sua conversa
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/44-20-01-0730-mensagem-do-dia.jpg)
@@ -1854,7 +2016,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemcancer #mapaastral
 ```
 
-<a id="p51"></a>
+<a id="p55"></a>
 ### qua 20/1: Série diária, peça 45: Aquário: O Sol entra no seu signo e ilumina a sua direção
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/45-20-01-1215-conversa-aquario.jpg)
@@ -1888,7 +2050,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #aquario #mapaastral #astrologia
 ```
 
-<a id="p52"></a>
+<a id="p56"></a>
 ### qua 20/1: Lua em Câncer
 
 - Arquivos: [vídeo](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer.mp4), [capa](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/reels-b2/2027-01-20-lua-cancer-capa.jpg)
@@ -1912,7 +2074,7 @@ Calcule o seu mapa astral gratuito no link da bio.
 
 **TikTok:** já está agendado. Não enviar.
 
-<a id="p53"></a>
+<a id="p57"></a>
 ### qua 20/1: Virgem, carrossel ilustrado
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/virgem/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/virgem/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/virgem/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/virgem/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/virgem/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/virgem/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/virgem/07.jpg)
@@ -1950,7 +2112,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #virgem #mapaastral #astrologia
 ```
 
-<a id="p54"></a>
+<a id="p58"></a>
 ### qui 21/1: Série diária, peça 47: A sua diferença torna-se a sua assinatura
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/47-21-01-0730-mensagem-do-dia.jpg)
@@ -1984,7 +2146,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemcancer #mapaastral
 ```
 
-<a id="p55"></a>
+<a id="p59"></a>
 ### qui 21/1: Lua cheia em Leão
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/01-janeiro/05-lua-cheia.jpg)
@@ -2022,7 +2184,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #luacheia #luaemleao #mapaastral
 ```
 
-<a id="p56"></a>
+<a id="p60"></a>
 ### qui 21/1: Série diária, peça 48: Aquário, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/48-21-01-1900-2027-em-palavras-aquario.jpg)
@@ -2060,7 +2222,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #aquario #mapaastral #horoscopo2027
 ```
 
-<a id="p57"></a>
+<a id="p61"></a>
 ### qui 21/1: Série diária, peça 49: Onde a Lua cheia ilumina você
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/49-21-01-2330-ascendente-na-lua-cheia.jpg)
@@ -2094,7 +2256,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #luacheia #ascendente #mapaastral
 ```
 
-<a id="p58"></a>
+<a id="p62"></a>
 ### sex 22/1: Série diária, peça 50: O que você criou encontra público
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/50-22-01-0730-mensagem-do-dia.jpg)
@@ -2128,7 +2290,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemleao #mapaastral
 ```
 
-<a id="p59"></a>
+<a id="p63"></a>
 ### sex 22/1: Lua do Lobo
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/cheias/02-lua-do-lobo.jpg)
@@ -2172,7 +2334,7 @@ Imagem da Lua: NASA.
 #luacheia #luadolobo #mapaastral
 ```
 
-<a id="p60"></a>
+<a id="p64"></a>
 ### sex 22/1: Série diária, peça 51: Peixes, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/51-22-01-1900-2027-em-palavras-peixes.jpg)
@@ -2210,7 +2372,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #peixes #mapaastral #horoscopo2027
 ```
 
-<a id="p61"></a>
+<a id="p65"></a>
 ### sex 22/1: Leão, carrossel ilustrado
 
 - Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/leao/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/leao/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/leao/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/leao/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/leao/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/leao/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/leao/07.jpg)
@@ -2248,7 +2410,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #leao #mapaastral #astrologia
 ```
 
-<a id="p62"></a>
+<a id="p66"></a>
 ### sáb 23/1: Série diária, peça 53: A palavra gentil conduz a sua noite
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/53-23-01-0730-mensagem-do-dia.jpg)
@@ -2282,7 +2444,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemleao #mapaastral
 ```
 
-<a id="p63"></a>
+<a id="p67"></a>
 ### sáb 23/1: Série diária, peça 54: Leão: A Lua encontra Júpiter no seu signo, e a alegria toma a sala
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/54-23-01-1215-conversa-leao.jpg)
@@ -2316,7 +2478,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #leao #mapaastral #astrologia
 ```
 
-<a id="p64"></a>
+<a id="p68"></a>
 ### sáb 23/1: Série diária, peça 55: Áries, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/55-23-01-1900-2027-em-palavras-aries.jpg)
@@ -2354,7 +2516,45 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #aries #mapaastral #horoscopo2027
 ```
 
-<a id="p65"></a>
+<a id="p69"></a>
+### sáb 23/1: Escorpião, carrossel ilustrado
+
+- Arquivos: carrossel de 7 imagens, nesta ordem: [1](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/01.jpg) [2](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/02.jpg) [3](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/03.jpg) [4](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/04.jpg) [5](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/05.jpg) [6](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/06.jpg) [7](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao/07.jpg)
+- Pacote: https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/carrosseis-ilustrados/escorpiao.zip
+
+**Instagram, sáb 23/1, 23:30**
+
+```
+♏🌖 Escorpião percebe a mudança de assunto e guarda a pergunta para depois.
+
+A tradição confia o signo a Marte, o mesmo regente de Áries. Em Áries, a coragem corre. Em Escorpião, mergulha. Plutão entrou na história no século XX e reforçou a imagem de quem conhece a profundidade das coisas.
+
+Com a Lua em Escorpião, confiar é um acontecimento. Com o Ascendente em Escorpião, as pessoas medem melhor as palavras perto de você, por respeito.
+
+Quem conhece a sua versão mais verdadeira?
+
+Calcule o seu mapa astral gratuito no link da bio.
+
+#escorpiao #mapaastral #astrologia
+```
+
+**TikTok, sáb 23/1, 20:30. Som, sem voz: buscar `ocean waves meditation`**
+
+```
+♏🌖 Escorpião percebe a mudança de assunto e guarda a pergunta para depois.
+
+A tradição confia o signo a Marte, o mesmo regente de Áries. Em Áries, a coragem corre. Em Escorpião, mergulha. Plutão entrou na história no século XX e reforçou a imagem de quem conhece a profundidade das coisas.
+
+Com a Lua em Escorpião, confiar é um acontecimento. Com o Ascendente em Escorpião, as pessoas medem melhor as palavras perto de você, por respeito.
+
+Quem conhece a sua versão mais verdadeira?
+
+Calcule o seu mapa astral gratuito em mapaastral.live.
+
+#escorpiao #mapaastral #astrologia
+```
+
+<a id="p70"></a>
 ### dom 24/1: Série diária, peça 57: Um pequeno ajuste melhora a sua semana
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/57-24-01-0730-mensagem-do-dia.jpg)
@@ -2388,7 +2588,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemvirgem #mapaastral
 ```
 
-<a id="p66"></a>
+<a id="p71"></a>
 ### dom 24/1: As casas, com Ascendente em Áries
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/01-janeiro/08-mapa.jpg)
@@ -2430,7 +2630,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #ascendente #ascendenteemaries #mapaastral
 ```
 
-<a id="p67"></a>
+<a id="p72"></a>
 ### dom 24/1: Série diária, peça 58: Touro, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/58-24-01-1900-2027-em-palavras-touro.jpg)
@@ -2468,7 +2668,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #touro #mapaastral #horoscopo2027
 ```
 
-<a id="p68"></a>
+<a id="p73"></a>
 ### dom 24/1: Série diária, peça 59: A sua semana, 25 a 31 de janeiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/59-24-01-2330-agenda-semana.jpg)
@@ -2502,7 +2702,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #agendadasemana #mapaastral #astrologia
 ```
 
-<a id="p69"></a>
+<a id="p74"></a>
 ### seg 25/1: Série diária, peça 60: Você reconhece a força que já possui
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/60-25-01-0730-mensagem-do-dia.jpg)
@@ -2536,7 +2736,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemvirgem #mapaastral
 ```
 
-<a id="p70"></a>
+<a id="p75"></a>
 ### seg 25/1: Série diária, peça 61: Virgem: A Lua no seu signo dá leveza ao seu rigor
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/61-25-01-1215-conversa-virgem.jpg)
@@ -2570,7 +2770,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #virgem #mapaastral #astrologia
 ```
 
-<a id="p71"></a>
+<a id="p76"></a>
 ### seg 25/1: Série diária, peça 62: Gêmeos, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/62-25-01-1900-2027-em-palavras-gemeos.jpg)
@@ -2608,7 +2808,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #gemeos #mapaastral #horoscopo2027
 ```
 
-<a id="p72"></a>
+<a id="p77"></a>
 ### seg 25/1: Série diária, peça 63: O cuidado mora no detalhe
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/63-25-01-2330-lembrete.jpg)
@@ -2642,7 +2842,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #frasedodia #luaemvirgem #mapaastral
 ```
 
-<a id="p73"></a>
+<a id="p78"></a>
 ### ter 26/1: Série diária, peça 64: O equilíbrio volta às suas relações
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/64-26-01-0730-mensagem-do-dia.jpg)
@@ -2676,7 +2876,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemlibra #mapaastral
 ```
 
-<a id="p74"></a>
+<a id="p79"></a>
 ### ter 26/1: Série diária, peça 65: Libra: A Lua no seu signo harmoniza presença e afeto
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/65-26-01-1215-conversa-libra.jpg)
@@ -2710,7 +2910,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #libra #mapaastral #astrologia
 ```
 
-<a id="p75"></a>
+<a id="p80"></a>
 ### ter 26/1: Série diária, peça 66: Câncer, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/66-26-01-1900-2027-em-palavras-cancer.jpg)
@@ -2748,7 +2948,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #cancer #mapaastral #horoscopo2027
 ```
 
-<a id="p76"></a>
+<a id="p81"></a>
 ### ter 26/1: Série diária, peça 67: A paz também é uma escolha elegante
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/67-26-01-2330-lembrete.jpg)
@@ -2782,7 +2982,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #frasedodia #luaemlibra #mapaastral
 ```
 
-<a id="p77"></a>
+<a id="p82"></a>
 ### qua 27/1: Série diária, peça 68: O seu pensamento pede um palco maior
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/68-27-01-0730-mensagem-do-dia.jpg)
@@ -2816,7 +3016,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemlibra #mapaastral
 ```
 
-<a id="p78"></a>
+<a id="p83"></a>
 ### qua 27/1: Série diária, peça 69: Áries: A sua ideia reúne um grupo inteiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/69-27-01-1215-conversa-aries.jpg)
@@ -2850,7 +3050,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #aries #mapaastral #astrologia
 ```
 
-<a id="p79"></a>
+<a id="p84"></a>
 ### qua 27/1: Série diária, peça 70: Leão, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/70-27-01-1900-2027-em-palavras-leao.jpg)
@@ -2888,7 +3088,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #leao #mapaastral #horoscopo2027
 ```
 
-<a id="p80"></a>
+<a id="p85"></a>
 ### qua 27/1: Série diária, peça 71: Pense grande e descanse em paz
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/71-27-01-2330-lembrete.jpg)
@@ -2922,7 +3122,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #frasedodia #luaemlibra #mapaastral
 ```
 
-<a id="p81"></a>
+<a id="p86"></a>
 ### qui 28/1: Série diária, peça 72: A sua alegria encontra boa companhia
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/72-28-01-0730-mensagem-do-dia.jpg)
@@ -2956,7 +3156,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemlibra #mapaastral
 ```
 
-<a id="p82"></a>
+<a id="p87"></a>
 ### qui 28/1: Quarto minguante em Escorpião
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/01-janeiro/06-quarto-minguante.jpg)
@@ -2994,7 +3194,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #quartominguante #luaemescorpiao #mapaastral
 ```
 
-<a id="p83"></a>
+<a id="p88"></a>
 ### qui 28/1: Série diária, peça 73: Virgem, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/73-28-01-1900-2027-em-palavras-virgem.jpg)
@@ -3032,7 +3232,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #virgem #mapaastral #horoscopo2027
 ```
 
-<a id="p84"></a>
+<a id="p89"></a>
 ### qui 28/1: Série diária, peça 74: O amor gosta da sua generosidade
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/74-28-01-2330-lembrete.jpg)
@@ -3066,7 +3266,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #frasedodia #luaemescorpiao #mapaastral
 ```
 
-<a id="p85"></a>
+<a id="p90"></a>
 ### sex 29/1: Série diária, peça 75: Você conclui com precisão o que importa
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/75-29-01-0730-mensagem-do-dia.jpg)
@@ -3100,7 +3300,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemescorpiao #mapaastral
 ```
 
-<a id="p86"></a>
+<a id="p91"></a>
 ### sex 29/1: Série diária, peça 76: Câncer: A Lua, sua regente, aprofunda o romance e a criação
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/76-29-01-1215-conversa-cancer.jpg)
@@ -3134,7 +3334,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #cancer #mapaastral #astrologia
 ```
 
-<a id="p87"></a>
+<a id="p92"></a>
 ### sex 29/1: Série diária, peça 77: Libra, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/77-29-01-1900-2027-em-palavras-libra.jpg)
@@ -3172,7 +3372,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #libra #mapaastral #horoscopo2027
 ```
 
-<a id="p88"></a>
+<a id="p93"></a>
 ### sex 29/1: Série diária, peça 78: Concluir abre espaço
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/78-29-01-2330-lembrete.jpg)
@@ -3206,7 +3406,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #frasedodia #luaemescorpiao #mapaastral
 ```
 
-<a id="p89"></a>
+<a id="p94"></a>
 ### sáb 30/1: Série diária, peça 79: A sua constância aparece no resultado
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/79-30-01-0730-mensagem-do-dia.jpg)
@@ -3240,7 +3440,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemescorpiao #mapaastral
 ```
 
-<a id="p90"></a>
+<a id="p95"></a>
 ### sáb 30/1: Série diária, peça 80: Peixes: A sua imaginação recebe palavras sob medida
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/80-30-01-1215-conversa-peixes.jpg)
@@ -3274,7 +3474,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #peixes #mapaastral #astrologia
 ```
 
-<a id="p91"></a>
+<a id="p96"></a>
 ### sáb 30/1: Série diária, peça 81: Escorpião, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/81-30-01-1900-2027-em-palavras-escorpiao.jpg)
@@ -3312,7 +3512,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #escorpiao #mapaastral #horoscopo2027
 ```
 
-<a id="p92"></a>
+<a id="p97"></a>
 ### sáb 30/1: Série diária, peça 82: O que você repete com cuidado permanece
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/82-30-01-2330-lembrete.jpg)
@@ -3346,7 +3546,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #frasedodia #luaemescorpiao #mapaastral
 ```
 
-<a id="p93"></a>
+<a id="p98"></a>
 ### dom 31/1: Série diária, peça 83: Janeiro termina, e o seu horizonte se amplia
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/83-31-01-0730-mensagem-do-dia.jpg)
@@ -3380,7 +3580,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #astrologiadodia #luaemsagitario #mapaastral
 ```
 
-<a id="p94"></a>
+<a id="p99"></a>
 ### dom 31/1: Resumo de janeiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/luas-2027/01-janeiro/07-resumo.jpg)
@@ -3418,7 +3618,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #lua #fasesdalua #mapaastral
 ```
 
-<a id="p95"></a>
+<a id="p100"></a>
 ### dom 31/1: Série diária, peça 84: Sagitário, 2027 em seis palavras
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/84-31-01-1900-2027-em-palavras-sagitario.jpg)
@@ -3456,7 +3656,7 @@ Calcule o seu mapa astral gratuito em mapaastral.live.
 #sagitario #mapaastral #horoscopo2027
 ```
 
-<a id="p96"></a>
+<a id="p101"></a>
 ### dom 31/1: Série diária, peça 85: A sua semana, 1º a 7 de fevereiro
 
 - Arquivos: [imagem](https://raw.githubusercontent.com/vinimrdi/mapaastral-live/reels/fila/serie-diaria/85-31-01-2330-agenda-semana.jpg)
@@ -3496,11 +3696,6 @@ Não agende nada desta parte.
 
 | O quê | Por quê |
 |---|---|
-| Peixes ilustrado, qui 7/1 | cenas 2, 3, 5 e 7 redesenhadas em 2/1, 12h55, a pedido do Vini. Falta o sim dele nas versões novas |
-| Gêmeos ilustrado, seg 11/1 | cena 3 redesenhada em 2/1, 12h55, a pedido do Vini. Falta o sim dele nas versões novas |
-| Câncer ilustrado, sex 15/1 | cor das cenas de água refeita em 2/1, 12h55, a pedido do Vini. Falta o sim dele nas versões novas |
-| Aquário ilustrado, seg 18/1 | cor das cenas de água refeita em 2/1, 12h55, a pedido do Vini. Falta o sim dele nas versões novas |
-| Escorpião ilustrado, sáb 23/1 | capa nova e água refeita em 2/1, 12h55, a pedido do Vini. Falta o sim dele nas versões novas |
 | Reels de 8, 10, 13 e 17/1 dos temas novos | Nunca foram aprovados |
 | Noite de 4/1 | Sem peça. Era de Capricórnio, que saiu antes |
 | Rascunho "A Lua, dia a dia" no TikTok | A legenda não é a do guia, e o calendário já saiu dentro de Luas de janeiro. Não publicar |
